@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 2.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-28
-timestamp: 2026-11-28T00:00:00Z
+updated: 2026-11-29
+timestamp: 2026-11-29T00:00:00Z
 ---
 
 # Claude 2.0

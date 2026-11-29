@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 3.25
-output_speed_tps: 57.1266490766064
+output_speed_tps: 62.5596096395617
 context_window: 256000
 status: past
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Command A
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-28
-timestamp: 2026-11-28T00:00:00Z
+updated: 2026-11-29
+timestamp: 2026-11-29T00:00:00Z
 ---
 
 # Command A
@@ -37,7 +37,7 @@ Cohere · Open · Medium(111B) · 컨텍스트 256k · 종합지능 **None** · 
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $2.5 · 출력 $10.0 · 혼합 $3.25/1M · 57.1266490766064 t/s · TTFT 5.36579203968003s · 256k ctx`
+`입력 $2.5 · 출력 $10.0 · 혼합 $3.25/1M · 62.5596096395617 t/s · TTFT 4.67600282066673s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

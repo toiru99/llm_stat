@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.3375
-output_speed_tps: 94.8811435562608
+output_speed_tps: 94.0127523208935
 context_window: 400000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.1 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-28
-timestamp: 2026-11-28T00:00:00Z
+updated: 2026-11-29
+timestamp: 2026-11-29T00:00:00Z
 ---
 
 # GPT-5.1 (non-reasoning)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 - **약점**: 전문 지식, 추론
 
 ## 실용 지표
-`입력 $1.25 · 출력 $10.0 · 혼합 $1.3375/1M · 94.8811435562608 t/s · TTFT 2.10716443595102s · 400k ctx`
+`입력 $1.25 · 출력 $10.0 · 혼합 $1.3375/1M · 94.0127523208935 t/s · TTFT 2.1318493567019s · 400k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

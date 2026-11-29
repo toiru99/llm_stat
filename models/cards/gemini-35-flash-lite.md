@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 11.6563462044212
 price_blended_usd_1m: 0.331
-output_speed_tps: 303.250654379504
+output_speed_tps: 327.209049509854
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.5 Flash-Lite
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-28
-timestamp: 2026-11-28T00:00:00Z
+updated: 2026-11-29
+timestamp: 2026-11-29T00:00:00Z
 ---
 
 # Gemini 3.5 Flash-Lite
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **11.6563462
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $2.5 · 혼합 $0.331/1M · 303.250654379504 t/s · TTFT 4.46535665290655s · 1M ctx` · 가성비 35.2
+`입력 $0.3 · 출력 $2.5 · 혼합 $0.331/1M · 327.209049509854 t/s · TTFT 4.37814007284789s · 1M ctx` · 가성비 35.2
 
 ## 레이더 8축 (평균=50 기준선)
 
