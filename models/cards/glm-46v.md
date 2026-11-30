@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2742
-output_speed_tps: 34.6843116984914
+output_speed_tps: 35.2032864109045
 context_window: 128000
 status: past
 size_class: Medium
@@ -17,15 +17,15 @@ radar:
   coding: { s: 21.8, z: -0.65, r: 40.3, estimated: false }  # 코딩
   agentic: { s: 26.8, z: -0.72, r: 39.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 45.4, z: -1.33, r: 30.1, estimated: false }  # 멀티모달
+  multimodal: { s: 45.4, z: -1.33, r: 30.0, estimated: false }  # 멀티모달
   long_context: { s: 54.9, z: -0.09, r: 48.7, estimated: false }  # 긴문맥
   instruction: { s: 25.2, z: -1.05, r: 34.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6V
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # GLM-4.6V
@@ -37,7 +37,7 @@ Z AI · Open · Medium(108B) · 컨텍스트 128k · 종합지능 **None** · �
 - **약점**: 지시 따르기, 멀티모달
 
 ## 실용 지표
-`입력 $0.3 · 출력 $0.9 · 혼합 $0.2742/1M · 34.6843116984914 t/s · TTFT 7.69107611384483s · 128k ctx`
+`입력 $0.3 · 출력 $0.9 · 혼합 $0.2742/1M · 35.2032864109045 t/s · TTFT 11.3844225424999s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Z AI · Open · Medium(108B) · 컨텍스트 128k · 종합지능 **None** · �
 | 코딩 | 40.3 | -0.65 | 실측 | [[terminal-bench]] 14.3939%×0.5 |
 | 에이전트 | 39.3 | -0.72 | 실측 | [[tau2-bench]] 31.5789%×1.0, [[terminal-bench]] 14.3939%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 30.1 | -1.33 | 실측 | [[mmmu-pro]] 48.5549%×1.0 |
+| 멀티모달 | 30.0 | -1.33 | 실측 | [[mmmu-pro]] 48.5549%×1.0 |
 | 긴문맥 | 48.7 | -0.09 | 실측 | [[aa-lcr]] 48.6667%×1.0 |
 | 지시 따르기 | 34.3 | -1.05 | 실측 | [[ifbench]] 30.068%×1.0 |
 

@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.294
-output_speed_tps: 37.7437853077025
+output_speed_tps: 42.5878505572334
 context_window: 262144
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 235B A22B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Qwen3 VL 235B A22B
@@ -37,7 +37,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 37.7437853077025 t/s · TTFT 2.71508773935269s · 262k ctx`
+`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 42.5878505572334 t/s · TTFT 2.78145552574986s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.27
-output_speed_tps: 28.7853074030038
+output_speed_tps: 34.2573056968009
 context_window: 32768
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 32B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Qwen3 32B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(32.8B) · 컨텍스트 32k · 종합지능 **None** · 
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.24000000000000002 · 출력 $0.54 · 혼합 $0.27/1M · 28.7853074030038 t/s · TTFT 1.01988611542667s · 32k ctx`
+`입력 $0.24000000000000002 · 출력 $0.54 · 혼합 $0.27/1M · 34.2573056968009 t/s · TTFT 0.93240615974001s · 32k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

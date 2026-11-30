@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 30.695296844214
 price_blended_usd_1m: 0.5775
-output_speed_tps: 109.371583946318
+output_speed_tps: 107.130275177841
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.8 Flash (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Gemini 3.8 Flash (high)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **30.6952968
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $0.75 · 출력 $3.75 · 혼합 $0.5775/1M · 109.371583946318 t/s · TTFT 24.9153469890167s · 1M ctx` · 가성비 53.2
+`입력 $0.75 · 출력 $3.75 · 혼합 $0.5775/1M · 107.130275177841 t/s · TTFT 26.8556762028834s · 1M ctx` · 가성비 53.2
 
 ## 레이더 8축 (평균=50 기준선)
 

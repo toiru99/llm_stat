@@ -17,15 +17,15 @@ radar:
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
   agentic: { s: 2.8, z: -1.56, r: 26.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 15.7, z: -2.85, r: 7.3, estimated: false }  # 멀티모달
+  multimodal: { s: 15.7, z: -2.85, r: 7.2, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 22.2, z: -1.18, r: 32.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3n E4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Gemma 3n E4B
@@ -48,7 +48,7 @@ Google · Open · Small(8.4B) · 컨텍스트 32k · 종합지능 **None** · �
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
 | 에이전트 | 26.6 | -1.56 | 실측 | [[tau2-bench]] 4.97076%×1.0, [[tau3-banking]] 0.206186%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 7.3 | -2.85 | 실측 | [[mmmu-pro]] 26.2428%×1.0 |
+| 멀티모달 | 7.2 | -2.85 | 실측 | [[mmmu-pro]] 26.2428%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 32.4 | -1.18 | 실측 | [[ifbench]] 27.8912%×1.0 |
 

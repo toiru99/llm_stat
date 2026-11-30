@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-11-29 · 제작사 61곳 · current 292 + past 476 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-11-30 · 제작사 61곳 · current 294 + past 476 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 768개)
+## 모델 목록 (종합지능 내림차순, 770개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -63,6 +63,7 @@
 * [Gemini 4 Hydrogen (medium)](cards/gemini-4-hydrogen-medium.md) - 종합지능 41.1319465982478
 * [GPT-6.2 Sol (low)](cards/gpt-62-sol-low.md) - 종합지능 40.552508943285
 * [Muse Wonder (high)](cards/muse-wonder-high.md) - 종합지능 40.5266079185604
+* [Step 5](cards/step-5.md) - 종합지능 40.3986490634184
 * [Claude Fable 5.1 (low)](cards/claude-fable-51-low.md) - 종합지능 38.683648810734 · past
 * [GPT-6.1 Terra (medium)](cards/gpt-61-terra-medium.md) - 종합지능 38.1147026172924
 * [Muse Spark 1.3 (max)](cards/muse-spark-13-max.md) - 종합지능 36.6172039139368 · past
@@ -140,6 +141,7 @@
 * [Nemotron 3 Ultra](cards/nemotron-3-ultra.md) - 종합지능 11.7592726308177
 * [Gemini 3.5 Flash-Lite](cards/gemini-35-flash-lite.md) - 종합지능 11.6563462044212
 * [Inkling (high)](cards/inkling-high.md) - 종합지능 11.0316478809701
+* [Mi:dm K 3.0 Pro](cards/midm-k-30-pro.md) - 종합지능 10.5827920201779
 * [K2 Horizon 7B](cards/k2-horizon-7b.md) - 종합지능 10.5630231522891
 * [Qwen3.8 27B (non-reasoning)](cards/qwen38-27b-non-reasoning.md) - 종합지능 10.0316676028892
 * [GPT-6 Luna (low)](cards/gpt-6-luna-low.md) - 종합지능 9.66610812336462

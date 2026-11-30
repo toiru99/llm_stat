@@ -5,7 +5,7 @@ creator: Microsoft
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1625
-output_speed_tps: 40.1732050396694
+output_speed_tps: 40.1554946572973
 context_window: 16000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Phi-4
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Phi-4
@@ -37,7 +37,7 @@ Microsoft · Open · Small(14B) · 컨텍스트 16k · 종합지능 **None**
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.125 · 출력 $0.5 · 혼합 $0.1625/1M · 40.1732050396694 t/s · TTFT 1.69150962330885s · 16k ctx`
+`입력 $0.125 · 출력 $0.5 · 혼합 $0.1625/1M · 40.1554946572973 t/s · TTFT 1.68403893369119s · 16k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

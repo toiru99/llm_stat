@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 30.6, z: -2.08, r: 18.8, estimated: false }  # 멀티모달
+  multimodal: { s: 30.6, z: -2.09, r: 18.7, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 20.8, z: -1.23, r: 31.5, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Molmo2-8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Molmo2-8B
@@ -48,7 +48,7 @@ Allen Institute for AI · Open · Small(8.7B) · 컨텍스트 36k · 종합지�
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 25.1 | -1.66 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 18.8 | -2.08 | 실측 | [[mmmu-pro]] 37.4566%×1.0 |
+| 멀티모달 | 18.7 | -2.09 | 실측 | [[mmmu-pro]] 37.4566%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 31.5 | -1.23 | 실측 | [[ifbench]] 26.9388%×1.0 |
 

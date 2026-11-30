@@ -17,15 +17,15 @@ radar:
   coding: { s: 80.2, z: 1.32, r: 69.8, estimated: false }  # 코딩
   agentic: { s: 66.8, z: 0.69, r: 60.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 93.8, z: 1.15, r: 67.2, estimated: false }  # 멀티모달
+  multimodal: { s: 93.8, z: 1.14, r: 67.2, estimated: false }  # 멀티모달
   long_context: { s: 88.7, z: 0.95, r: 64.2, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.7 Flash (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Gemini 3.7 Flash (low)
@@ -48,7 +48,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 코딩 | 69.8 | +1.32 | 실측 | [[scicode]] 55.6713%×1.0 |
 | 에이전트 | 60.3 | +0.69 | 실측 | [[gdpval]] 1327.42 Elo×1.0, [[tau3-banking]] 29.4845%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 67.2 | +1.15 | 실측 | [[mmmu-pro]] 84.8555%×1.0 |
+| 멀티모달 | 67.2 | +1.14 | 실측 | [[mmmu-pro]] 84.8555%×1.0 |
 | 긴문맥 | 64.2 | +0.95 | 실측 | [[aa-lcr]] 78.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

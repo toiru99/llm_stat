@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.723
-output_speed_tps: 67.7885076742129
+output_speed_tps: 75.6047330294601
 context_window: 256000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K2.7 Code
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Kimi K2.7 Code
@@ -37,7 +37,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 지시 따르기, 에이전트
 
 ## 실용 지표
-`입력 $0.95 · 출력 $4.0 · 혼합 $0.723/1M · 67.7885076742129 t/s · TTFT 6.42921648191126s · 256k ctx`
+`입력 $0.95 · 출력 $4.0 · 혼합 $0.723/1M · 75.6047330294601 t/s · TTFT 6.35039728481081s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

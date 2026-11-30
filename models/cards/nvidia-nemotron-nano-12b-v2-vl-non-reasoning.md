@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.24
-output_speed_tps: 129.767056332817
+output_speed_tps: 136.478960537815
 context_window: 128000
 status: current
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 9.7, z: -1.32, r: 30.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 40.0, z: -1.6, r: 26.0, estimated: false }  # 멀티모달
+  multimodal: { s: 40.0, z: -1.61, r: 25.9, estimated: false }  # 멀티모달
   long_context: { s: 23.3, z: -1.05, r: 34.2, estimated: false }  # 긴문맥
   instruction: { s: 19.3, z: -1.29, r: 30.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — NVIDIA Nemotron Nano 12B v2 VL (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # NVIDIA Nemotron Nano 12B v2 VL (non-reasoning)
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(13.2B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $0.6 · 혼합 $0.24/1M · 129.767056332817 t/s · TTFT 1.47535851651123s · 128k ctx`
+`입력 $0.2 · 출력 $0.6 · 혼합 $0.24/1M · 136.478960537815 t/s · TTFT 1.55618742875539s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ NVIDIA · Open · Small(13.2B) · 컨텍스트 128k · 종합지능 **None**
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 30.2 | -1.32 | 실측 | [[tau2-bench]] 19.2982%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 26.0 | -1.6 | 실측 | [[mmmu-pro]] 44.5087%×1.0 |
+| 멀티모달 | 25.9 | -1.61 | 실측 | [[mmmu-pro]] 44.5087%×1.0 |
 | 긴문맥 | 34.2 | -1.05 | 실측 | [[aa-lcr]] 20.6667%×1.0 |
 | 지시 따르기 | 30.6 | -1.29 | 실측 | [[ifbench]] 25.8503%×1.0 |
 

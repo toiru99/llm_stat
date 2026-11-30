@@ -17,15 +17,15 @@ radar:
   coding: { s: 11.5, z: -1.0, r: 35.0, estimated: false }  # 코딩
   agentic: { s: 21.1, z: -0.92, r: 36.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 65.2, z: -0.32, r: 45.3, estimated: false }  # 멀티모달
+  multimodal: { s: 65.2, z: -0.32, r: 45.2, estimated: false }  # 멀티모달
   long_context: { s: 56.0, z: -0.05, r: 49.2, estimated: false }  # 긴문맥
   instruction: { s: 41.7, z: -0.36, r: 44.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 2.5 Flash-Lite (Sep) (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Gemini 2.5 Flash-Lite (Sep) (non-reasoning)
@@ -48,7 +48,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 코딩 | 35.0 | -1.0 | 실측 | [[terminal-bench]] 7.57576%×0.5 |
 | 에이전트 | 36.2 | -0.92 | 실측 | [[tau2-bench]] 30.4094%×1.0, [[terminal-bench]] 7.57576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.3 | -0.32 | 실측 | [[mmmu-pro]] 63.4104%×1.0 |
+| 멀티모달 | 45.2 | -0.32 | 실측 | [[mmmu-pro]] 63.4104%×1.0 |
 | 긴문맥 | 49.2 | -0.05 | 실측 | [[aa-lcr]] 49.6667%×1.0 |
 | 지시 따르기 | 44.6 | -0.36 | 실측 | [[ifbench]] 41.8367%×1.0 |
 

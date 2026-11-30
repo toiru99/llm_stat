@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 30.1, z: -0.6, r: 41.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 31.2, z: -2.05, r: 19.2, estimated: false }  # 멀티모달
+  multimodal: { s: 31.2, z: -2.06, r: 19.2, estimated: false }  # 멀티모달
   long_context: { s: 7.9, z: -1.53, r: 27.1, estimated: false }  # 긴문맥
   instruction: { s: 20.5, z: -1.24, r: 31.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — MiniCPM-V 4.6 1.3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # MiniCPM-V 4.6 1.3B
@@ -48,7 +48,7 @@ OpenBMB · Open · Tiny(1.3B) · 컨텍스트 262k · 종합지능 **None**
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 41.0 | -0.6 | 실측 | [[gdpval]] -362.61 Elo×1.0, [[tau2-bench]] 87.7193%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 19.2 | -2.05 | 실측 | [[mmmu-pro]] 37.9191%×1.0 |
+| 멀티모달 | 19.2 | -2.06 | 실측 | [[mmmu-pro]] 37.9191%×1.0 |
 | 긴문맥 | 27.1 | -1.53 | 실측 | [[aa-lcr]] 7%×1.0 |
 | 지시 따르기 | 31.3 | -1.24 | 실측 | [[ifbench]] 26.7347%×1.0 |
 

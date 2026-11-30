@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: 3.37419757097988
 price_blended_usd_1m: 0
-output_speed_tps: 281.318780138422
+output_speed_tps: 270.292611222945
 context_window: 256000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — North Mini Code
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # North Mini Code
@@ -37,7 +37,7 @@ Cohere · Open · Small(30B) · 컨텍스트 256k · 종합지능 **3.3741975709
 - **약점**: 긴문맥, 에이전트
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 281.318780138422 t/s · TTFT 0.544059789741249s · 256k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 270.292611222945 t/s · TTFT 0.540326843312954s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

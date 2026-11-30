@@ -17,15 +17,15 @@ radar:
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
   agentic: { s: 27.7, z: -0.68, r: 39.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 47.2, z: -1.24, r: 31.5, estimated: false }  # 멀티모달
+  multimodal: { s: 47.2, z: -1.24, r: 31.4, estimated: false }  # 멀티모달
   long_context: { s: 27.8, z: -0.92, r: 36.3, estimated: false }  # 긴문맥
   instruction: { s: 40.7, z: -0.41, r: 43.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Nova 2.0 Omni (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Nova 2.0 Omni (non-reasoning)
@@ -48,7 +48,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 39.7 | -0.68 | 실측 | [[tau2-bench]] 44.7368%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 31.5 | -1.24 | 실측 | [[mmmu-pro]] 49.8844%×1.0 |
+| 멀티모달 | 31.4 | -1.24 | 실측 | [[mmmu-pro]] 49.8844%×1.0 |
 | 긴문맥 | 36.3 | -0.92 | 실측 | [[aa-lcr]] 24.6667%×1.0 |
 | 지시 따르기 | 43.9 | -0.41 | 실측 | [[ifbench]] 41.0884%×1.0 |
 

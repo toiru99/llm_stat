@@ -17,15 +17,15 @@ radar:
   coding: { s: 8.0, z: -1.11, r: 33.3, estimated: false }  # 코딩
   agentic: { s: 12.1, z: -1.23, r: 31.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 66.0, z: -0.28, r: 45.9, estimated: false }  # 멀티모달
+  multimodal: { s: 66.0, z: -0.28, r: 45.8, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 53.5, z: 0.13, r: 51.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Step3 VL 10B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Step3 VL 10B
@@ -48,7 +48,7 @@ StepFun · Open · Small(10.2B) · 컨텍스트 65k · 종합지능 **None**
 | 코딩 | 33.3 | -1.11 | 실측 | [[terminal-bench]] 5.30303%×0.5 |
 | 에이전트 | 31.5 | -1.23 | 실측 | [[tau2-bench]] 16.0819%×1.0, [[terminal-bench]] 5.30303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.9 | -0.28 | 실측 | [[mmmu-pro]] 63.9884%×1.0 |
+| 멀티모달 | 45.8 | -0.28 | 실측 | [[mmmu-pro]] 63.9884%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 51.9 | +0.13 | 실측 | [[ifbench]] 50.2041%×1.0 |
 

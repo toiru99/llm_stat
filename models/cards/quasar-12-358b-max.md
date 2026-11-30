@@ -5,7 +5,7 @@ creator: Multiverse Computing
 license: Proprietary
 intelligence_index: 23.0788933047591
 price_blended_usd_1m: 0.0592
-output_speed_tps: 145.176805665476
+output_speed_tps: 141.914121089951
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Quasar 1.2 358B (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-29
-timestamp: 2026-11-29T00:00:00Z
+updated: 2026-11-30
+timestamp: 2026-11-30T00:00:00Z
 ---
 
 # Quasar 1.2 358B (max)
@@ -37,7 +37,7 @@ Multiverse Computing · Proprietary · Large · 컨텍스트 1M · 종합지능 
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.11 · 출력 $0.33 · 혼합 $0.0592/1M · 145.176805665476 t/s · TTFT 2.45130603545716s · 1M ctx` · 가성비 389.8
+`입력 $0.11 · 출력 $0.33 · 혼합 $0.0592/1M · 141.914121089951 t/s · TTFT 2.32014516179492s · 1M ctx` · 가성비 389.8
 
 ## 레이더 8축 (평균=50 기준선)
 
