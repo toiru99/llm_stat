@@ -12,8 +12,8 @@ size_class: Tiny
 params_b: 0.8
 is_reasoning: false
 radar:
-  knowledge: { s: 11.1, z: -1.74, r: 24.0, estimated: false }  # 전문 지식
-  reasoning: { s: 6.9, z: -1.4, r: 28.9, estimated: false }  # 추론
+  knowledge: { s: 11.1, z: -1.74, r: 23.9, estimated: false }  # 전문 지식
+  reasoning: { s: 6.9, z: -1.41, r: 28.9, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 7.4, z: -1.4, r: 29.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 0.6B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3 0.6B (non-reasoning)
@@ -33,7 +33,7 @@ timestamp: 2026-11-30T00:00:00Z
 Alibaba · Open · Tiny(0.8B) · 컨텍스트 32k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 코딩, 추론
+- **강점**: 코딩, 에이전트
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
@@ -43,8 +43,8 @@ Alibaba · Open · Tiny(0.8B) · 컨텍스트 32k · 종합지능 **None** · �
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 24.0 | -1.74 | 실측 | [[gpqa-diamond]] 23.1313%×0.4, [[humanitys-last-exam]] 4.93%×0.3 |
-| 추론 | 28.9 | -1.4 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 23.1313%×1.0, [[humanitys-last-exam]] 4.93%×1.0 |
+| 전문 지식 | 23.9 | -1.74 | 실측 | [[gpqa-diamond]] 23.1313%×0.4, [[humanitys-last-exam]] 4.93%×0.3 |
+| 추론 | 28.9 | -1.41 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 23.1313%×1.0, [[humanitys-last-exam]] 4.93%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 29.0 | -1.4 | 실측 | [[tau2-bench]] 14.6199%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

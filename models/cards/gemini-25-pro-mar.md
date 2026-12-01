@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 58.7, z: 0.58, r: 58.7, estimated: false }  # 전문 지식
-  reasoning: { s: 54.3, z: 0.95, r: 64.3, estimated: false }  # 추론
+  reasoning: { s: 54.3, z: 0.95, r: 64.2, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 2.5 Pro (Mar)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 2.5 Pro (Mar)
@@ -44,7 +44,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 58.7 | +0.58 | 실측 | [[gpqa-diamond]] 83.6364%×0.4, [[humanitys-last-exam]] 18.0259%×0.3 |
-| 추론 | 64.3 | +0.95 | 실측 | [[gpqa-diamond]] 83.6364%×1.0, [[humanitys-last-exam]] 18.0259%×1.0 |
+| 추론 | 64.2 | +0.95 | 실측 | [[gpqa-diamond]] 83.6364%×1.0, [[humanitys-last-exam]] 18.0259%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

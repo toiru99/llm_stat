@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 15.1, z: -2.88, r: 6.8, estimated: false }  # 멀티모달
   long_context: { s: 10.2, z: -1.46, r: 28.2, estimated: false }  # 긴문맥
-  instruction: { s: 13.2, z: -1.55, r: 26.8, estimated: false }  # 지시 따르기
+  instruction: { s: 13.2, z: -1.55, r: 26.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 0.8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3.5 0.8B
@@ -50,7 +50,7 @@ Alibaba · Open · Tiny(0.9B) · 컨텍스트 262k · 종합지능 **None**
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 6.8 | -2.88 | 실측 | [[mmmu-pro]] 25.8382%×1.0 |
 | 긴문맥 | 28.2 | -1.46 | 실측 | [[aa-lcr]] 9%×1.0 |
-| 지시 따르기 | 26.8 | -1.55 | 실측 | [[ifbench]] 21.4966%×1.0 |
+| 지시 따르기 | 26.7 | -1.55 | 실측 | [[ifbench]] 21.4966%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

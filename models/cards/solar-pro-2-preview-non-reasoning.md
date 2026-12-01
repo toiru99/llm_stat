@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: false
 radar:
   knowledge: { s: 31.0, z: -0.77, r: 38.5, estimated: false }  # 전문 지식
-  reasoning: { s: 27.6, z: -0.38, r: 44.4, estimated: false }  # 추론
+  reasoning: { s: 27.6, z: -0.38, r: 44.3, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Pro 2 (Preview) (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Solar Pro 2 (Preview) (non-reasoning)
@@ -44,7 +44,7 @@ Upstage · Proprietary · Small · 컨텍스트 64k · 종합지능 **None** · 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 38.5 | -0.77 | 실측 | [[gpqa-diamond]] 54.4444%×0.4, [[humanitys-last-exam]] 3.6608%×0.3 |
-| 추론 | 44.4 | -0.38 | 실측 | [[gpqa-diamond]] 54.4444%×1.0, [[humanitys-last-exam]] 3.6608%×1.0 |
+| 추론 | 44.3 | -0.38 | 실측 | [[gpqa-diamond]] 54.4444%×1.0, [[humanitys-last-exam]] 3.6608%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

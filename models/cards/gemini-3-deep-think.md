@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
-  reasoning: { s: 72.0, z: 1.83, r: 77.5, estimated: false }  # 추론
+  reasoning: { s: 72.0, z: 1.83, r: 77.4, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3 Deep Think
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 3 Deep Think
@@ -44,7 +44,7 @@ Google · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None**
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | — | — | 측정 안 됨 | — |
-| 추론 | 77.5 | +1.83 | 실측 | [[critpt]] 25.7143%×1.0 |
+| 추론 | 77.4 | +1.83 | 실측 | [[critpt]] 25.7143%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

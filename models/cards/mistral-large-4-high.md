@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: 26.1249946754784
 price_blended_usd_1m: 0.399
-output_speed_tps: 93.8032416749407
+output_speed_tps: 92.2914311700729
 context_window: 1000000
 status: current
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 1100
 is_reasoning: true
 radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
-  reasoning: { s: 28.0, z: -0.36, r: 44.7, estimated: false }  # 추론
+  reasoning: { s: 28.0, z: -0.36, r: 44.6, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 4 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mistral Large 4 (high)
@@ -37,14 +37,14 @@ Mistral · Open · Large(1100B) · 컨텍스트 1M · 종합지능 **26.12499467
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 93.8032416749407 t/s · TTFT 2.77880761058425s · 1M ctx` · 가성비 65.5
+`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 92.2914311700729 t/s · TTFT 3.06558479616463s · 1M ctx` · 가성비 65.5
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | — | — | 측정 안 됨 | — |
-| 추론 | 44.7 | -0.36 | 실측 | [[critpt]] 10%×1.0 |
+| 추론 | 44.6 | -0.36 | 실측 | [[critpt]] 10%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

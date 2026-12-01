@@ -5,7 +5,7 @@ creator: SpaceXAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.35
-output_speed_tps: 78.9226350084769
+output_speed_tps: 76.2592756779899
 context_window: 500000
 status: past
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 80.8, z: 1.65, r: 74.8, estimated: false }  # 전문 지식
-  reasoning: { s: 67.9, z: 1.63, r: 74.4, estimated: false }  # 추론
+  reasoning: { s: 67.9, z: 1.62, r: 74.4, estimated: false }  # 추론
   coding: { s: 81.5, z: 1.36, r: 70.5, estimated: false }  # 코딩
   agentic: { s: 94.1, z: 1.65, r: 74.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.6 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Grok 4.6 (high)
@@ -37,14 +37,14 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **None**
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 78.9226350084769 t/s · TTFT 22.95084286565s · 500k ctx`
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 76.2592756779899 t/s · TTFT 22.1635899846167s · 500k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 74.8 | +1.65 | 실측 | [[gpqa-diamond]] 94.9495%×0.4, [[humanitys-last-exam]] 42.9101%×0.3 |
-| 추론 | 74.4 | +1.63 | 실측 | [[critpt]] 17.1429%×1.0, [[gpqa-diamond]] 94.9495%×1.0, [[humanitys-last-exam]] 42.9101%×1.0 |
+| 추론 | 74.4 | +1.62 | 실측 | [[critpt]] 17.1429%×1.0, [[gpqa-diamond]] 94.9495%×1.0, [[humanitys-last-exam]] 42.9101%×1.0 |
 | 코딩 | 70.5 | +1.36 | 실측 | [[scicode]] 56.4815%×1.0 |
 | 에이전트 | 74.8 | +1.65 | 실측 | [[gdpval]] 1627.39 Elo×1.0, [[tau3-banking]] 50.7216%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

@@ -5,15 +5,15 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1415
-output_speed_tps: 78.10223014667466
+output_speed_tps: 81.1155725192458
 context_window: 262144
 status: current
 size_class: Small
 params_b: 9.7
 is_reasoning: true
 radar:
-  knowledge: { s: 54.9, z: 0.4, r: 55.9, estimated: false }  # 전문 지식
-  reasoning: { s: 33.9, z: -0.06, r: 49.0, estimated: false }  # 추론
+  knowledge: { s: 54.9, z: 0.39, r: 55.9, estimated: false }  # 전문 지식
+  reasoning: { s: 33.9, z: -0.07, r: 49.0, estimated: false }  # 추론
   coding: { s: 37.0, z: -0.14, r: 48.0, estimated: false }  # 코딩
   agentic: { s: 43.6, z: -0.13, r: 48.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 9B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3.5 9B
@@ -37,14 +37,14 @@ Alibaba · Open · Small(9.7B) · 컨텍스트 262k · 종합지능 **None**
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.135 · 출력 $0.2 · 혼합 $0.1415/1M · 78.10223014667466 t/s · TTFT 2.579922692338415s · 262k ctx`
+`입력 $0.135 · 출력 $0.2 · 혼합 $0.1415/1M · 81.1155725192458 t/s · TTFT 2.4190004540784953s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 55.9 | +0.4 | 실측 | [[gpqa-diamond]] 80.6061%×0.4, [[humanitys-last-exam]] 14.9212%×0.3 |
-| 추론 | 49.0 | -0.06 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 80.6061%×1.0, [[humanitys-last-exam]] 14.9212%×1.0 |
+| 전문 지식 | 55.9 | +0.39 | 실측 | [[gpqa-diamond]] 80.6061%×0.4, [[humanitys-last-exam]] 14.9212%×0.3 |
+| 추론 | 49.0 | -0.07 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 80.6061%×1.0, [[humanitys-last-exam]] 14.9212%×1.0 |
 | 코딩 | 48.0 | -0.14 | 실측 | [[scicode]] 29.5139%×1.0, [[terminal-bench]] 24.2424%×0.5 |
 | 에이전트 | 48.1 | -0.13 | 실측 | [[gdpval]] 426.27 Elo×1.0, [[tau2-bench]] 86.8421%×1.0, [[tau3-banking]] 7.01031%×1.0, [[terminal-bench]] 24.2424%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.477
-output_speed_tps: 31.44117103475635
+output_speed_tps: 30.57670205672995
 context_window: 131072
 status: past
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen2.5 72B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen2.5 72B
@@ -37,7 +37,7 @@ Alibaba · Open · Medium(72B) · 컨텍스트 131k · 종합지능 **None** · 
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.475 · 출력 $0.495 · 혼합 $0.477/1M · 31.44117103475635 t/s · TTFT 1.718124795572255s · 131k ctx`
+`입력 $0.475 · 출력 $0.495 · 혼합 $0.477/1M · 30.57670205672995 t/s · TTFT 1.76484968403186s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -12,7 +12,7 @@ size_class: Small
 params_b: 32
 is_reasoning: false
 radar:
-  knowledge: { s: 26.0, z: -1.01, r: 34.9, estimated: false }  # 전문 지식
+  knowledge: { s: 26.0, z: -1.01, r: 34.8, estimated: false }  # 전문 지식
   reasoning: { s: 23.3, z: -0.59, r: 41.1, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen2.5 Instruct 32B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen2.5 Instruct 32B
@@ -43,7 +43,7 @@ Alibaba · Open · Small(32B) · 컨텍스트 128k · 종합지능 **None** · �
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 34.9 | -1.01 | 실측 | [[gpqa-diamond]] 46.5657%×0.4, [[humanitys-last-exam]] 3.99%×0.3 |
+| 전문 지식 | 34.8 | -1.01 | 실측 | [[gpqa-diamond]] 46.5657%×0.4, [[humanitys-last-exam]] 3.99%×0.3 |
 | 추론 | 41.1 | -0.59 | 실측 | [[gpqa-diamond]] 46.5657%×1.0, [[humanitys-last-exam]] 3.99%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

@@ -5,15 +5,15 @@ creator: Inception
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.129
-output_speed_tps: 521.819286826793
+output_speed_tps: 520.46212298533
 context_window: 260000
 status: current
 size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 14.6, z: -1.56, r: 26.6, estimated: false }  # 전문 지식
-  reasoning: { s: 7.3, z: -1.38, r: 29.2, estimated: false }  # 추론
+  knowledge: { s: 14.6, z: -1.56, r: 26.5, estimated: false }  # 전문 지식
+  reasoning: { s: 7.3, z: -1.39, r: 29.2, estimated: false }  # 추론
   coding: { s: 52.0, z: 0.37, r: 55.5, estimated: false }  # 코딩
   agentic: { s: 39.0, z: -0.29, r: 45.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mercury 2.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mercury 2.5
@@ -37,14 +37,14 @@ Inception · Proprietary · Unknown · 컨텍스트 260k · 종합지능 **None*
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.2 · 출력 $0.75 · 혼합 $0.129/1M · 521.819286826793 t/s · TTFT 2.22474275423426s · 260k ctx`
+`입력 $0.2 · 출력 $0.75 · 혼합 $0.129/1M · 520.46212298533 t/s · TTFT 2.14925783915126s · 260k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 26.6 | -1.56 | 실측 | [[humanitys-last-exam]] 11.7702%×0.3 |
-| 추론 | 29.2 | -1.38 | 실측 | [[critpt]] 0%×1.0, [[humanitys-last-exam]] 11.7702%×1.0 |
+| 전문 지식 | 26.5 | -1.56 | 실측 | [[humanitys-last-exam]] 11.7702%×0.3 |
+| 추론 | 29.2 | -1.39 | 실측 | [[critpt]] 0%×1.0, [[humanitys-last-exam]] 11.7702%×1.0 |
 | 코딩 | 55.5 | +0.37 | 실측 | [[scicode]] 38.5417%×1.0 |
 | 에이전트 | 45.7 | -0.29 | 실측 | [[gdpval]] 481.66 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

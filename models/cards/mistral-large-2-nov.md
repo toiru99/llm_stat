@@ -12,7 +12,7 @@ size_class: Medium
 params_b: 123
 is_reasoning: false
 radar:
-  knowledge: { s: 27.0, z: -0.96, r: 35.6, estimated: false }  # 전문 지식
+  knowledge: { s: 27.0, z: -0.96, r: 35.5, estimated: false }  # 전문 지식
   reasoning: { s: 16.0, z: -0.95, r: 35.7, estimated: false }  # 추론
   coding: { s: 9.2, z: -1.07, r: 33.9, estimated: false }  # 코딩
   agentic: { s: 20.1, z: -0.95, r: 35.7, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 2 (Nov)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mistral Large 2 (Nov)
@@ -43,7 +43,7 @@ Mistral · Open · Medium(123B) · 컨텍스트 128k · 종합지능 **None** ·
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 35.6 | -0.96 | 실측 | [[gpqa-diamond]] 48.5859%×0.4, [[humanitys-last-exam]] 3.34%×0.3 |
+| 전문 지식 | 35.5 | -0.96 | 실측 | [[gpqa-diamond]] 48.5859%×0.4, [[humanitys-last-exam]] 3.34%×0.3 |
 | 추론 | 35.7 | -0.95 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 48.5859%×1.0, [[humanitys-last-exam]] 3.34%×1.0 |
 | 코딩 | 33.9 | -1.07 | 실측 | [[terminal-bench]] 6.06061%×0.5 |
 | 에이전트 | 35.7 | -0.95 | 실측 | [[tau2-bench]] 30.7018%×1.0, [[terminal-bench]] 6.06061%×1.0 |

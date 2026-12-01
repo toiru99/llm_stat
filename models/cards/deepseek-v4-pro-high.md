@@ -13,7 +13,7 @@ params_b: 1600
 is_reasoning: true
 radar:
   knowledge: { s: 73.3, z: 1.29, r: 69.4, estimated: false }  # 전문 지식
-  reasoning: { s: 56.0, z: 1.04, r: 65.5, estimated: false }  # 추론
+  reasoning: { s: 56.0, z: 1.03, r: 65.5, estimated: false }  # 추론
   coding: { s: 63.2, z: 0.75, r: 61.2, estimated: false }  # 코딩
   agentic: { s: 69.5, z: 0.79, r: 61.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # DeepSeek V4 Pro (high)
@@ -44,7 +44,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **None** · 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 69.4 | +1.29 | 실측 | [[gpqa-diamond]] 90.5051%×0.4, [[humanitys-last-exam]] 35.2178%×0.3 |
-| 추론 | 65.5 | +1.04 | 실측 | [[critpt]] 10%×1.0, [[gpqa-diamond]] 90.5051%×1.0, [[humanitys-last-exam]] 35.2178%×1.0 |
+| 추론 | 65.5 | +1.03 | 실측 | [[critpt]] 10%×1.0, [[gpqa-diamond]] 90.5051%×1.0, [[humanitys-last-exam]] 35.2178%×1.0 |
 | 코딩 | 61.2 | +0.75 | 실측 | [[terminal-bench]] 41.6667%×0.5 |
 | 에이전트 | 61.8 | +0.79 | 실측 | [[gdpval]] 1159.86 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 26.1856%×1.0, [[terminal-bench]] 41.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

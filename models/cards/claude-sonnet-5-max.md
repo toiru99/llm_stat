@@ -5,14 +5,14 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.54
-output_speed_tps: 105.074444149252
+output_speed_tps: 105.183839531943
 context_window: 1000000
 status: past
 size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 77.3, z: 1.48, r: 72.2, estimated: false }  # 전문 지식
+  knowledge: { s: 77.3, z: 1.48, r: 72.3, estimated: false }  # 전문 지식
   reasoning: { s: 65.4, z: 1.5, r: 72.5, estimated: false }  # 추론
   coding: { s: 77.9, z: 1.24, r: 68.6, estimated: false }  # 코딩
   agentic: { s: 77.5, z: 1.07, r: 66.0, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Claude Sonnet 5 (max)
@@ -37,13 +37,13 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 105.074444149252 t/s · TTFT 126.350910325133s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 105.183839531943 t/s · TTFT 134.153807398472s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 72.2 | +1.48 | 실측 | [[gpqa-diamond]] 91.1111%×0.4, [[humanitys-last-exam]] 41.2882%×0.3 |
+| 전문 지식 | 72.3 | +1.48 | 실측 | [[gpqa-diamond]] 91.1111%×0.4, [[humanitys-last-exam]] 41.2882%×0.3 |
 | 추론 | 72.5 | +1.5 | 실측 | [[critpt]] 16.8571%×1.0, [[gpqa-diamond]] 91.1111%×1.0, [[humanitys-last-exam]] 41.2882%×1.0 |
 | 코딩 | 68.6 | +1.24 | 실측 | [[scicode]] 54.2824%×1.0 |
 | 에이전트 | 66.0 | +1.07 | 실측 | [[gdpval]] 1469.64 Elo×1.0, [[tau3-banking]] 37.3196%×1.0 |

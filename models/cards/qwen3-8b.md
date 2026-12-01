@@ -12,8 +12,8 @@ size_class: Small
 params_b: 8.2
 is_reasoning: true
 radar:
-  knowledge: { s: 34.1, z: -0.62, r: 40.8, estimated: false }  # 전문 지식
-  reasoning: { s: 20.2, z: -0.74, r: 38.9, estimated: false }  # 추론
+  knowledge: { s: 34.1, z: -0.62, r: 40.7, estimated: false }  # 전문 지식
+  reasoning: { s: 20.2, z: -0.74, r: 38.8, estimated: false }  # 추론
   coding: { s: 24.1, z: -0.57, r: 41.4, estimated: false }  # 코딩
   agentic: { s: 14.1, z: -1.17, r: 32.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3 8B
@@ -43,8 +43,8 @@ Alibaba · Open · Small(8.2B) · 컨텍스트 131k · 종합지능 **None** · 
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 40.8 | -0.62 | 실측 | [[gpqa-diamond]] 58.8889%×0.4, [[humanitys-last-exam]] 3.89%×0.3 |
-| 추론 | 38.9 | -0.74 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 58.8889%×1.0, [[humanitys-last-exam]] 3.89%×1.0 |
+| 전문 지식 | 40.7 | -0.62 | 실측 | [[gpqa-diamond]] 58.8889%×0.4, [[humanitys-last-exam]] 3.89%×0.3 |
+| 추론 | 38.8 | -0.74 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 58.8889%×1.0, [[humanitys-last-exam]] 3.89%×1.0 |
 | 코딩 | 41.4 | -0.57 | 실측 | [[scicode]] 27.8935%×1.0, [[terminal-bench]] 2.27273%×0.5 |
 | 에이전트 | 32.5 | -1.17 | 실측 | [[gdpval]] -41.44 Elo×1.0, [[tau2-bench]] 27.7778%×1.0, [[tau3-banking]] 4.74227%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

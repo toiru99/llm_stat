@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.79
-output_speed_tps: 85.8577404848107
+output_speed_tps: 111.22868906133812
 context_window: 256000
 status: past
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 1000
 is_reasoning: true
 radar:
   knowledge: { s: 62.3, z: 0.75, r: 61.3, estimated: false }  # 전문 지식
-  reasoning: { s: 41.3, z: 0.31, r: 54.6, estimated: false }  # 추론
+  reasoning: { s: 41.3, z: 0.3, r: 54.6, estimated: false }  # 추론
   coding: { s: 47.1, z: 0.2, r: 53.1, estimated: false }  # 코딩
   agentic: { s: 70.5, z: 0.82, r: 62.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K2 Thinking
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Kimi K2 Thinking
@@ -37,14 +37,14 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.6 · 출력 $2.5 · 혼합 $0.79/1M · 85.8577404848107 t/s · TTFT 4.58185137247506s · 256k ctx`
+`입력 $0.6 · 출력 $2.5 · 혼합 $0.79/1M · 111.22868906133812 t/s · TTFT 5.30940384668144s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 61.3 | +0.75 | 실측 | [[gpqa-diamond]] 83.8384%×0.4, [[humanitys-last-exam]] 23.8184%×0.3 |
-| 추론 | 54.6 | +0.31 | 실측 | [[critpt]] 2.57143%×1.0, [[gpqa-diamond]] 83.8384%×1.0, [[humanitys-last-exam]] 23.8184%×1.0 |
+| 추론 | 54.6 | +0.3 | 실측 | [[critpt]] 2.57143%×1.0, [[gpqa-diamond]] 83.8384%×1.0, [[humanitys-last-exam]] 23.8184%×1.0 |
 | 코딩 | 53.1 | +0.2 | 실측 | [[terminal-bench]] 31.0606%×0.5 |
 | 에이전트 | 62.3 | +0.82 | 실측 | [[tau2-bench]] 92.9825%×1.0, [[terminal-bench]] 31.0606%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

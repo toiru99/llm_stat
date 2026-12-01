@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: false
 radar:
   knowledge: { s: 63.1, z: 0.79, r: 61.9, estimated: false }  # 전문 지식
-  reasoning: { s: 40.5, z: 0.27, r: 54.0, estimated: false }  # 추론
+  reasoning: { s: 40.5, z: 0.26, r: 54.0, estimated: false }  # 추론
   coding: { s: 13.8, z: -0.92, r: 36.2, estimated: false }  # 코딩
   agentic: { s: 51.2, z: 0.14, r: 52.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — KAT-Coder-Pro V1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # KAT-Coder-Pro V1
@@ -44,7 +44,7 @@ KwaiKAT · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None** 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 61.9 | +0.79 | 실측 | [[gpqa-diamond]] 76.3636%×0.4, [[humanitys-last-exam]] 33.6423%×0.3 |
-| 추론 | 54.0 | +0.27 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.3636%×1.0, [[humanitys-last-exam]] 33.6423%×1.0 |
+| 추론 | 54.0 | +0.26 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.3636%×1.0, [[humanitys-last-exam]] 33.6423%×1.0 |
 | 코딩 | 36.2 | -0.92 | 실측 | [[terminal-bench]] 9.09091%×0.5 |
 | 에이전트 | 52.1 | +0.14 | 실측 | [[gdpval]] 738.26 Elo×1.0, [[tau2-bench]] 88.5965%×1.0, [[terminal-bench]] 9.09091%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

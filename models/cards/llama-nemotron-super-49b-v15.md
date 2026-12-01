@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
-  instruction: { s: 35.0, z: -0.64, r: 40.3, estimated: false }  # 지시 따르기
+  instruction: { s: 35.0, z: -0.65, r: 40.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Llama Nemotron Super 49B v1.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Llama Nemotron Super 49B v1.5
@@ -50,7 +50,7 @@ NVIDIA · Open · Medium(49B) · 컨텍스트 128k · 종합지능 **None** · �
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |
-| 지시 따르기 | 40.3 | -0.64 | 실측 | [[ifbench]] 37.0068%×1.0 |
+| 지시 따르기 | 40.3 | -0.65 | 실측 | [[ifbench]] 37.0068%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

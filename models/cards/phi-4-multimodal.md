@@ -5,15 +5,15 @@ creator: Microsoft
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.104
-output_speed_tps: 21.0771093921182
+output_speed_tps: 21.732343328058
 context_window: 128000
 status: current
 size_class: Small
 params_b: 5.6
 is_reasoning: false
 radar:
-  knowledge: { s: 16.7, z: -1.46, r: 28.0, estimated: false }  # 전문 지식
-  reasoning: { s: 15.2, z: -0.99, r: 35.2, estimated: false }  # 추론
+  knowledge: { s: 16.7, z: -1.47, r: 28.0, estimated: false }  # 전문 지식
+  reasoning: { s: 15.2, z: -0.99, r: 35.1, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Phi-4 Multimodal
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Phi-4 Multimodal
@@ -37,14 +37,14 @@ Microsoft · Open · Small(5.6B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.08 · 출력 $0.32 · 혼합 $0.104/1M · 21.0771093921182 t/s · TTFT 0.368031437088275s · 128k ctx`
+`입력 $0.08 · 출력 $0.32 · 혼합 $0.104/1M · 21.732343328058 t/s · TTFT 0.506847002631631s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 28.0 | -1.46 | 실측 | [[gpqa-diamond]] 31.5152%×0.4, [[humanitys-last-exam]] 5%×0.3 |
-| 추론 | 35.2 | -0.99 | 실측 | [[gpqa-diamond]] 31.5152%×1.0, [[humanitys-last-exam]] 5%×1.0 |
+| 전문 지식 | 28.0 | -1.47 | 실측 | [[gpqa-diamond]] 31.5152%×0.4, [[humanitys-last-exam]] 5%×0.3 |
+| 추론 | 35.1 | -0.99 | 실측 | [[gpqa-diamond]] 31.5152%×1.0, [[humanitys-last-exam]] 5%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

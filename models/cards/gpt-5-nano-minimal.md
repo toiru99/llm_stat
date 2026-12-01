@@ -5,14 +5,14 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.0535
-output_speed_tps: 134.079267063541
+output_speed_tps: 139.743338365807
 context_window: 400000
 status: past
 size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 23.5, z: -1.13, r: 33.1, estimated: false }  # 전문 지식
+  knowledge: { s: 23.5, z: -1.13, r: 33.0, estimated: false }  # 전문 지식
   reasoning: { s: 14.1, z: -1.05, r: 34.3, estimated: false }  # 추론
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
   agentic: { s: 18.2, z: -1.02, r: 34.7, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5 nano (minimal)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-5 nano (minimal)
@@ -37,13 +37,13 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $0.05 · 출력 $0.4 · 혼합 $0.0535/1M · 134.079267063541 t/s · TTFT 1.4108304374453s · 400k ctx`
+`입력 $0.05 · 출력 $0.4 · 혼합 $0.0535/1M · 139.743338365807 t/s · TTFT 1.36591368287865s · 400k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 33.1 | -1.13 | 실측 | [[gpqa-diamond]] 42.8283%×0.4, [[humanitys-last-exam]] 3.98517%×0.3 |
+| 전문 지식 | 33.0 | -1.13 | 실측 | [[gpqa-diamond]] 42.8283%×0.4, [[humanitys-last-exam]] 3.98517%×0.3 |
 | 추론 | 34.3 | -1.05 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 42.8283%×1.0, [[humanitys-last-exam]] 3.98517%×1.0 |
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 34.7 | -1.02 | 실측 | [[tau2-bench]] 25.731%×1.0, [[terminal-bench]] 6.81818%×1.0 |

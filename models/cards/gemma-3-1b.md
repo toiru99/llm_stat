@@ -12,7 +12,7 @@ size_class: Tiny
 params_b: 1
 is_reasoning: false
 radar:
-  knowledge: { s: 11.7, z: -1.7, r: 24.4, estimated: false }  # 전문 지식
+  knowledge: { s: 11.7, z: -1.71, r: 24.4, estimated: false }  # 전문 지식
   reasoning: { s: 7.3, z: -1.38, r: 29.2, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 5.3, z: -1.47, r: 27.9, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3 1B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemma 3 1B
@@ -43,7 +43,7 @@ Google · Open · Tiny(1B) · 컨텍스트 32k · 종합지능 **None** · ⚠�
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 24.4 | -1.7 | 실측 | [[gpqa-diamond]] 23.7374%×0.4, [[humanitys-last-exam]] 5.32901%×0.3 |
+| 전문 지식 | 24.4 | -1.71 | 실측 | [[gpqa-diamond]] 23.7374%×0.4, [[humanitys-last-exam]] 5.32901%×0.3 |
 | 추론 | 29.2 | -1.38 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 23.7374%×1.0, [[humanitys-last-exam]] 5.32901%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 27.9 | -1.47 | 실측 | [[tau2-bench]] 10.5263%×1.0, [[terminal-bench]] 0%×1.0 |

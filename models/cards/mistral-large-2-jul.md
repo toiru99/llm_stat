@@ -13,7 +13,7 @@ params_b: 123
 is_reasoning: false
 radar:
   knowledge: { s: 25.8, z: -1.02, r: 34.7, estimated: false }  # 전문 지식
-  reasoning: { s: 22.9, z: -0.61, r: 40.9, estimated: false }  # 추론
+  reasoning: { s: 22.9, z: -0.61, r: 40.8, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 33.3, z: -0.49, r: 42.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 2 (Jul)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mistral Large 2 (Jul)
@@ -44,7 +44,7 @@ Mistral · Open · Medium(123B) · 컨텍스트 128k · 종합지능 **None** ·
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 34.7 | -1.02 | 실측 | [[gpqa-diamond]] 47.1717%×0.4, [[humanitys-last-exam]] 2.95%×0.3 |
-| 추론 | 40.9 | -0.61 | 실측 | [[gpqa-diamond]] 47.1717%×1.0, [[humanitys-last-exam]] 2.95%×1.0 |
+| 추론 | 40.8 | -0.61 | 실측 | [[gpqa-diamond]] 47.1717%×1.0, [[humanitys-last-exam]] 2.95%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 42.7 | -0.49 | 실측 | [[tau2-bench]] 33.0409%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

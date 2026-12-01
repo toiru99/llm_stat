@@ -13,7 +13,7 @@ params_b: 15
 is_reasoning: true
 radar:
   knowledge: { s: 47.7, z: 0.04, r: 50.7, estimated: false }  # 전문 지식
-  reasoning: { s: 29.2, z: -0.3, r: 45.6, estimated: false }  # 추론
+  reasoning: { s: 29.2, z: -0.3, r: 45.5, estimated: false }  # 추론
   coding: { s: 21.8, z: -0.65, r: 40.3, estimated: false }  # 코딩
   agentic: { s: 45.9, z: -0.05, r: 49.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Apriel-v1.6-15B-Thinker
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Apriel-v1.6-15B-Thinker
@@ -44,7 +44,7 @@ ServiceNow · Open · Small(15B) · 컨텍스트 128k · 종합지능 **None**
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 50.7 | +0.04 | 실측 | [[gpqa-diamond]] 73.3333%×0.4, [[humanitys-last-exam]] 10.797%×0.3 |
-| 추론 | 45.6 | -0.3 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 73.3333%×1.0, [[humanitys-last-exam]] 10.797%×1.0 |
+| 추론 | 45.5 | -0.3 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 73.3333%×1.0, [[humanitys-last-exam]] 10.797%×1.0 |
 | 코딩 | 40.3 | -0.65 | 실측 | [[terminal-bench]] 14.3939%×0.5 |
 | 에이전트 | 49.3 | -0.05 | 실측 | [[tau2-bench]] 69.2982%×1.0, [[terminal-bench]] 14.3939%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

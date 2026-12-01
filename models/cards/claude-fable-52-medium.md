@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 56.3220356596468
 price_blended_usd_1m: 5.74
-output_speed_tps: 108.952639483139
+output_speed_tps: 107.151228929914
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 83.1, z: 1.77, r: 76.5, estimated: false }  # 전문 지식
-  reasoning: { s: 84.8, z: 2.46, r: 87.0, estimated: false }  # 추론
+  reasoning: { s: 84.8, z: 2.46, r: 86.9, estimated: false }  # 추론
   coding: { s: 86.9, z: 1.54, r: 73.2, estimated: false }  # 코딩
   agentic: { s: 87.8, z: 1.43, r: 71.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5.2 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Claude Fable 5.2 (medium)
@@ -37,14 +37,14 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **56.3220
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 108.952639483139 t/s · TTFT 11.5950914624083s · 1M ctx` · 가성비 9.8
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 107.151228929914 t/s · TTFT 12.3786025764897s · 1M ctx` · 가성비 9.8
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 76.5 | +1.77 | 실측 | [[humanitys-last-exam]] 61.9092%×0.3 |
-| 추론 | 87.0 | +2.46 | 실측 | [[critpt]] 30.8571%×1.0, [[humanitys-last-exam]] 61.9092%×1.0 |
+| 추론 | 86.9 | +2.46 | 실측 | [[critpt]] 30.8571%×1.0, [[humanitys-last-exam]] 61.9092%×1.0 |
 | 코딩 | 73.2 | +1.54 | 실측 | [[scicode]] 59.7222%×1.0 |
 | 에이전트 | 71.5 | +1.43 | 실측 | [[gdpval]] 1590.56 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

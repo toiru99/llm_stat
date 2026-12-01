@@ -5,14 +5,14 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.067
-output_speed_tps: 357.832975795484
+output_speed_tps: 345.359058078815
 context_window: 1000000
 status: past
 size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 38.2, z: -0.42, r: 43.8, estimated: false }  # 전문 지식
+  knowledge: { s: 38.2, z: -0.42, r: 43.7, estimated: false }  # 전문 지식
   reasoning: { s: 22.9, z: -0.61, r: 40.9, estimated: false }  # 추론
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
   agentic: { s: 12.7, z: -1.21, r: 31.8, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 2.5 Flash-Lite
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 2.5 Flash-Lite
@@ -37,13 +37,13 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 357.832975795484 t/s · TTFT 13.5810626850334s · 1M ctx`
+`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 345.359058078815 t/s · TTFT 13.5464082899861s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 43.8 | -0.42 | 실측 | [[gpqa-diamond]] 62.5253%×0.4, [[humanitys-last-exam]] 6.81186%×0.3 |
+| 전문 지식 | 43.7 | -0.42 | 실측 | [[gpqa-diamond]] 62.5253%×0.4, [[humanitys-last-exam]] 6.81186%×0.3 |
 | 추론 | 40.9 | -0.61 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 62.5253%×1.0, [[humanitys-last-exam]] 6.81186%×1.0 |
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
 | 에이전트 | 31.8 | -1.21 | 실측 | [[tau2-bench]] 18.4211%×1.0, [[terminal-bench]] 4.54545%×1.0 |

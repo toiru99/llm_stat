@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
-  instruction: { s: 32.8, z: -0.74, r: 39.0, estimated: false }  # 지시 따르기
+  instruction: { s: 32.8, z: -0.74, r: 38.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Nanbeige4.1-3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Nanbeige4.1-3B
@@ -50,7 +50,7 @@ Nanbeige · Open · Tiny(3.9B) · 컨텍스트 256k · 종합지능 **None**
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
-| 지시 따르기 | 39.0 | -0.74 | 실측 | [[ifbench]] 35.4422%×1.0 |
+| 지시 따르기 | 38.9 | -0.74 | 실측 | [[ifbench]] 35.4422%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

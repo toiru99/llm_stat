@@ -5,7 +5,7 @@ creator: Microsoft
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.0975
-output_speed_tps: 21.0932849245646
+output_speed_tps: 20.9385274142368
 context_window: 128000
 status: current
 size_class: Tiny
@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 17.3, z: -1.24, r: 31.4, estimated: false }  # 긴문맥
-  instruction: { s: 12.6, z: -1.57, r: 26.4, estimated: false }  # 지시 따르기
+  instruction: { s: 12.6, z: -1.58, r: 26.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Phi-4 Mini
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Phi-4 Mini
@@ -37,7 +37,7 @@ Microsoft · Open · Tiny(3.8B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 에이전트, 지시 따르기
 
 ## 실용 지표
-`입력 $0.075 · 출력 $0.3 · 혼합 $0.0975/1M · 21.0932849245646 t/s · TTFT 4.71253594487692s · 128k ctx`
+`입력 $0.075 · 출력 $0.3 · 혼합 $0.0975/1M · 20.9385274142368 t/s · TTFT 4.7029015675405s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -50,7 +50,7 @@ Microsoft · Open · Tiny(3.8B) · 컨텍스트 128k · 종합지능 **None**
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 31.4 | -1.24 | 실측 | [[aa-lcr]] 15.3333%×1.0 |
-| 지시 따르기 | 26.4 | -1.57 | 실측 | [[ifbench]] 21.0884%×1.0 |
+| 지시 따르기 | 26.4 | -1.58 | 실측 | [[ifbench]] 21.0884%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

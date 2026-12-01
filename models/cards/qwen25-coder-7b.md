@@ -12,7 +12,7 @@ size_class: Small
 params_b: 7.6
 is_reasoning: false
 radar:
-  knowledge: { s: 18.2, z: -1.39, r: 29.2, estimated: false }  # 전문 지식
+  knowledge: { s: 18.2, z: -1.39, r: 29.1, estimated: false }  # 전문 지식
   reasoning: { s: 16.6, z: -0.92, r: 36.1, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen2.5 Coder 7B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen2.5 Coder 7B
@@ -43,7 +43,7 @@ Alibaba · Open · Small(7.6B) · 컨텍스트 131k · 종합지능 **None** · 
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 29.2 | -1.39 | 실측 | [[gpqa-diamond]] 33.9394%×0.4, [[humanitys-last-exam]] 4.89%×0.3 |
+| 전문 지식 | 29.1 | -1.39 | 실측 | [[gpqa-diamond]] 33.9394%×0.4, [[humanitys-last-exam]] 4.89%×0.3 |
 | 추론 | 36.1 | -0.92 | 실측 | [[gpqa-diamond]] 33.9394%×1.0, [[humanitys-last-exam]] 4.89%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

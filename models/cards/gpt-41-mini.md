@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.31
-output_speed_tps: 66.1737220314288
+output_speed_tps: 61.9122052512456
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: false
 radar:
   knowledge: { s: 39.7, z: -0.34, r: 44.8, estimated: false }  # 전문 지식
-  reasoning: { s: 23.6, z: -0.57, r: 41.4, estimated: false }  # 추론
+  reasoning: { s: 23.6, z: -0.58, r: 41.4, estimated: false }  # 추론
   coding: { s: 11.5, z: -1.0, r: 35.0, estimated: false }  # 코딩
   agentic: { s: 26.2, z: -0.74, r: 38.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4.1 mini
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-4.1 mini
@@ -37,14 +37,14 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.4 · 출력 $1.6 · 혼합 $0.31/1M · 66.1737220314288 t/s · TTFT 2.11227961917763s · 1M ctx`
+`입력 $0.4 · 출력 $1.6 · 혼합 $0.31/1M · 61.9122052512456 t/s · TTFT 1.88317979181382s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 44.8 | -0.34 | 실측 | [[gpqa-diamond]] 66.3636%×0.4, [[humanitys-last-exam]] 5.02%×0.3 |
-| 추론 | 41.4 | -0.57 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 66.3636%×1.0, [[humanitys-last-exam]] 5.02%×1.0 |
+| 추론 | 41.4 | -0.58 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 66.3636%×1.0, [[humanitys-last-exam]] 5.02%×1.0 |
 | 코딩 | 35.0 | -1.0 | 실측 | [[terminal-bench]] 7.57576%×0.5 |
 | 에이전트 | 38.9 | -0.74 | 실측 | [[gdpval]] 277.18 Elo×1.0, [[tau2-bench]] 52.924%×1.0, [[tau3-banking]] 5.36082%×1.0, [[terminal-bench]] 7.57576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

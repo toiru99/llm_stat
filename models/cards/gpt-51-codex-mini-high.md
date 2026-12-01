@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.2675
-output_speed_tps: 145.947015573817
+output_speed_tps: 146.134423943522
 context_window: 400000
 status: past
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 57.5, z: 0.52, r: 57.8, estimated: false }  # 전문 지식
-  reasoning: { s: 35.5, z: 0.02, r: 50.3, estimated: false }  # 추론
+  reasoning: { s: 35.5, z: 0.02, r: 50.2, estimated: false }  # 추론
   coding: { s: 50.6, z: 0.32, r: 54.8, estimated: false }  # 코딩
   agentic: { s: 57.0, z: 0.35, r: 55.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.1 Codex mini (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-5.1 Codex mini (high)
@@ -37,14 +37,14 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $0.25 · 출력 $2.0 · 혼합 $0.2675/1M · 145.947015573817 t/s · TTFT 11.4338119550834s · 400k ctx`
+`입력 $0.25 · 출력 $2.0 · 혼합 $0.2675/1M · 146.134423943522 t/s · TTFT 12.1858924303417s · 400k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 57.8 | +0.52 | 실측 | [[gpqa-diamond]] 81.3131%×0.4, [[humanitys-last-exam]] 18.4893%×0.3 |
-| 추론 | 50.3 | +0.02 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 81.3131%×1.0, [[humanitys-last-exam]] 18.4893%×1.0 |
+| 추론 | 50.2 | +0.02 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 81.3131%×1.0, [[humanitys-last-exam]] 18.4893%×1.0 |
 | 코딩 | 54.8 | +0.32 | 실측 | [[terminal-bench]] 33.3333%×0.5 |
 | 에이전트 | 55.2 | +0.35 | 실측 | [[tau2-bench]] 62.8655%×1.0, [[terminal-bench]] 33.3333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

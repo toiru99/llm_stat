@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 63.8, z: -0.39, r: 44.2, estimated: false }  # 멀티모달
   long_context: { s: 49.6, z: -0.25, r: 46.3, estimated: false }  # 긴문맥
-  instruction: { s: 46.7, z: -0.16, r: 47.7, estimated: false }  # 지시 따르기
+  instruction: { s: 46.7, z: -0.16, r: 47.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 4 Sonnet (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Claude 4 Sonnet (non-reasoning)
@@ -50,7 +50,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 44.2 | -0.39 | 실측 | [[mmmu-pro]] 62.3699%×1.0 |
 | 긴문맥 | 46.3 | -0.25 | 실측 | [[aa-lcr]] 44%×1.0 |
-| 지시 따르기 | 47.7 | -0.16 | 실측 | [[ifbench]] 45.3741%×1.0 |
+| 지시 따르기 | 47.6 | -0.16 | 실측 | [[ifbench]] 45.3741%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

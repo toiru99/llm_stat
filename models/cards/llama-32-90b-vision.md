@@ -12,7 +12,7 @@ size_class: Medium
 params_b: 90
 is_reasoning: false
 radar:
-  knowledge: { s: 24.1, z: -1.1, r: 33.5, estimated: false }  # 전문 지식
+  knowledge: { s: 24.1, z: -1.1, r: 33.4, estimated: false }  # 전문 지식
   reasoning: { s: 21.7, z: -0.67, r: 39.9, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.2 90B (Vision)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Llama 3.2 90B (Vision)
@@ -43,7 +43,7 @@ Meta · Open · Medium(90B) · 컨텍스트 128k · 종합지능 **None**
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 33.5 | -1.1 | 실측 | [[gpqa-diamond]] 43.2323%×0.4, [[humanitys-last-exam]] 4.49%×0.3 |
+| 전문 지식 | 33.4 | -1.1 | 실측 | [[gpqa-diamond]] 43.2323%×0.4, [[humanitys-last-exam]] 4.49%×0.3 |
 | 추론 | 39.9 | -0.67 | 실측 | [[gpqa-diamond]] 43.2323%×1.0, [[humanitys-last-exam]] 4.49%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

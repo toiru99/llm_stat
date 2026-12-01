@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.178
-output_speed_tps: 117.550862708195
+output_speed_tps: 117.234733453272
 context_window: 262144
 status: current
 size_class: Small
@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 69.7, z: -0.09, r: 48.7, estimated: false }  # 멀티모달
   long_context: { s: 51.9, z: -0.18, r: 47.3, estimated: false }  # 긴문맥
-  instruction: { s: 36.1, z: -0.6, r: 41.1, estimated: false }  # 지시 따르기
+  instruction: { s: 36.1, z: -0.6, r: 41.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 9B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3.5 9B (non-reasoning)
@@ -37,7 +37,7 @@ Alibaba · Open · Small(9.7B) · 컨텍스트 262k · 종합지능 **None**
 - **약점**: 코딩, 지시 따르기
 
 ## 실용 지표
-`입력 $0.17 · 출력 $0.25 · 혼합 $0.178/1M · 117.550862708195 t/s · TTFT 1.38361809812333s · 262k ctx`
+`입력 $0.17 · 출력 $0.25 · 혼합 $0.178/1M · 117.234733453272 t/s · TTFT 1.31148987684285s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -50,7 +50,7 @@ Alibaba · Open · Small(9.7B) · 컨텍스트 262k · 종합지능 **None**
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 48.7 | -0.09 | 실측 | [[mmmu-pro]] 66.763%×1.0 |
 | 긴문맥 | 47.3 | -0.18 | 실측 | [[aa-lcr]] 46%×1.0 |
-| 지시 따르기 | 41.1 | -0.6 | 실측 | [[ifbench]] 37.8231%×1.0 |
+| 지시 따르기 | 41.0 | -0.6 | 실측 | [[ifbench]] 37.8231%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

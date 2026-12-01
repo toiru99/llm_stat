@@ -12,7 +12,7 @@ size_class: Medium
 params_b: 49
 is_reasoning: false
 radar:
-  knowledge: { s: 29.3, z: -0.85, r: 37.3, estimated: false }  # 전문 지식
+  knowledge: { s: 29.3, z: -0.85, r: 37.2, estimated: false }  # 전문 지식
   reasoning: { s: 17.4, z: -0.88, r: 36.8, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.3 Nemotron Super 49B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Llama 3.3 Nemotron Super 49B (non-reasoning)
@@ -43,7 +43,7 @@ NVIDIA · Open · Medium(49B) · 컨텍스트 128k · 종합지능 **None** · �
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 37.3 | -0.85 | 실측 | [[gpqa-diamond]] 51.7172%×0.4, [[humanitys-last-exam]] 3.81%×0.3 |
+| 전문 지식 | 37.2 | -0.85 | 실측 | [[gpqa-diamond]] 51.7172%×0.4, [[humanitys-last-exam]] 3.81%×0.3 |
 | 추론 | 36.8 | -0.88 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 51.7172%×1.0, [[humanitys-last-exam]] 3.81%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 25.1 | -1.66 | 실측 | [[terminal-bench]] 0%×1.0 |

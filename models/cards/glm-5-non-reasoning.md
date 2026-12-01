@@ -5,14 +5,14 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.66
-output_speed_tps: 60.9281317473259
+output_speed_tps: 66.0228467936091
 context_window: 200000
 status: past
 size_class: Large
 params_b: 744
 is_reasoning: false
 radar:
-  knowledge: { s: 41.4, z: -0.26, r: 46.1, estimated: false }  # 전문 지식
+  knowledge: { s: 41.4, z: -0.26, r: 46.0, estimated: false }  # 전문 지식
   reasoning: { s: 24.9, z: -0.51, r: 42.3, estimated: false }  # 추론
   coding: { s: 59.8, z: 0.63, r: 59.5, estimated: false }  # 코딩
   agentic: { s: 79.0, z: 1.12, r: 66.8, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GLM-5 (non-reasoning)
@@ -37,13 +37,13 @@ Z AI · Open · Large(744B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 - **약점**: 긴문맥, 추론
 
 ## 실용 지표
-`입력 $1.0 · 출력 $3.2 · 혼합 $0.66/1M · 60.9281317473259 t/s · TTFT 2.50543515076666s · 200k ctx`
+`입력 $1.0 · 출력 $3.2 · 혼합 $0.66/1M · 66.0228467936091 t/s · TTFT 1.99505899685553s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 46.1 | -0.26 | 실측 | [[gpqa-diamond]] 66.5657%×0.4, [[humanitys-last-exam]] 7.64597%×0.3 |
+| 전문 지식 | 46.0 | -0.26 | 실측 | [[gpqa-diamond]] 66.5657%×0.4, [[humanitys-last-exam]] 7.64597%×0.3 |
 | 추론 | 42.3 | -0.51 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 66.5657%×1.0, [[humanitys-last-exam]] 7.64597%×1.0 |
 | 코딩 | 59.5 | +0.63 | 실측 | [[terminal-bench]] 39.3939%×0.5 |
 | 에이전트 | 66.8 | +1.12 | 실측 | [[tau2-bench]] 97.3684%×1.0, [[terminal-bench]] 39.3939%×1.0 |

@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-11-30 · 제작사 61곳 · current 294 + past 476 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-01 · 제작사 61곳 · current 294 + past 477 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 770개)
+## 모델 목록 (종합지능 내림차순, 771개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -94,7 +94,7 @@
 * [GPT-6.1 Terra (low)](cards/gpt-61-terra-low.md) - 종합지능 29.4169280792131
 * [MiniMax-M3.1-Flash](cards/minimax-m31-flash.md) - 종합지능 29.0595214290458
 * [DeepSeek V4.1 Flash 1017 (high)](cards/deepseek-v41-flash-1017-high.md) - 종합지능 28.7447492550503
-* [Step 5 Preview](cards/step-5-preview.md) - 종합지능 28.5161663448339
+* [Step 5 Preview](cards/step-5-preview.md) - 종합지능 28.5161663448339 · past
 * [Qwen3.8-Flash-Next](cards/qwen38-flash-next.md) - 종합지능 28.4739925645252
 * [JoyAI-VL-Preview](cards/joyai-vl-preview.md) - 종합지능 27.9178174068843
 * [GPT-6 Luna (max)](cards/gpt-6-luna-max.md) - 종합지능 27.8552004938153
@@ -196,6 +196,7 @@
 * [DeepSeek V3.2 Exp (non-reasoning)](cards/deepseek-v32-exp-non-reasoning.md) - 종합지능 None · past
 * [GPT-5.6 Sol (low)](cards/gpt-56-sol-low.md) - 종합지능 None · past
 * [Qwen3 Coder 480B](cards/qwen3-coder-480b.md) - 종합지능 None · past
+* [Nemotron 3.5 Bolt E4B](cards/nemotron-35-bolt-e4b.md) - 종합지능 None
 * [Qwen3.5 2B (non-reasoning)](cards/qwen35-2b-non-reasoning.md) - 종합지능 None
 * [Devstral 2](cards/devstral-2.md) - 종합지능 None · past
 * [Claude 3.5 Sonnet (Oct)](cards/claude-35-sonnet-oct.md) - 종합지능 None · past

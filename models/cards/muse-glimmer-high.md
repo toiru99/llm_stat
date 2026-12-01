@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: 6.31022664307401
 price_blended_usd_1m: 0.208
-output_speed_tps: 92.4960500730537
+output_speed_tps: 93.0987697930563
 context_window: 131072
 status: current
 size_class: Small
@@ -13,7 +13,7 @@ params_b: 30
 is_reasoning: true
 radar:
   knowledge: { s: 61.0, z: 0.69, r: 60.3, estimated: false }  # 전문 지식
-  reasoning: { s: 40.3, z: 0.26, r: 53.9, estimated: false }  # 추론
+  reasoning: { s: 40.3, z: 0.26, r: 53.8, estimated: false }  # 추론
   coding: { s: 62.5, z: 0.72, r: 60.8, estimated: false }  # 코딩
   agentic: { s: 49.1, z: 0.07, r: 51.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Glimmer (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Muse Glimmer (high)
@@ -37,14 +37,14 @@ Meta · Open · Small(30B) · 컨텍스트 131k · 종합지능 **6.310226643074
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 92.4960500730537 t/s · TTFT 1.21279119022786s · 131k ctx` · 가성비 30.3
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 93.0987697930563 t/s · TTFT 1.19200905587887s · 131k ctx` · 가성비 30.3
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 60.3 | +0.69 | 실측 | [[gpqa-diamond]] 83.5354%×0.4, [[humanitys-last-exam]] 21.9648%×0.3 |
-| 추론 | 53.9 | +0.26 | 실측 | [[critpt]] 2.57143%×1.0, [[gpqa-diamond]] 83.5354%×1.0, [[humanitys-last-exam]] 21.9648%×1.0 |
+| 추론 | 53.8 | +0.26 | 실측 | [[critpt]] 2.57143%×1.0, [[gpqa-diamond]] 83.5354%×1.0, [[humanitys-last-exam]] 21.9648%×1.0 |
 | 코딩 | 60.8 | +0.72 | 실측 | [[scicode]] 44.9074%×1.0 |
 | 에이전트 | 51.0 | +0.07 | 실측 | [[gdpval]] 791.93 Elo×1.0, [[tau3-banking]] 23.5052%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

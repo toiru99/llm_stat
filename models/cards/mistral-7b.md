@@ -5,14 +5,14 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.155
-output_speed_tps: 101.385823870679
+output_speed_tps: 101.729453732296
 context_window: 8192
 status: past
 size_class: Small
 params_b: 7
 is_reasoning: false
 radar:
-  knowledge: { s: 7.2, z: -1.92, r: 21.2, estimated: false }  # 전문 지식
+  knowledge: { s: 7.2, z: -1.92, r: 21.1, estimated: false }  # 전문 지식
   reasoning: { s: 4.6, z: -1.52, r: 27.2, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral 7B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mistral 7B
@@ -37,13 +37,13 @@ Mistral · Open · Small(7B) · 컨텍스트 8k · 종합지능 **None** · ⚠�
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.2 · 혼합 $0.155/1M · 101.385823870679 t/s · TTFT 0.428726659199879s · 8k ctx`
+`입력 $0.15 · 출력 $0.2 · 혼합 $0.155/1M · 101.729453732296 t/s · TTFT 0.423338979416599s · 8k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 21.2 | -1.92 | 실측 | [[gpqa-diamond]] 17.6768%×0.4, [[humanitys-last-exam]] 4.55%×0.3 |
+| 전문 지식 | 21.1 | -1.92 | 실측 | [[gpqa-diamond]] 17.6768%×0.4, [[humanitys-last-exam]] 4.55%×0.3 |
 | 추론 | 27.2 | -1.52 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 17.6768%×1.0, [[humanitys-last-exam]] 4.55%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 25.1 | -1.66 | 실측 | [[tau2-bench]] 0%×1.0 |

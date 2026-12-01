@@ -5,14 +5,14 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 98.8616897126743
+output_speed_tps: 100.394954185378
 context_window: 128000
 status: past
 size_class: Tiny
 params_b: 4.3
 is_reasoning: false
 radar:
-  knowledge: { s: 15.2, z: -1.53, r: 27.0, estimated: false }  # 전문 지식
+  knowledge: { s: 15.2, z: -1.54, r: 27.0, estimated: false }  # 전문 지식
   reasoning: { s: 9.4, z: -1.28, r: 30.8, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
   agentic: { s: 2.2, z: -1.58, r: 26.2, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3 4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemma 3 4B
@@ -37,13 +37,13 @@ Google · Open · Tiny(4.3B) · 컨텍스트 128k · 종합지능 **None** · �
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 98.8616897126743 t/s · TTFT 1.43168856998332s · 128k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 100.394954185378 t/s · TTFT 1.43865280689167s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 27.0 | -1.53 | 실측 | [[gpqa-diamond]] 29.0909%×0.4, [[humanitys-last-exam]] 5.29%×0.3 |
+| 전문 지식 | 27.0 | -1.54 | 실측 | [[gpqa-diamond]] 29.0909%×0.4, [[humanitys-last-exam]] 5.29%×0.3 |
 | 추론 | 30.8 | -1.28 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 29.0909%×1.0, [[humanitys-last-exam]] 5.29%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
 | 에이전트 | 26.2 | -1.58 | 실측 | [[tau2-bench]] 4.97076%×1.0, [[tau3-banking]] 0.412371%×1.0, [[terminal-bench]] 0.757576%×1.0 |

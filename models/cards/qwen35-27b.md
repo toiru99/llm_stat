@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.51
-output_speed_tps: 25.1376622849224
+output_speed_tps: 24.7878105269773
 context_window: 262144
 status: past
 size_class: Small
@@ -13,7 +13,7 @@ params_b: 27.8
 is_reasoning: true
 radar:
   knowledge: { s: 63.6, z: 0.82, r: 62.2, estimated: false }  # 전문 지식
-  reasoning: { s: 40.5, z: 0.26, r: 54.0, estimated: false }  # 추론
+  reasoning: { s: 40.5, z: 0.26, r: 53.9, estimated: false }  # 추론
   coding: { s: 49.4, z: 0.28, r: 54.2, estimated: false }  # 코딩
   agentic: { s: 72.1, z: 0.88, r: 63.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 27B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3.5 27B
@@ -37,14 +37,14 @@ Alibaba · Open · Small(27.8B) · 컨텍스트 262k · 종합지능 **None** ·
 - **약점**: 코딩, 추론
 
 ## 실용 지표
-`입력 $0.3 · 출력 $2.4 · 혼합 $0.51/1M · 25.1376622849224 t/s · TTFT 12.3133368433665s · 262k ctx`
+`입력 $0.3 · 출력 $2.4 · 혼합 $0.51/1M · 24.7878105269773 t/s · TTFT 12.3154242726499s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 62.2 | +0.82 | 실측 | [[gpqa-diamond]] 85.7576%×0.4, [[humanitys-last-exam]] 23.911%×0.3 |
-| 추론 | 54.0 | +0.26 | 실측 | [[critpt]] 0.853061%×1.0, [[gpqa-diamond]] 85.7576%×1.0, [[humanitys-last-exam]] 23.911%×1.0 |
+| 추론 | 53.9 | +0.26 | 실측 | [[critpt]] 0.853061%×1.0, [[gpqa-diamond]] 85.7576%×1.0, [[humanitys-last-exam]] 23.911%×1.0 |
 | 코딩 | 54.2 | +0.28 | 실측 | [[terminal-bench]] 32.5758%×0.5 |
 | 에이전트 | 63.1 | +0.88 | 실측 | [[tau2-bench]] 93.8596%×1.0, [[terminal-bench]] 32.5758%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

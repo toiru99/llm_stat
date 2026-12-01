@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2475
-output_speed_tps: 151.845994818931
+output_speed_tps: 156.910804589232
 context_window: 262144
 status: past
 size_class: Small
@@ -13,7 +13,7 @@ params_b: 30.5
 is_reasoning: false
 radar:
   knowledge: { s: 29.3, z: -0.85, r: 37.2, estimated: false }  # 전문 지식
-  reasoning: { s: 17.4, z: -0.88, r: 36.8, estimated: false }  # 추론
+  reasoning: { s: 17.4, z: -0.88, r: 36.7, estimated: false }  # 추론
   coding: { s: 23.0, z: -0.61, r: 40.9, estimated: false }  # 코딩
   agentic: { s: 28.9, z: -0.64, r: 40.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Coder 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3 Coder 30B A3B
@@ -37,14 +37,14 @@ Alibaba · Open · Small(30.5B) · 컨텍스트 262k · 종합지능 **None** ·
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $0.19 · 출력 $0.765 · 혼합 $0.2475/1M · 151.845994818931 t/s · TTFT 1.6792318623167s · 262k ctx`
+`입력 $0.19 · 출력 $0.765 · 혼합 $0.2475/1M · 156.910804589232 t/s · TTFT 1.208456313315039s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 37.2 | -0.85 | 실측 | [[gpqa-diamond]] 51.6162%×0.4, [[humanitys-last-exam]] 3.84615%×0.3 |
-| 추론 | 36.8 | -0.88 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 51.6162%×1.0, [[humanitys-last-exam]] 3.84615%×1.0 |
+| 추론 | 36.7 | -0.88 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 51.6162%×1.0, [[humanitys-last-exam]] 3.84615%×1.0 |
 | 코딩 | 40.9 | -0.61 | 실측 | [[terminal-bench]] 15.1515%×0.5 |
 | 에이전트 | 40.3 | -0.64 | 실측 | [[tau2-bench]] 34.5029%×1.0, [[terminal-bench]] 15.1515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

@@ -13,19 +13,19 @@ params_b: 4.5
 is_reasoning: true
 radar:
   knowledge: { s: 22.9, z: -1.16, r: 32.6, estimated: false }  # 전문 지식
-  reasoning: { s: 20.7, z: -0.72, r: 39.3, estimated: false }  # 추론
+  reasoning: { s: 20.7, z: -0.72, r: 39.2, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 11.8, z: -1.25, r: 31.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
-  instruction: { s: 18.8, z: -1.31, r: 30.3, estimated: false }  # 지시 따르기
+  instruction: { s: 18.8, z: -1.32, r: 30.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.1 Nemotron Nano 4B v1.1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Llama 3.1 Nemotron Nano 4B v1.1
@@ -44,13 +44,13 @@ NVIDIA · Open · Small(4.5B) · 컨텍스트 128k · 종합지능 **None** · �
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 32.6 | -1.16 | 실측 | [[gpqa-diamond]] 40.8081%×0.4, [[humanitys-last-exam]] 5.18999%×0.3 |
-| 추론 | 39.3 | -0.72 | 실측 | [[gpqa-diamond]] 40.8081%×1.0, [[humanitys-last-exam]] 5.18999%×1.0 |
+| 추론 | 39.2 | -0.72 | 실측 | [[gpqa-diamond]] 40.8081%×1.0, [[humanitys-last-exam]] 5.18999%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 31.3 | -1.25 | 실측 | [[tau2-bench]] 11.6959%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
-| 지시 따르기 | 30.3 | -1.31 | 실측 | [[ifbench]] 25.5102%×1.0 |
+| 지시 따르기 | 30.2 | -1.32 | 실측 | [[ifbench]] 25.5102%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

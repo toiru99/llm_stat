@@ -4,8 +4,8 @@ title: MiniMax M1 80k
 creator: MiniMax
 license: Open
 intelligence_index: None
-price_blended_usd_1m: 0.715
-output_speed_tps: 51.9576182377985
+price_blended_usd_1m: None
+output_speed_tps: None
 context_window: 1000000
 status: past
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 456
 is_reasoning: true
 radar:
   knowledge: { s: 44.2, z: -0.13, r: 48.1, estimated: false }  # 전문 지식
-  reasoning: { s: 26.7, z: -0.42, r: 43.7, estimated: false }  # 추론
+  reasoning: { s: 26.7, z: -0.42, r: 43.6, estimated: false }  # 추론
   coding: { s: 4.6, z: -1.23, r: 31.6, estimated: false }  # 코딩
   agentic: { s: 19.6, z: -0.97, r: 35.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax M1 80k
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # MiniMax M1 80k
@@ -37,14 +37,14 @@ MiniMax · Open · Large(456B) · 컨텍스트 1M · 종합지능 **None** · �
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.55 · 출력 $2.2 · 혼합 $0.715/1M · 51.9576182377985 t/s · TTFT 6.49444117866642s · 1M ctx`
+`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 48.1 | -0.13 | 실측 | [[gpqa-diamond]] 69.697%×0.4, [[humanitys-last-exam]] 8.89713%×0.3 |
-| 추론 | 43.7 | -0.42 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 69.697%×1.0, [[humanitys-last-exam]] 8.89713%×1.0 |
+| 추론 | 43.6 | -0.42 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 69.697%×1.0, [[humanitys-last-exam]] 8.89713%×1.0 |
 | 코딩 | 31.6 | -1.23 | 실측 | [[terminal-bench]] 3.0303%×0.5 |
 | 에이전트 | 35.4 | -0.97 | 실측 | [[tau2-bench]] 34.2105%×1.0, [[terminal-bench]] 3.0303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

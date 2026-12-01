@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 78.9, z: 0.65, r: 59.8, estimated: false }  # 긴문맥
-  instruction: { s: 45.6, z: -0.2, r: 47.0, estimated: false }  # 지시 따르기
+  instruction: { s: 45.6, z: -0.2, r: 46.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Ring-2.6-1T
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Ring-2.6-1T
@@ -50,7 +50,7 @@ InclusionAI · Open · Large(1000B) · 컨텍스트 262k · 종합지능 **None*
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 59.8 | +0.65 | 실측 | [[aa-lcr]] 70%×1.0 |
-| 지시 따르기 | 47.0 | -0.2 | 실측 | [[ifbench]] 44.5578%×1.0 |
+| 지시 따르기 | 46.9 | -0.2 | 실측 | [[ifbench]] 44.5578%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

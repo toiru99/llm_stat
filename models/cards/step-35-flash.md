@@ -5,7 +5,7 @@ creator: StepFun
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.064
-output_speed_tps: 112.268523682392
+output_speed_tps: 104.374607074554
 context_window: 256000
 status: past
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 196
 is_reasoning: true
 radar:
   knowledge: { s: 60.2, z: 0.65, r: 59.8, estimated: false }  # 전문 지식
-  reasoning: { s: 39.7, z: 0.23, r: 53.4, estimated: false }  # 추론
+  reasoning: { s: 39.7, z: 0.22, r: 53.4, estimated: false }  # 추론
   coding: { s: 41.4, z: 0.01, r: 50.2, estimated: false }  # 코딩
   agentic: { s: 68.3, z: 0.75, r: 61.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Step 3.5 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Step 3.5 Flash
@@ -37,14 +37,14 @@ StepFun · Open · Large(196B) · 컨텍스트 256k · 종합지능 **None** · 
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.3 · 혼합 $0.064/1M · 112.268523682392 t/s · TTFT 3.87845542994996s · 256k ctx`
+`입력 $0.1 · 출력 $0.3 · 혼합 $0.064/1M · 104.374607074554 t/s · TTFT 3.83193618371385s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 59.8 | +0.65 | 실측 | [[gpqa-diamond]] 83.1313%×0.4, [[humanitys-last-exam]] 21.1307%×0.3 |
-| 추론 | 53.4 | +0.23 | 실측 | [[critpt]] 2.46939%×1.0, [[gpqa-diamond]] 83.1313%×1.0, [[humanitys-last-exam]] 21.1307%×1.0 |
+| 추론 | 53.4 | +0.22 | 실측 | [[critpt]] 2.46939%×1.0, [[gpqa-diamond]] 83.1313%×1.0, [[humanitys-last-exam]] 21.1307%×1.0 |
 | 코딩 | 50.2 | +0.01 | 실측 | [[terminal-bench]] 27.2727%×0.5 |
 | 에이전트 | 61.2 | +0.75 | 실측 | [[tau2-bench]] 94.4444%×1.0, [[terminal-bench]] 27.2727%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

@@ -12,8 +12,8 @@ size_class: Small
 params_b: 21
 is_reasoning: true
 radar:
-  knowledge: { s: 31.9, z: -0.72, r: 39.1, estimated: false }  # 전문 지식
-  reasoning: { s: 19.1, z: -0.8, r: 38.1, estimated: false }  # 추론
+  knowledge: { s: 31.9, z: -0.73, r: 39.1, estimated: false }  # 전문 지식
+  reasoning: { s: 19.1, z: -0.8, r: 38.0, estimated: false }  # 추론
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
   agentic: { s: 48.8, z: 0.06, r: 50.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Tri-21B-think Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Tri-21B-think Preview
@@ -43,8 +43,8 @@ Trillion Labs · Open · Small(21B) · 컨텍스트 32k · 종합지능 **None**
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 39.1 | -0.72 | 실측 | [[gpqa-diamond]] 53.8384%×0.4, [[humanitys-last-exam]] 5.7924%×0.3 |
-| 추론 | 38.1 | -0.8 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 53.8384%×1.0, [[humanitys-last-exam]] 5.7924%×1.0 |
+| 전문 지식 | 39.1 | -0.73 | 실측 | [[gpqa-diamond]] 53.8384%×0.4, [[humanitys-last-exam]] 5.7924%×0.3 |
+| 추론 | 38.0 | -0.8 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 53.8384%×1.0, [[humanitys-last-exam]] 5.7924%×1.0 |
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
 | 에이전트 | 50.8 | +0.06 | 실측 | [[tau2-bench]] 93.2749%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

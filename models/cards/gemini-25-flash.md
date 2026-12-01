@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.331
-output_speed_tps: 204.66531674473
+output_speed_tps: 205.019147652429
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 72.8, z: 0.07, r: 51.0, estimated: false }  # 멀티모달
   long_context: { s: 73.7, z: 0.49, r: 57.3, estimated: false }  # 긴문맥
-  instruction: { s: 53.6, z: 0.13, r: 52.0, estimated: false }  # 지시 따르기
+  instruction: { s: 53.6, z: 0.13, r: 51.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 2.5 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 2.5 Flash
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $2.5 · 혼합 $0.331/1M · 204.66531674473 t/s · TTFT 11.7969336339833s · 1M ctx`
+`입력 $0.3 · 출력 $2.5 · 혼합 $0.331/1M · 205.019147652429 t/s · TTFT 11.1110670476861s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -50,7 +50,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 51.0 | +0.07 | 실측 | [[mmmu-pro]] 69.0751%×1.0 |
 | 긴문맥 | 57.3 | +0.49 | 실측 | [[aa-lcr]] 65.3333%×1.0 |
-| 지시 따르기 | 52.0 | +0.13 | 실측 | [[ifbench]] 50.2721%×1.0 |
+| 지시 따르기 | 51.9 | +0.13 | 실측 | [[ifbench]] 50.2721%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

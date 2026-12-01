@@ -12,7 +12,7 @@ size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 19.4, z: -1.33, r: 30.1, estimated: false }  # 전문 지식
+  knowledge: { s: 19.4, z: -1.33, r: 30.0, estimated: false }  # 전문 지식
   reasoning: { s: 17.4, z: -0.88, r: 36.8, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 1.5 Pro (May)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 1.5 Pro (May)
@@ -43,7 +43,7 @@ Google · Proprietary · Unknown · 컨텍스트 2M · 종합지능 **None** · 
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 30.1 | -1.33 | 실측 | [[gpqa-diamond]] 37.0707%×0.4, [[humanitys-last-exam]] 3.48%×0.3 |
+| 전문 지식 | 30.0 | -1.33 | 실측 | [[gpqa-diamond]] 37.0707%×0.4, [[humanitys-last-exam]] 3.48%×0.3 |
 | 추론 | 36.8 | -0.88 | 실측 | [[gpqa-diamond]] 37.0707%×1.0, [[humanitys-last-exam]] 3.48%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

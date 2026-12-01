@@ -13,7 +13,7 @@ params_b: 300
 is_reasoning: false
 radar:
   knowledge: { s: 48.5, z: 0.08, r: 51.2, estimated: false }  # 전문 지식
-  reasoning: { s: 28.5, z: -0.33, r: 45.1, estimated: false }  # 추론
+  reasoning: { s: 28.5, z: -0.33, r: 45.0, estimated: false }  # 추론
   coding: { s: 9.2, z: -1.07, r: 33.9, estimated: false }  # 코딩
   agentic: { s: 4.6, z: -1.5, r: 27.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — ERNIE 4.5 300B A47B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # ERNIE 4.5 300B A47B
@@ -44,7 +44,7 @@ Baidu · Open · Large(300B) · 컨텍스트 131k · 종합지능 **None**
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 51.2 | +0.08 | 실측 | [[gpqa-diamond]] 81.1111%×0.4, [[humanitys-last-exam]] 3.33642%×0.3 |
-| 추론 | 45.1 | -0.33 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 81.1111%×1.0, [[humanitys-last-exam]] 3.33642%×1.0 |
+| 추론 | 45.0 | -0.33 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 81.1111%×1.0, [[humanitys-last-exam]] 3.33642%×1.0 |
 | 코딩 | 33.9 | -1.07 | 실측 | [[terminal-bench]] 6.06061%×0.5 |
 | 에이전트 | 27.5 | -1.5 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 6.06061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

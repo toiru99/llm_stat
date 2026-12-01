@@ -12,7 +12,7 @@ size_class: Small
 params_b: 7
 is_reasoning: false
 radar:
-  knowledge: { s: 10.9, z: -1.74, r: 23.9, estimated: false }  # 전문 지식
+  knowledge: { s: 10.9, z: -1.74, r: 23.8, estimated: false }  # 전문 지식
   reasoning: { s: 10.2, z: -1.24, r: 31.4, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — OpenChat 3.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # OpenChat 3.5
@@ -43,7 +43,7 @@ OpenChat · Open · Small(7B) · 컨텍스트 8k · 종합지능 **None** · ⚠
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 23.9 | -1.74 | 실측 | [[gpqa-diamond]] 23.0303%×0.4, [[humanitys-last-exam]] 4.79%×0.3 |
+| 전문 지식 | 23.8 | -1.74 | 실측 | [[gpqa-diamond]] 23.0303%×0.4, [[humanitys-last-exam]] 4.79%×0.3 |
 | 추론 | 31.4 | -1.24 | 실측 | [[gpqa-diamond]] 23.0303%×1.0, [[humanitys-last-exam]] 4.79%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

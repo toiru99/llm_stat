@@ -12,7 +12,7 @@ size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 25.3, z: -1.04, r: 34.4, estimated: false }  # 전문 지식
+  knowledge: { s: 25.3, z: -1.04, r: 34.3, estimated: false }  # 전문 지식
   reasoning: { s: 22.5, z: -0.63, r: 40.6, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 1.5 Flash (Sep)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Gemini 1.5 Flash (Sep)
@@ -43,7 +43,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 34.4 | -1.04 | 실측 | [[gpqa-diamond]] 46.2626%×0.4, [[humanitys-last-exam]] 3.17%×0.3 |
+| 전문 지식 | 34.3 | -1.04 | 실측 | [[gpqa-diamond]] 46.2626%×0.4, [[humanitys-last-exam]] 3.17%×0.3 |
 | 추론 | 40.6 | -0.63 | 실측 | [[gpqa-diamond]] 46.2626%×1.0, [[humanitys-last-exam]] 3.17%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |

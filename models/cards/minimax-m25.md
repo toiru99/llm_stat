@@ -5,7 +5,7 @@ creator: MiniMax
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2115
-output_speed_tps: 55.4009141379416
+output_speed_tps: 52.4634015353808
 context_window: 204800
 status: past
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 230
 is_reasoning: true
 radar:
   knowledge: { s: 61.0, z: 0.69, r: 60.4, estimated: false }  # 전문 지식
-  reasoning: { s: 38.9, z: 0.18, r: 52.8, estimated: false }  # 추론
+  reasoning: { s: 38.9, z: 0.18, r: 52.7, estimated: false }  # 추론
   coding: { s: 52.9, z: 0.4, r: 56.0, estimated: false }  # 코딩
   agentic: { s: 74.5, z: 0.96, r: 64.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M2.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # MiniMax-M2.5
@@ -37,14 +37,14 @@ MiniMax · Open · Large(230B) · 컨텍스트 204k · 종합지능 **None** · 
 - **약점**: 코딩, 추론
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.2115/1M · 55.4009141379416 t/s · TTFT 3.95217037168331s · 204k ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.2115/1M · 52.4634015353808 t/s · TTFT 3.95455899188059s · 204k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 60.4 | +0.69 | 실측 | [[gpqa-diamond]] 84.8485%×0.4, [[humanitys-last-exam]] 20.5283%×0.3 |
-| 추론 | 52.8 | +0.18 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 84.8485%×1.0, [[humanitys-last-exam]] 20.5283%×1.0 |
+| 추론 | 52.7 | +0.18 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 84.8485%×1.0, [[humanitys-last-exam]] 20.5283%×1.0 |
 | 코딩 | 56.0 | +0.4 | 실측 | [[terminal-bench]] 34.8485%×0.5 |
 | 에이전트 | 64.4 | +0.96 | 실측 | [[tau2-bench]] 95.3216%×1.0, [[terminal-bench]] 34.8485%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

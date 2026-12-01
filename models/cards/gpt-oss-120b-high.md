@@ -4,8 +4,8 @@ title: gpt-oss-120b (high)
 creator: OpenAI
 license: Open
 intelligence_index: 3.81981165137417
-price_blended_usd_1m: 0.16
-output_speed_tps: 208.723150653989
+price_blended_usd_1m: 0.1775
+output_speed_tps: 186.490163267004
 context_window: 131072
 status: current
 size_class: Medium
@@ -13,7 +13,7 @@ params_b: 117
 is_reasoning: true
 radar:
   knowledge: { s: 56.0, z: 0.45, r: 56.8, estimated: false }  # 전문 지식
-  reasoning: { s: 35.9, z: 0.04, r: 50.5, estimated: false }  # 추론
+  reasoning: { s: 35.9, z: 0.03, r: 50.5, estimated: false }  # 추론
   coding: { s: 41.6, z: 0.02, r: 50.3, estimated: false }  # 코딩
   agentic: { s: 42.9, z: -0.15, r: 47.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — gpt-oss-120b (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # gpt-oss-120b (high)
@@ -37,14 +37,14 @@ OpenAI · Open · Medium(117B) · 컨텍스트 131k · 종합지능 **3.81981165
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.6 · 혼합 $0.16/1M · 208.723150653989 t/s · TTFT 1.33492714583725s · 131k ctx` · 가성비 23.9
+`입력 $0.15 · 출력 $0.6 · 혼합 $0.1775/1M · 186.490163267004 t/s · TTFT 1.331722555562025s · 131k ctx` · 가성비 21.5
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 56.8 | +0.45 | 실측 | [[gpqa-diamond]] 78.1818%×0.4, [[humanitys-last-exam]] 19.6015%×0.3 |
-| 추론 | 50.5 | +0.04 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 78.1818%×1.0, [[humanitys-last-exam]] 19.6015%×1.0 |
+| 추론 | 50.5 | +0.03 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 78.1818%×1.0, [[humanitys-last-exam]] 19.6015%×1.0 |
 | 코딩 | 50.3 | +0.02 | 실측 | [[scicode]] 34.0278%×1.0, [[terminal-bench]] 23.4848%×0.5 |
 | 에이전트 | 47.7 | -0.15 | 실측 | [[gdpval]] 615.54 Elo×1.0, [[tau2-bench]] 65.7895%×1.0, [[tau3-banking]] 12.7835%×1.0, [[terminal-bench]] 23.4848%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

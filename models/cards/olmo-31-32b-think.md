@@ -12,7 +12,7 @@ size_class: Small
 params_b: 32.2
 is_reasoning: true
 radar:
-  knowledge: { s: 35.6, z: -0.54, r: 41.9, estimated: false }  # 전문 지식
+  knowledge: { s: 35.6, z: -0.54, r: 41.8, estimated: false }  # 전문 지식
   reasoning: { s: 21.4, z: -0.69, r: 39.7, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Olmo 3.1 32B Think
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Olmo 3.1 32B Think
@@ -43,7 +43,7 @@ Allen Institute for AI · Open · Small(32.2B) · 컨텍스트 65k · 종합지�
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 41.9 | -0.54 | 실측 | [[gpqa-diamond]] 59.0909%×0.4, [[humanitys-last-exam]] 6.25579%×0.3 |
+| 전문 지식 | 41.8 | -0.54 | 실측 | [[gpqa-diamond]] 59.0909%×0.4, [[humanitys-last-exam]] 6.25579%×0.3 |
 | 추론 | 39.7 | -0.69 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 59.0909%×1.0, [[humanitys-last-exam]] 6.25579%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 25.1 | -1.66 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |

@@ -4,8 +4,8 @@ title: o4-mini (high)
 creator: OpenAI
 license: Proprietary
 intelligence_index: None
-price_blended_usd_1m: 0.8525
-output_speed_tps: 101.939932154461
+price_blended_usd_1m: None
+output_speed_tps: None
 context_window: 200000
 status: past
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 54.4, z: 0.37, r: 55.5, estimated: false }  # 전문 지식
-  reasoning: { s: 34.0, z: -0.06, r: 49.2, estimated: false }  # 추론
+  reasoning: { s: 34.0, z: -0.06, r: 49.1, estimated: false }  # 추론
   coding: { s: 23.0, z: -0.61, r: 40.9, estimated: false }  # 코딩
   agentic: { s: 39.5, z: -0.27, r: 46.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — o4-mini (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # o4-mini (high)
@@ -37,14 +37,14 @@ OpenAI · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None** �
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $1.1 · 출력 $4.4 · 혼합 $0.8525/1M · 101.939932154461 t/s · TTFT 25.6325293493332s · 200k ctx`
+`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 55.5 | +0.37 | 실측 | [[gpqa-diamond]] 78.3838%×0.4, [[humanitys-last-exam]] 16.5431%×0.3 |
-| 추론 | 49.2 | -0.06 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 78.3838%×1.0, [[humanitys-last-exam]] 16.5431%×1.0 |
+| 추론 | 49.1 | -0.06 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 78.3838%×1.0, [[humanitys-last-exam]] 16.5431%×1.0 |
 | 코딩 | 40.9 | -0.61 | 실측 | [[terminal-bench]] 15.1515%×0.5 |
 | 에이전트 | 46.0 | -0.27 | 실측 | [[tau2-bench]] 55.5556%×1.0, [[terminal-bench]] 15.1515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

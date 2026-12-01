@@ -5,7 +5,7 @@ creator: IBM
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.0475
-output_speed_tps: 76.8838424872068
+output_speed_tps: 77.0690392819748
 context_window: 131072
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.2 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Granite 4.2 8B
@@ -37,7 +37,7 @@ IBM · Open · Small(8B) · 컨텍스트 131k · 종합지능 **None**
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.25 · 혼합 $0.0475/1M · 76.8838424872068 t/s · TTFT 1.94831484908167s · 131k ctx`
+`입력 $0.06 · 출력 $0.25 · 혼합 $0.0475/1M · 77.0690392819748 t/s · TTFT 1.95943848466693s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

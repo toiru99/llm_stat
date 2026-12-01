@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.375
-output_speed_tps: 107.906255520596
+output_speed_tps: 104.459619064354
 context_window: 128000
 status: past
 size_class: Unknown
@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 55.7, z: -0.8, r: 38.0, estimated: false }  # 멀티모달
   long_context: { s: 46.2, z: -0.35, r: 44.7, estimated: false }  # 긴문맥
-  instruction: { s: 33.5, z: -0.7, r: 39.5, estimated: false }  # 지시 따르기
+  instruction: { s: 33.5, z: -0.71, r: 39.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4o (Aug)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-4o (Aug)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $2.5 · 출력 $10.0 · 혼합 $2.375/1M · 107.906255520596 t/s · TTFT 1.76156947001911s · 128k ctx`
+`입력 $2.5 · 출력 $10.0 · 혼합 $2.375/1M · 104.459619064354 t/s · TTFT 1.80728505723738s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -50,7 +50,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 38.0 | -0.8 | 실측 | [[mmmu-pro]] 56.3006%×1.0 |
 | 긴문맥 | 44.7 | -0.35 | 실측 | [[aa-lcr]] 41%×1.0 |
-| 지시 따르기 | 39.5 | -0.7 | 실측 | [[ifbench]] 35.9864%×1.0 |
+| 지시 따르기 | 39.4 | -0.71 | 실측 | [[ifbench]] 35.9864%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

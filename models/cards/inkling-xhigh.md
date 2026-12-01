@@ -5,7 +5,7 @@ creator: Thinking Machines
 license: Open
 intelligence_index: 12.5286749220451
 price_blended_usd_1m: 0.724
-output_speed_tps: 94.0256112711101
+output_speed_tps: 105.984578922775
 context_window: 1000000
 status: current
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 975
 is_reasoning: true
 radar:
   knowledge: { s: 69.2, z: 1.09, r: 66.3, estimated: false }  # 전문 지식
-  reasoning: { s: 48.9, z: 0.68, r: 60.3, estimated: false }  # 추론
+  reasoning: { s: 48.9, z: 0.68, r: 60.2, estimated: false }  # 추론
   coding: { s: 65.9, z: 0.84, r: 62.6, estimated: false }  # 코딩
   agentic: { s: 60.9, z: 0.48, r: 57.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Inkling (xhigh)
@@ -37,16 +37,16 @@ Thinking Machines · Open · Large(975B) · 컨텍스트 1M · 종합지능 **12
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $1.0 · 출력 $4.05 · 혼합 $0.724/1M · 94.0256112711101 t/s · TTFT 1.78294731731265s · 1M ctx` · 가성비 17.3
+`입력 $1.0 · 출력 $4.05 · 혼합 $0.724/1M · 105.984578922775 t/s · TTFT 1.62094577855271s · 1M ctx` · 가성비 17.3
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 66.3 | +1.09 | 실측 | [[gpqa-diamond]] 87.1717%×0.4, [[humanitys-last-exam]] 31.8814%×0.3 |
-| 추론 | 60.3 | +0.68 | 실측 | [[critpt]] 5.42857%×1.0, [[gpqa-diamond]] 87.1717%×1.0, [[humanitys-last-exam]] 31.8814%×1.0 |
+| 추론 | 60.2 | +0.68 | 실측 | [[critpt]] 5.42857%×1.0, [[gpqa-diamond]] 87.1717%×1.0, [[humanitys-last-exam]] 31.8814%×1.0 |
 | 코딩 | 62.6 | +0.84 | 실측 | [[scicode]] 46.9907%×1.0 |
-| 에이전트 | 57.3 | +0.48 | 실측 | [[gdpval]] 1080.53 Elo×1.0, [[tau3-banking]] 29.0722%×1.0 |
+| 에이전트 | 57.3 | +0.48 | 실측 | [[gdpval]] 1080.74 Elo×1.0, [[tau3-banking]] 29.0722%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 55.5 | +0.37 | 실측 | [[mmmu-pro]] 73.4682%×1.0 |
 | 긴문맥 | 63.6 | +0.9 | 실측 | [[aa-lcr]] 77.3333%×1.0 |

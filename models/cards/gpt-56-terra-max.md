@@ -5,15 +5,15 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 32.242346264636
 price_blended_usd_1m: 1.74
-output_speed_tps: 107.117702066684
+output_speed_tps: 104.07213130858
 context_window: 1000000
 status: past
 size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 79.2, z: 1.57, r: 73.6, estimated: false }  # 전문 지식
-  reasoning: { s: 78.9, z: 2.18, r: 82.6, estimated: false }  # 추론
+  knowledge: { s: 79.2, z: 1.58, r: 73.6, estimated: false }  # 전문 지식
+  reasoning: { s: 78.9, z: 2.17, r: 82.6, estimated: false }  # 추론
   coding: { s: 81.8, z: 1.37, r: 70.6, estimated: false }  # 코딩
   agentic: { s: 83.7, z: 1.29, r: 69.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Terra (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-5.6 Terra (max)
@@ -37,14 +37,14 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **32.2423462
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 107.117702066684 t/s · TTFT 70.4128541178333s · 1M ctx` · 가성비 18.5
+`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 104.07213130858 t/s · TTFT 78.6960259538962s · 1M ctx` · 가성비 18.5
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 73.6 | +1.57 | 실측 | [[gpqa-diamond]] 92.5253%×0.4, [[humanitys-last-exam]] 42.9101%×0.3 |
-| 추론 | 82.6 | +2.18 | 실측 | [[critpt]] 30%×1.0, [[gpqa-diamond]] 92.5253%×1.0, [[humanitys-last-exam]] 42.9101%×1.0 |
+| 전문 지식 | 73.6 | +1.58 | 실측 | [[gpqa-diamond]] 92.5253%×0.4, [[humanitys-last-exam]] 42.9101%×0.3 |
+| 추론 | 82.6 | +2.17 | 실측 | [[critpt]] 30%×1.0, [[gpqa-diamond]] 92.5253%×1.0, [[humanitys-last-exam]] 42.9101%×1.0 |
 | 코딩 | 70.6 | +1.37 | 실측 | [[scicode]] 54.9769%×1.0, [[terminal-bench]] 57.5758%×0.5 |
 | 에이전트 | 69.3 | +1.29 | 실측 | [[gdpval]] 1460.87 Elo×1.0, [[tau2-bench]] 86.2573%×1.0, [[tau3-banking]] 40.2062%×1.0, [[terminal-bench]] 57.5758%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

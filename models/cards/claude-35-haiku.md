@@ -12,8 +12,8 @@ size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 22.0, z: -1.2, r: 31.9, estimated: false }  # 전문 지식
-  reasoning: { s: 13.1, z: -1.09, r: 33.6, estimated: false }  # 추론
+  knowledge: { s: 22.0, z: -1.21, r: 31.9, estimated: false }  # 전문 지식
+  reasoning: { s: 13.1, z: -1.1, r: 33.6, estimated: false }  # 추론
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
   agentic: { s: 18.5, z: -1.01, r: 34.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 3.5 Haiku
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Claude 3.5 Haiku
@@ -43,8 +43,8 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 31.9 | -1.2 | 실측 | [[gpqa-diamond]] 40.8081%×0.4, [[humanitys-last-exam]] 3.63%×0.3 |
-| 추론 | 33.6 | -1.09 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 40.8081%×1.0, [[humanitys-last-exam]] 3.63%×1.0 |
+| 전문 지식 | 31.9 | -1.21 | 실측 | [[gpqa-diamond]] 40.8081%×0.4, [[humanitys-last-exam]] 3.63%×0.3 |
+| 추론 | 33.6 | -1.1 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 40.8081%×1.0, [[humanitys-last-exam]] 3.63%×1.0 |
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
 | 에이전트 | 34.9 | -1.01 | 실측 | [[gdpval]] 217.64 Elo×1.0, [[tau2-bench]] 24.5614%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

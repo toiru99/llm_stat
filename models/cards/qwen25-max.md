@@ -12,8 +12,8 @@ size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 33.9, z: -0.62, r: 40.6, estimated: false }  # 전문 지식
-  reasoning: { s: 30.2, z: -0.25, r: 46.3, estimated: false }  # 추론
+  knowledge: { s: 33.9, z: -0.63, r: 40.6, estimated: false }  # 전문 지식
+  reasoning: { s: 30.2, z: -0.25, r: 46.2, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen2.5 Max
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen2.5 Max
@@ -43,8 +43,8 @@ Alibaba · Proprietary · Unknown · 컨텍스트 32k · 종합지능 **None** �
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 40.6 | -0.62 | 실측 | [[gpqa-diamond]] 58.6869%×0.4, [[humanitys-last-exam]] 3.82%×0.3 |
-| 추론 | 46.3 | -0.25 | 실측 | [[gpqa-diamond]] 58.6869%×1.0, [[humanitys-last-exam]] 3.82%×1.0 |
+| 전문 지식 | 40.6 | -0.63 | 실측 | [[gpqa-diamond]] 58.6869%×0.4, [[humanitys-last-exam]] 3.82%×0.3 |
+| 추론 | 46.2 | -0.25 | 실측 | [[gpqa-diamond]] 58.6869%×1.0, [[humanitys-last-exam]] 3.82%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |

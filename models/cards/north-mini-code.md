@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: 3.37419757097988
 price_blended_usd_1m: 0
-output_speed_tps: 270.292611222945
+output_speed_tps: 252.780802902042
 context_window: 256000
 status: current
 size_class: Small
@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 42.1, z: -0.48, r: 42.8, estimated: false }  # 긴문맥
-  instruction: { s: 63.8, z: 0.56, r: 58.3, estimated: false }  # 지시 따르기
+  instruction: { s: 63.8, z: 0.55, r: 58.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — North Mini Code
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # North Mini Code
@@ -37,7 +37,7 @@ Cohere · Open · Small(30B) · 컨텍스트 256k · 종합지능 **3.3741975709
 - **약점**: 긴문맥, 에이전트
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 270.292611222945 t/s · TTFT 0.540326843312954s · 256k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 252.780802902042 t/s · TTFT 0.5473527586103s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -50,7 +50,7 @@ Cohere · Open · Small(30B) · 컨텍스트 256k · 종합지능 **3.3741975709
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 42.8 | -0.48 | 실측 | [[aa-lcr]] 37.3333%×1.0 |
-| 지시 따르기 | 58.3 | +0.56 | 실측 | [[ifbench]] 57.551%×1.0 |
+| 지시 따르기 | 58.3 | +0.55 | 실측 | [[ifbench]] 57.551%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

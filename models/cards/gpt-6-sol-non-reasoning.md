@@ -5,14 +5,14 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.54
-output_speed_tps: 111.624260837911
+output_speed_tps: 110.518701578535
 context_window: 1050000
 status: past
 size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 23.7, z: -1.12, r: 33.2, estimated: false }  # 전문 지식
+  knowledge: { s: 23.7, z: -1.12, r: 33.1, estimated: false }  # 전문 지식
   reasoning: { s: 17.4, z: -0.88, r: 36.8, estimated: false }  # 추론
   coding: { s: 66.5, z: 0.86, r: 62.9, estimated: false }  # 코딩
   agentic: { s: 73.0, z: 0.91, r: 63.7, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-6 Sol (non-reasoning)
@@ -37,13 +37,13 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 111.624260837911 t/s · TTFT 1.52788485433331s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 110.518701578535 t/s · TTFT 1.54527977429443s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 33.2 | -1.12 | 실측 | [[humanitys-last-exam]] 18.3967%×0.3 |
+| 전문 지식 | 33.1 | -1.12 | 실측 | [[humanitys-last-exam]] 18.3967%×0.3 |
 | 추론 | 36.8 | -0.88 | 실측 | [[critpt]] 4%×1.0, [[humanitys-last-exam]] 18.3967%×1.0 |
 | 코딩 | 62.9 | +0.86 | 실측 | [[scicode]] 47.338%×1.0 |
 | 에이전트 | 63.7 | +0.91 | 실측 | [[gdpval]] 1253.99 Elo×1.0 |

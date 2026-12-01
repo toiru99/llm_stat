@@ -5,7 +5,7 @@ creator: Xiaomi
 license: Open
 intelligence_index: 26.8287082454669
 price_blended_usd_1m: 0.058
-output_speed_tps: 39.6574515240011
+output_speed_tps: 38.0604872870068
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2.6-Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # MiMo-V2.6-Flash
@@ -37,7 +37,7 @@ Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **26.8287082454
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 39.6574515240011 t/s · TTFT 3.53757292125424s · 1M ctx` · 가성비 462.6
+`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 38.0604872870068 t/s · TTFT 3.80038869014294s · 1M ctx` · 가성비 462.6
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **26.8287082454
 | 전문 지식 | 49.8 | -0.02 | 실측 | [[humanitys-last-exam]] 35.0788%×0.3 |
 | 추론 | 53.6 | +0.24 | 실측 | [[critpt]] 12%×1.0, [[humanitys-last-exam]] 35.0788%×1.0 |
 | 코딩 | 66.1 | +1.08 | 실측 | [[scicode]] 51.2731%×1.0 |
-| 에이전트 | 72.1 | +1.47 | 실측 | [[gdpval]] 1615.72 Elo×1.0 |
+| 에이전트 | 72.1 | +1.47 | 실측 | [[gdpval]] 1615.65 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 55.1 | +0.34 | 실측 | [[mmmu-pro]] 73.0636%×1.0 |
 | 긴문맥 | 62.0 | +0.8 | 실측 | [[aa-lcr]] 74.3333%×1.0 |

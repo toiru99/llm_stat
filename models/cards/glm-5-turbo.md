@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 65.2, z: 0.89, r: 63.4, estimated: false }  # 전문 지식
-  reasoning: { s: 41.3, z: 0.31, r: 54.6, estimated: false }  # 추론
+  reasoning: { s: 41.3, z: 0.3, r: 54.6, estimated: false }  # 추론
   coding: { s: 50.6, z: 0.32, r: 54.8, estimated: false }  # 코딩
   agentic: { s: 75.0, z: 0.98, r: 64.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5-Turbo
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GLM-5-Turbo
@@ -44,7 +44,7 @@ Z AI · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None** · 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 63.4 | +0.89 | 실측 | [[gpqa-diamond]] 84.7475%×0.4, [[humanitys-last-exam]] 27.7572%×0.3 |
-| 추론 | 54.6 | +0.31 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 84.7475%×1.0, [[humanitys-last-exam]] 27.7572%×1.0 |
+| 추론 | 54.6 | +0.3 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 84.7475%×1.0, [[humanitys-last-exam]] 27.7572%×1.0 |
 | 코딩 | 54.8 | +0.32 | 실측 | [[terminal-bench]] 33.3333%×0.5 |
 | 에이전트 | 64.7 | +0.98 | 실측 | [[tau2-bench]] 98.538%×1.0, [[terminal-bench]] 33.3333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

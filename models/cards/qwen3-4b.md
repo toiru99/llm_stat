@@ -13,7 +13,7 @@ params_b: 4
 is_reasoning: true
 radar:
   knowledge: { s: 30.0, z: -0.82, r: 37.8, estimated: false }  # 전문 지식
-  reasoning: { s: 26.8, z: -0.41, r: 43.8, estimated: false }  # 추론
+  reasoning: { s: 26.8, z: -0.42, r: 43.8, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 19.2, z: -0.99, r: 35.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Qwen3 4B
@@ -44,7 +44,7 @@ Alibaba · Open · Tiny(4B) · 컨텍스트 32k · 종합지능 **None** · ⚠�
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 37.8 | -0.82 | 실측 | [[gpqa-diamond]] 52.2222%×0.4, [[humanitys-last-exam]] 4.42%×0.3 |
-| 추론 | 43.8 | -0.41 | 실측 | [[gpqa-diamond]] 52.2222%×1.0, [[humanitys-last-exam]] 4.42%×1.0 |
+| 추론 | 43.8 | -0.42 | 실측 | [[gpqa-diamond]] 52.2222%×1.0, [[humanitys-last-exam]] 4.42%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 35.2 | -0.99 | 실측 | [[tau2-bench]] 19.0058%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

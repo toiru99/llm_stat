@@ -12,8 +12,8 @@ size_class: Large
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 52.2, z: 0.27, r: 54.0, estimated: false }  # 전문 지식
-  reasoning: { s: 41.3, z: 0.3, r: 54.6, estimated: false }  # 추론
+  knowledge: { s: 52.2, z: 0.26, r: 54.0, estimated: false }  # 전문 지식
+  reasoning: { s: 41.3, z: 0.3, r: 54.5, estimated: false }  # 추론
   coding: { s: 67.8, z: 0.9, r: 63.5, estimated: false }  # 코딩
   agentic: { s: 62.9, z: 0.55, r: 58.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Quasar 438B (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Quasar 438B (max)
@@ -43,8 +43,8 @@ Multiverse Computing · Proprietary · Large · 컨텍스트 1M · 종합지능 
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 54.0 | +0.27 | 실측 | [[gpqa-diamond]] 73.2323%×0.4, [[humanitys-last-exam]] 18.6747%×0.3 |
-| 추론 | 54.6 | +0.3 | 실측 | [[critpt]] 9.42857%×1.0, [[gpqa-diamond]] 73.2323%×1.0, [[humanitys-last-exam]] 18.6747%×1.0 |
+| 전문 지식 | 54.0 | +0.26 | 실측 | [[gpqa-diamond]] 73.2323%×0.4, [[humanitys-last-exam]] 18.6747%×0.3 |
+| 추론 | 54.5 | +0.3 | 실측 | [[critpt]] 9.42857%×1.0, [[gpqa-diamond]] 73.2323%×1.0, [[humanitys-last-exam]] 18.6747%×1.0 |
 | 코딩 | 63.5 | +0.9 | 실측 | [[scicode]] 48.1481%×1.0 |
 | 에이전트 | 58.3 | +0.55 | 실측 | [[gdpval]] 1189.28 Elo×1.0, [[tau3-banking]] 28.6598%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

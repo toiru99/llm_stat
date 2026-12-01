@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: 17.4191985300887
 price_blended_usd_1m: 2.31
-output_speed_tps: 40.8609095423193
+output_speed_tps: 38.4341875921334
 context_window: 1048576
 status: past
 size_class: Large
@@ -13,7 +13,7 @@ params_b: 2800
 is_reasoning: true
 radar:
   knowledge: { s: 63.2, z: 0.8, r: 62.0, estimated: false }  # 전문 지식
-  reasoning: { s: 42.5, z: 0.37, r: 55.5, estimated: false }  # 추론
+  reasoning: { s: 42.5, z: 0.36, r: 55.5, estimated: false }  # 추론
   coding: { s: 75.2, z: 1.15, r: 67.3, estimated: false }  # 코딩
   agentic: { s: 74.4, z: 0.96, r: 64.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K3 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Kimi K3 (low)
@@ -37,14 +37,14 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **17.41919853008
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 40.8609095423193 t/s · TTFT 4.99749405288334s · 1M ctx` · 가성비 7.5
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 38.4341875921334 t/s · TTFT 5.31768382001946s · 1M ctx` · 가성비 7.5
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 62.0 | +0.8 | 실측 | [[gpqa-diamond]] 84.2424%×0.4, [[humanitys-last-exam]] 24.9768%×0.3 |
-| 추론 | 55.5 | +0.37 | 실측 | [[critpt]] 3.14286%×1.0, [[gpqa-diamond]] 84.2424%×1.0, [[humanitys-last-exam]] 24.9768%×1.0 |
+| 추론 | 55.5 | +0.36 | 실측 | [[critpt]] 3.14286%×1.0, [[gpqa-diamond]] 84.2424%×1.0, [[humanitys-last-exam]] 24.9768%×1.0 |
 | 코딩 | 67.3 | +1.15 | 실측 | [[scicode]] 52.662%×1.0 |
 | 에이전트 | 64.4 | +0.96 | 실측 | [[gdpval]] 1135.99 Elo×1.0, [[tau3-banking]] 41.6495%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

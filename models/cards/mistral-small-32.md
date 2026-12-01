@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.0875
-output_speed_tps: 34.9576966986899
+output_speed_tps: 34.8297061445569
 context_window: 128000
 status: past
 size_class: Small
@@ -13,7 +13,7 @@ params_b: 24
 is_reasoning: false
 radar:
   knowledge: { s: 28.8, z: -0.87, r: 36.9, estimated: false }  # 전문 지식
-  reasoning: { s: 17.2, z: -0.89, r: 36.6, estimated: false }  # 추론
+  reasoning: { s: 17.2, z: -0.9, r: 36.6, estimated: false }  # 추론
   coding: { s: 27.2, z: -0.47, r: 43.0, estimated: false }  # 코딩
   agentic: { s: 15.3, z: -1.12, r: 33.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Small 3.2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Mistral Small 3.2
@@ -37,14 +37,14 @@ Mistral · Open · Small(24B) · 컨텍스트 128k · 종합지능 **None** · �
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.075 · 출력 $0.2 · 혼합 $0.0875/1M · 34.9576966986899 t/s · TTFT 1.4500702368333s · 128k ctx`
+`입력 $0.075 · 출력 $0.2 · 혼합 $0.0875/1M · 34.8297061445569 t/s · TTFT 0.493560829403259s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 36.9 | -0.87 | 실측 | [[gpqa-diamond]] 50.5051%×0.4, [[humanitys-last-exam]] 4.30955%×0.3 |
-| 추론 | 36.6 | -0.89 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 50.5051%×1.0, [[humanitys-last-exam]] 4.30955%×1.0 |
+| 추론 | 36.6 | -0.9 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 50.5051%×1.0, [[humanitys-last-exam]] 4.30955%×1.0 |
 | 코딩 | 43.0 | -0.47 | 실측 | [[scicode]] 28.588%×1.0, [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 33.2 | -1.12 | 실측 | [[gdpval]] -188.13 Elo×1.0, [[tau2-bench]] 29.5322%×1.0, [[tau3-banking]] 6.18557%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

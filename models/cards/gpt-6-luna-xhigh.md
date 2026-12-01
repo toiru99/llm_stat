@@ -5,14 +5,14 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 23.4508728089378
 price_blended_usd_1m: 0.077
-output_speed_tps: 129.406846354731
+output_speed_tps: 126.219246841696
 context_window: 1000000
 status: current
 size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
-  knowledge: { s: 45.4, z: -0.06, r: 49.0, estimated: false }  # 전문 지식
+  knowledge: { s: 45.4, z: -0.07, r: 49.0, estimated: false }  # 전문 지식
   reasoning: { s: 47.1, z: 0.59, r: 58.9, estimated: false }  # 추론
   coding: { s: 73.7, z: 1.1, r: 66.5, estimated: false }  # 코딩
   agentic: { s: 78.3, z: 1.1, r: 66.4, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Luna (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # GPT-6 Luna (xhigh)
@@ -37,13 +37,13 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **23.4508728
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 129.406846354731 t/s · TTFT 13.6253475065646s · 1M ctx` · 가성비 304.6
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 126.219246841696 t/s · TTFT 15.4614017819052s · 1M ctx` · 가성비 304.6
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 49.0 | -0.06 | 실측 | [[humanitys-last-exam]] 34.3373%×0.3 |
+| 전문 지식 | 49.0 | -0.07 | 실측 | [[humanitys-last-exam]] 34.3373%×0.3 |
 | 추론 | 58.9 | +0.59 | 실측 | [[critpt]] 17.4286%×1.0, [[humanitys-last-exam]] 34.3373%×1.0 |
 | 코딩 | 66.5 | +1.1 | 실측 | [[scicode]] 51.7361%×1.0 |
 | 에이전트 | 66.4 | +1.1 | 실측 | [[gdpval]] 1374.09 Elo×1.0 |

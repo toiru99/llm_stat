@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: false
 radar:
   knowledge: { s: 59.2, z: 0.6, r: 59.1, estimated: false }  # 전문 지식
-  reasoning: { s: 36.4, z: 0.06, r: 51.0, estimated: false }  # 추론
+  reasoning: { s: 36.4, z: 0.06, r: 50.9, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 67.4, z: 0.71, r: 60.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — JT-4.1 Flash 236B A21B 0709 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # JT-4.1 Flash 236B A21B 0709 (non-reasoning)
@@ -44,7 +44,7 @@ China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **None
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 59.1 | +0.6 | 실측 | [[gpqa-diamond]] 84.5455%×0.4, [[humanitys-last-exam]] 17.7943%×0.3 |
-| 추론 | 51.0 | +0.06 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 84.5455%×1.0, [[humanitys-last-exam]] 17.7943%×1.0 |
+| 추론 | 50.9 | +0.06 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 84.5455%×1.0, [[humanitys-last-exam]] 17.7943%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 60.7 | +0.71 | 실측 | [[gdpval]] 1127.53 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

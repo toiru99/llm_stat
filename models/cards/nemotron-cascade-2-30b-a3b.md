@@ -13,7 +13,7 @@ params_b: 31.6
 is_reasoning: true
 radar:
   knowledge: { s: 50.0, z: 0.16, r: 52.3, estimated: false }  # 전문 지식
-  reasoning: { s: 30.9, z: -0.21, r: 46.9, estimated: false }  # 추론
+  reasoning: { s: 30.9, z: -0.21, r: 46.8, estimated: false }  # 추론
   coding: { s: 32.2, z: -0.3, r: 45.5, estimated: false }  # 코딩
   agentic: { s: 38.5, z: -0.3, r: 45.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron Cascade 2 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Nemotron Cascade 2 30B A3B
@@ -44,7 +44,7 @@ NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 52.3 | +0.16 | 실측 | [[gpqa-diamond]] 75.7576%×0.4, [[humanitys-last-exam]] 12.0019%×0.3 |
-| 추론 | 46.9 | -0.21 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 75.7576%×1.0, [[humanitys-last-exam]] 12.0019%×1.0 |
+| 추론 | 46.8 | -0.21 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 75.7576%×1.0, [[humanitys-last-exam]] 12.0019%×1.0 |
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
 | 에이전트 | 45.4 | -0.3 | 실측 | [[gdpval]] 271.98 Elo×1.0, [[tau2-bench]] 53.2164%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

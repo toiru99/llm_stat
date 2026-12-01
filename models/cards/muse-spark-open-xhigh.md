@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: 24.8815868992913
 price_blended_usd_1m: 0.78
-output_speed_tps: 219.499155297273
+output_speed_tps: 202.844126338078
 context_window: 1048576
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark Open (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Muse Spark Open (xhigh)
@@ -37,7 +37,7 @@ Meta · Open · Large(816B) · 컨텍스트 1M · 종합지능 **24.881586899291
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 219.499155297273 t/s · TTFT 1.00767576050178s · 1M ctx` · 가성비 31.9
+`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 202.844126338078 t/s · TTFT 1.07612123391184s · 1M ctx` · 가성비 31.9
 
 ## 레이더 8축 (평균=50 기준선)
 

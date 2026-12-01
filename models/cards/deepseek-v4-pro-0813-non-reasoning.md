@@ -5,15 +5,15 @@ creator: DeepSeek
 license: Open
 intelligence_index: 12.5675939779921
 price_blended_usd_1m: 0.6908
-output_speed_tps: 75.2255148086332
+output_speed_tps: 73.1488846619536
 context_window: 1000000
 status: current
 size_class: Large
 params_b: 1600
 is_reasoning: false
 radar:
-  knowledge: { s: 13.0, z: -1.64, r: 25.4, estimated: false }  # 전문 지식
-  reasoning: { s: 6.5, z: -1.42, r: 28.6, estimated: false }  # 추론
+  knowledge: { s: 13.0, z: -1.64, r: 25.3, estimated: false }  # 전문 지식
+  reasoning: { s: 6.5, z: -1.43, r: 28.6, estimated: false }  # 추론
   coding: { s: 54.3, z: 0.45, r: 56.7, estimated: false }  # 코딩
   agentic: { s: 64.7, z: 0.62, r: 59.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro 0813 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # DeepSeek V4 Pro 0813 (non-reasoning)
@@ -37,14 +37,14 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **12.5675939
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 75.2255148086332 t/s · TTFT 3.17391607585744s · 1M ctx` · 가성비 18.2
+`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 73.1488846619536 t/s · TTFT 2.88714739359589s · 1M ctx` · 가성비 18.2
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 25.4 | -1.64 | 실측 | [[humanitys-last-exam]] 10.5653%×0.3 |
-| 추론 | 28.6 | -1.42 | 실측 | [[critpt]] 0%×1.0, [[humanitys-last-exam]] 10.5653%×1.0 |
+| 전문 지식 | 25.3 | -1.64 | 실측 | [[humanitys-last-exam]] 10.5653%×0.3 |
+| 추론 | 28.6 | -1.43 | 실측 | [[critpt]] 0%×1.0, [[humanitys-last-exam]] 10.5653%×1.0 |
 | 코딩 | 56.7 | +0.45 | 실측 | [[scicode]] 39.9306%×1.0 |
 | 에이전트 | 59.3 | +0.62 | 실측 | [[gdpval]] 1065.02 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

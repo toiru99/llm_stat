@@ -19,13 +19,13 @@ radar:
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 24.4, z: -1.02, r: 34.7, estimated: false }  # 긴문맥
-  instruction: { s: 64.8, z: 0.6, r: 58.9, estimated: false }  # 지시 따르기
+  instruction: { s: 64.8, z: 0.59, r: 58.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Nano 4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Nemotron 3 Nano 4B
@@ -50,7 +50,7 @@ NVIDIA · Open · Tiny(4B) · 컨텍스트 262k · 종합지능 **1.815846037854
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 34.7 | -1.02 | 실측 | [[aa-lcr]] 21.6667%×1.0 |
-| 지시 따르기 | 58.9 | +0.6 | 실측 | [[ifbench]] 58.2313%×1.0 |
+| 지시 따르기 | 58.9 | +0.59 | 실측 | [[ifbench]] 58.2313%×1.0 |
 
 > 구형 8축에서 r=50은 해당 축 실측 모델의 평균입니다. 측정값이 없는 축은 비웁니다.
 

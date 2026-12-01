@@ -12,7 +12,7 @@ size_class: Tiny
 params_b: 3
 is_reasoning: true
 radar:
-  knowledge: { s: 33.7, z: -0.64, r: 40.5, estimated: false }  # 전문 지식
+  knowledge: { s: 33.7, z: -0.64, r: 40.4, estimated: false }  # 전문 지식
   reasoning: { s: 20.3, z: -0.74, r: 38.9, estimated: false }  # 추론
   coding: { s: 30.3, z: -0.36, r: 44.5, estimated: false }  # 코딩
   agentic: { s: 18.7, z: -1.0, r: 35.0, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.2 3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Granite 4.2 3B
@@ -43,7 +43,7 @@ IBM · Open · Tiny(3B) · 컨텍스트 131k · 종합지능 **None**
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 40.5 | -0.64 | 실측 | [[gpqa-diamond]] 55.8586%×0.4, [[humanitys-last-exam]] 6.62651%×0.3 |
+| 전문 지식 | 40.4 | -0.64 | 실측 | [[gpqa-diamond]] 55.8586%×0.4, [[humanitys-last-exam]] 6.62651%×0.3 |
 | 추론 | 38.9 | -0.74 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 55.8586%×1.0, [[humanitys-last-exam]] 6.62651%×1.0 |
 | 코딩 | 44.5 | -0.36 | 실측 | [[scicode]] 25.3472%×1.0 |
 | 에이전트 | 35.0 | -1.0 | 실측 | [[gdpval]] 208.93 Elo×1.0, [[tau3-banking]] 5.56701%×1.0 |

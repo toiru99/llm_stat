@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.52
-output_speed_tps: 117.197073540927
+output_speed_tps: 124.568318038193
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -13,7 +13,7 @@ params_b: null
 is_reasoning: true
 radar:
   knowledge: { s: 48.9, z: 0.1, r: 51.5, estimated: false }  # 전문 지식
-  reasoning: { s: 29.4, z: -0.28, r: 45.7, estimated: false }  # 추론
+  reasoning: { s: 29.4, z: -0.29, r: 45.7, estimated: false }  # 추론
   coding: { s: 26.4, z: -0.49, r: 42.6, estimated: false }  # 코딩
   agentic: { s: 51.4, z: 0.15, r: 52.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova 2.0 Lite (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Nova 2.0 Lite (medium)
@@ -37,14 +37,14 @@ Amazon · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 멀티모달, 코딩
 
 ## 실용 지표
-`입력 $0.3 · 출력 $2.5 · 혼합 $0.52/1M · 117.197073540927 t/s · TTFT 21.9444984420508s · 1M ctx`
+`입력 $0.3 · 출력 $2.5 · 혼합 $0.52/1M · 124.568318038193 t/s · TTFT 19.8308100199856s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
 | 전문 지식 | 51.5 | +0.1 | 실측 | [[gpqa-diamond]] 76.7677%×0.4, [[humanitys-last-exam]] 8.98981%×0.3 |
-| 추론 | 45.7 | -0.28 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.7677%×1.0, [[humanitys-last-exam]] 8.98981%×1.0 |
+| 추론 | 45.7 | -0.29 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.7677%×1.0, [[humanitys-last-exam]] 8.98981%×1.0 |
 | 코딩 | 42.6 | -0.49 | 실측 | [[terminal-bench]] 17.4242%×0.5 |
 | 에이전트 | 52.2 | +0.15 | 실측 | [[tau2-bench]] 75.731%×1.0, [[terminal-bench]] 17.4242%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |

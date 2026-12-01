@@ -12,7 +12,7 @@ size_class: Unknown
 params_b: null
 is_reasoning: false
 radar:
-  knowledge: { s: 31.8, z: -0.73, r: 39.1, estimated: false }  # 전문 지식
+  knowledge: { s: 31.8, z: -0.73, r: 39.0, estimated: false }  # 전문 지식
   reasoning: { s: 28.2, z: -0.35, r: 44.8, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 3.5 Sonnet (June)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-11-30
-timestamp: 2026-11-30T00:00:00Z
+updated: 2026-12-01
+timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Claude 3.5 Sonnet (June)
@@ -43,7 +43,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 
 | 축 | 점수(r) | 평균대비(z) | 상태 | 구성 벤치마크(원점수) |
 |---|---|---|---|---|
-| 전문 지식 | 39.1 | -0.73 | 실측 | [[gpqa-diamond]] 55.9596%×0.4, [[humanitys-last-exam]] 3.23%×0.3 |
+| 전문 지식 | 39.0 | -0.73 | 실측 | [[gpqa-diamond]] 55.9596%×0.4, [[humanitys-last-exam]] 3.23%×0.3 |
 | 추론 | 44.8 | -0.35 | 실측 | [[gpqa-diamond]] 55.9596%×1.0, [[humanitys-last-exam]] 3.23%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
