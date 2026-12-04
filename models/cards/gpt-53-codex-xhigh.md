@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.8725
-output_speed_tps: 92.349006407427
+output_speed_tps: 73.009369556143
 context_window: 400000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.3 Codex (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # GPT-5.3 Codex (xhigh)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None**
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $1.75 · 출력 $14.0 · 혼합 $1.8725/1M · 92.349006407427 t/s · TTFT 39.0399917215268s · 400k ctx`
+`입력 $1.75 · 출력 $14.0 · 혼합 $1.8725/1M · 73.009369556143 t/s · TTFT 48.0420937239681s · 400k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

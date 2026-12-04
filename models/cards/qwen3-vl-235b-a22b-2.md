@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.294
-output_speed_tps: 38.6202677889582
+output_speed_tps: 31.6316982234048
 context_window: 262144
 status: past
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
   agentic: { s: 22.9, z: -0.86, r: 37.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 70.8, z: -0.03, r: 49.5, estimated: false }  # 멀티모달
+  multimodal: { s: 70.8, z: -0.04, r: 49.5, estimated: false }  # 멀티모달
   long_context: { s: 36.8, z: -0.64, r: 40.4, estimated: false }  # 긴문맥
   instruction: { s: 42.9, z: -0.32, r: 45.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 235B A22B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Qwen3 VL 235B A22B
@@ -37,7 +37,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 38.6202677889582 t/s · TTFT 2.74798908727669s · 262k ctx`
+`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 31.6316982234048 t/s · TTFT 2.59452939672128s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 37.2 | -0.86 | 실측 | [[tau2-bench]] 35.0877%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 49.5 | -0.03 | 실측 | [[mmmu-pro]] 67.5723%×1.0 |
+| 멀티모달 | 49.5 | -0.04 | 실측 | [[mmmu-pro]] 67.5723%×1.0 |
 | 긴문맥 | 40.4 | -0.64 | 실측 | [[aa-lcr]] 32.6667%×1.0 |
 | 지시 따르기 | 45.3 | -0.32 | 실측 | [[ifbench]] 42.6531%×1.0 |
 

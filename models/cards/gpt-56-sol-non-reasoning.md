@@ -4,8 +4,8 @@ title: GPT-5.6 Sol (non-reasoning)
 creator: OpenAI
 license: Proprietary
 intelligence_index: None
-price_blended_usd_1m: 3.08
-output_speed_tps: 100.152086146707
+price_blended_usd_1m: 4.35
+output_speed_tps: 87.2102429836282
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Sol (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # GPT-5.6 Sol (non-reasoning)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $3.08/1M · 100.152086146707 t/s · TTFT 1.90325019648885s · 1M ctx`
+`입력 $5.0 · 출력 $30.0 · 혼합 $4.35/1M · 87.2102429836282 t/s · TTFT 1.65822582826567s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

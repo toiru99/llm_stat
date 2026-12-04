@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.3615
-output_speed_tps: 68.4002562607781
+output_speed_tps: 60.6386690422043
 context_window: 256000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Coder Next
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Qwen3 Coder Next
@@ -37,7 +37,7 @@ Alibaba · Open · Medium(79.7B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $0.31 · 출력 $1.0 · 혼합 $0.3615/1M · 68.4002562607781 t/s · TTFT 1.373046325397795s · 256k ctx`
+`입력 $0.31 · 출력 $1.0 · 혼합 $0.3615/1M · 60.6386690422043 t/s · TTFT 1.5087288004649s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {attachModelSizes} from '../scripts/model_sizes.mjs';
+import {attachModelSizes, readSizeTable, SIZE_SOURCE} from '../scripts/model_sizes.mjs';
+import {chromium} from 'playwright';
 import {checkContract} from '../scripts/check_contract.mjs';
 
 const row=(name='Model (Max)', creator='A')=>({Creator:creator,Model:name,License:'Open',aa:{fullName:name}});
@@ -19,6 +20,24 @@ test('상충하는 모델명·유효하지 않은 측정값을 임의로 채우�
   assert.equal(rows[2].aa.activeParameters,null);
 });
 test('공개 가중치 표가 추천 모델만 렌더링된 상태로 저장되지 않는다',()=>{
-  const rows=Array.from({length:100},(_,i)=>({...row(),paramClass:'small',totalParameters:i<12?7:null}));
+  const rows=Array.from({length:100},(_,i)=>({...row(),paramClass:null,totalParameters:i<12?7:null}));
   assert.ok(checkContract(rows).some(s=>s.includes('표 로딩 미완료')));
+});
+
+test('크기 구간이 없는 원본도 초기 12개 행을 지나 공개 모델 표가 채워질 때까지 기다린다', async () => {
+  const browser = await chromium.launch();
+  try {
+    const page = await browser.newPage();
+    page.setDefaultTimeout(3000);
+    const rows = Array.from({length: 30}, (_, i) => row('Model ' + i));
+    const html = rows.map(r => '<tr><td>A</td><td>' + r.Model + '</td><td>7B</td></tr>');
+    await page.route(SIZE_SOURCE, route => route.fulfill({contentType:'text/html', body:
+      '<table><thead><tr><th>Model Creator</th><th>Model Name</th><th>Parameters</th></tr></thead><tbody>' +
+      html.slice(0,12).join('') + '</tbody></table><script>setTimeout(() => document.querySelector("tbody").insertAdjacentHTML("beforeend", ' +
+      JSON.stringify(html.slice(12).join('')) + '), 100)</script>'}));
+    const measurements = await readSizeTable(page, rows);
+    assert.equal(measurements.length, rows.length);
+  } finally {
+    await browser.close();
+  }
 });

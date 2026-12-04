@@ -5,9 +5,9 @@ creator: Alibaba
 license: Open
 intelligence_index: 20.1068756031705
 price_blended_usd_1m: 0.47
-output_speed_tps: 67.8918807870651
+output_speed_tps: 65.0981727175754
 context_window: 256000
-status: current
+status: past
 size_class: Small
 params_b: 27
 is_reasoning: true
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 27B (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Qwen3.8 27B (xhigh)
 
-Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **20.1068756031705**
+Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **20.1068756031705** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 전문 지식
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 67.8918807870651 t/s · TTFT 4.95589213510023s · 256k ctx` · 가성비 42.8
+`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 65.0981727175754 t/s · TTFT 4.72850829775646s · 256k ctx` · 가성비 42.8
 
 ## 레이더 8축 (평균=50 기준선)
 

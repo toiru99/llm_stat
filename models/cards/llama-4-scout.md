@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2345
-output_speed_tps: 77.63227305776125
+output_speed_tps: 73.80227131524634
 context_window: 10000000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 4 Scout
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Llama 4 Scout
@@ -37,7 +37,7 @@ Meta · Open · Medium(109B) · 컨텍스트 10M · 종합지능 **None**
 - **약점**: 멀티모달, 에이전트
 
 ## 실용 지표
-`입력 $0.185 · 출력 $0.6799999999999999 · 혼합 $0.2345/1M · 77.63227305776125 t/s · TTFT 1.159290475086425s · 10M ctx`
+`입력 $0.185 · 출력 $0.6799999999999999 · 혼합 $0.2345/1M · 73.80227131524634 t/s · TTFT 1.26441803881435s · 10M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

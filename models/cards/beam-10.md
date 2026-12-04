@@ -5,7 +5,7 @@ creator: Reflection
 license: Open
 intelligence_index: 17.6630199213872
 price_blended_usd_1m: 0.228
-output_speed_tps: 389.724014130242
+output_speed_tps: 362.6216274021
 context_window: 1048576
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Beam 1.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Beam 1.0
@@ -37,7 +37,7 @@ Reflection · Open · Large(501B) · 컨텍스트 1M · 종합지능 **17.663019
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.4 · 출력 $1.2 · 혼합 $0.228/1M · 389.724014130242 t/s · TTFT 0.700498584913743s · 1M ctx` · 가성비 77.5
+`입력 $0.4 · 출력 $1.2 · 혼합 $0.228/1M · 362.6216274021 t/s · TTFT 0.711630430194878s · 1M ctx` · 가성비 77.5
 
 ## 레이더 8축 (평균=50 기준선)
 

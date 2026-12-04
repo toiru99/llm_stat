@@ -5,9 +5,9 @@ creator: Alibaba
 license: Open
 intelligence_index: 17.5023479440148
 price_blended_usd_1m: 0.47
-output_speed_tps: 64.9148484969415
+output_speed_tps: 64.0656157159656
 context_window: 256000
-status: current
+status: past
 size_class: Small
 params_b: 27
 is_reasoning: true
@@ -17,27 +17,27 @@ radar:
   coding: { s: 52.8, z: 0.39, r: 55.9, estimated: false }  # 코딩
   agentic: { s: 85.7, z: 1.36, r: 70.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 79.6, z: 0.42, r: 56.2, estimated: false }  # 멀티모달
+  multimodal: { s: 79.6, z: 0.41, r: 56.2, estimated: false }  # 멀티모달
   long_context: { s: 89.8, z: 0.98, r: 64.8, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 27B (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Qwen3.8 27B (medium)
 
-Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **17.5023479440148**
+Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **17.5023479440148** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 긴문맥
 - **약점**: 코딩, 추론
 
 ## 실용 지표
-`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 64.9148484969415 t/s · TTFT 5.03943029101554s · 256k ctx` · 가성비 37.2
+`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 64.0656157159656 t/s · TTFT 4.58839780732185s · 256k ctx` · 가성비 37.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **17.50234794
 | 코딩 | 55.9 | +0.39 | 실측 | [[scicode]] 39.0046%×1.0 |
 | 에이전트 | 70.3 | +1.36 | 실측 | [[gdpval]] 1390.56 Elo×1.0, [[tau3-banking]] 47.4227%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 56.2 | +0.42 | 실측 | [[mmmu-pro]] 74.1618%×1.0 |
+| 멀티모달 | 56.2 | +0.41 | 실측 | [[mmmu-pro]] 74.1618%×1.0 |
 | 긴문맥 | 64.8 | +0.98 | 실측 | [[aa-lcr]] 79.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

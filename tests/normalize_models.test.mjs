@@ -9,3 +9,11 @@ test('id와 추론 변형을 보존하고 v5 단위와 결측을 구분',()=>{
 test('id 중복 제거 후 별도 추론 설정 보존',()=>{
  const a={id:'a',name:'X',shortName:'X',deprecated:false,scores:{}};assert.equal(normalizeModels([a,a,{...a,id:'b'}]).length,2);
 });
+
+test('AA parameters에서 기존 필터와 같은 크기 구간을 복구한다', () => {
+  const sizes = [4.44, 4.5, 40, 40.3, 150, 151, null, 0];
+  const rows = normalizeModels(sizes.map((parameters, i) => ({
+    id: String(i), name: 'Model ' + i, deprecated: false, scores: {}, parameters,
+  })));
+  assert.deepEqual(rows.map(r => r.paramClass), ['tiny','small','small','medium','medium','large',null,null]);
+});

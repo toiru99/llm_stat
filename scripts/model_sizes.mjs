@@ -33,10 +33,13 @@ export function attachModelSizes(rows, measurements) {
   }
 }
 
-export async function readSizeTable(page, minimumRows) {
+export async function readSizeTable(page, rows) {
+  // AA first renders featured models, then replaces them with the open-weight list.
+  const openCount = rows.filter(row => row.License === 'Open').length;
+  if (!openCount) throw new Error('공개 가중치 모델 목록이 비어 있습니다');
   await page.goto(SIZE_SOURCE, {waitUntil:'domcontentloaded',timeout:90000});
   const table = page.getByRole('table').filter({has:page.getByRole('columnheader',{name:'Parameters',exact:true})});
-  await table.locator('tbody tr').nth(minimumRows-1).waitFor({state:'attached'});
+  await table.locator('tbody tr').nth(openCount-1).waitFor({state:'attached'});
   return table.evaluate(t => {
     const headers = Array.from(t.tHead.rows[0].cells,c=>c.innerText.trim());
     const indexes = ['Model Creator','Model Name','Parameters'].map(label=>headers.indexOf(label));

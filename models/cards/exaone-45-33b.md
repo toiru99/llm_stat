@@ -17,15 +17,15 @@ radar:
   coding: { s: 31.0, z: -0.34, r: 44.9, estimated: false }  # 코딩
   agentic: { s: 49.5, z: 0.08, r: 51.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 70.5, z: -0.05, r: 49.3, estimated: false }  # 멀티모달
+  multimodal: { s: 70.5, z: -0.05, r: 49.2, estimated: false }  # 멀티모달
   long_context: { s: 61.7, z: 0.12, r: 51.8, estimated: false }  # 긴문맥
   instruction: { s: 64.4, z: 0.58, r: 58.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — EXAONE 4.5 33B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # EXAONE 4.5 33B
@@ -48,7 +48,7 @@ LG AI Research · Open · Small(34.4B) · 컨텍스트 262k · 종합지능 **No
 | 코딩 | 44.9 | -0.34 | 실측 | [[terminal-bench]] 20.4545%×0.5 |
 | 에이전트 | 51.2 | +0.08 | 실측 | [[gdpval]] 474.1 Elo×1.0, [[tau2-bench]] 78.0702%×1.0, [[terminal-bench]] 20.4545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 49.3 | -0.05 | 실측 | [[mmmu-pro]] 67.341%×1.0 |
+| 멀티모달 | 49.2 | -0.05 | 실측 | [[mmmu-pro]] 67.341%×1.0 |
 | 긴문맥 | 51.8 | +0.12 | 실측 | [[aa-lcr]] 54.6667%×1.0 |
 | 지시 따르기 | 58.7 | +0.58 | 실측 | [[ifbench]] 57.9592%×1.0 |
 

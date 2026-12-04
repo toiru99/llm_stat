@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 69.86192021560694
+output_speed_tps: 74.80577734086356
 context_window: 128000
 status: past
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 10.8, z: -1.02, r: 34.7, estimated: false }  # 코딩
   agentic: { s: 3.3, z: -1.54, r: 26.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 30.7, z: -2.08, r: 18.7, estimated: false }  # 멀티모달
+  multimodal: { s: 30.7, z: -2.09, r: 18.7, estimated: false }  # 멀티모달
   long_context: { s: 9.4, z: -1.48, r: 27.8, estimated: false }  # 긴문맥
   instruction: { s: 34.6, z: -0.66, r: 40.1, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3 12B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Gemma 3 12B
@@ -37,7 +37,7 @@ Google · Open · Small(12.2B) · 컨텍스트 128k · 종합지능 **None** · 
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 69.86192021560694 t/s · TTFT 2.1081345605542s · 128k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 74.80577734086356 t/s · TTFT 2.09365921565001s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Google · Open · Small(12.2B) · 컨텍스트 128k · 종합지능 **None** · 
 | 코딩 | 34.7 | -1.02 | 실측 | [[scicode]] 16.4352%×1.0, [[terminal-bench]] 0.757576%×0.5 |
 | 에이전트 | 26.8 | -1.54 | 실측 | [[gdpval]] -401.44 Elo×1.0, [[tau2-bench]] 10.8187%×1.0, [[tau3-banking]] 0.824742%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 18.7 | -2.08 | 실측 | [[mmmu-pro]] 37.5145%×1.0 |
+| 멀티모달 | 18.7 | -2.09 | 실측 | [[mmmu-pro]] 37.5145%×1.0 |
 | 긴문맥 | 27.8 | -1.48 | 실측 | [[aa-lcr]] 8.33333%×1.0 |
 | 지시 따르기 | 40.1 | -0.66 | 실측 | [[ifbench]] 36.7347%×1.0 |
 

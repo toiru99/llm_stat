@@ -62,7 +62,7 @@ def slugify(name):
 
 # ---------- AA 필터 속성 파생 (스크래퍼가 조인한 paramClass/deprecated/가격 → UI 버킷) ----------
 def size_bucket(param_class):
-    """AA Size 필터 버킷: Tiny(<4B)/Small(4-40B)/Medium(40-150B)/Large(>150B). 비공개는 Unknown."""
+    """AA Size 필터 버킷: Tiny(<4.5B)/Small(4.5-40B)/Medium(40-150B)/Large(>150B). 비공개는 Unknown."""
     return {"tiny": "Tiny", "small": "Small", "medium": "Medium", "large": "Large"}.get(param_class or "", "Unknown")
 
 def price_bucket(blended, price_class=None):

@@ -1,6 +1,6 @@
 // The percentage evaluations share a physical scale. The Elo evaluation keeps its own unit.
 const percentAxes = INDEX_COMPONENTS.filter(c => c.unit === '%');
-const sizeRanges = {Tiny:'4B 미만', Small:'4–40B', Medium:'40–150B', Large:'150B 초과'};
+const sizeRanges = {Tiny:'4.5B 미만', Small:'4.5–40B', Medium:'40–150B', Large:'150B 초과'};
 const measuredLegacy = (m, key) => {
   const d = m.radar?.[key];
   return d?.measured && !d.estimated && Number.isFinite(d.r) ? d.r : null;

@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1078
-output_speed_tps: 32.788209528383
+output_speed_tps: 33.1857860036711
 context_window: 128000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V3.2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # DeepSeek V3.2
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(685B) · 컨텍스트 128k · 종합지능 **None** ·
 - **약점**: 코딩, 추론
 
 ## 실용 지표
-`입력 $0.28 · 출력 $0.42 · 혼합 $0.1078/1M · 32.788209528383 t/s · TTFT 3.62410762927223s · 128k ctx`
+`입력 $0.28 · 출력 $0.42 · 혼합 $0.1078/1M · 33.1857860036711 t/s · TTFT 4.04506186298762s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

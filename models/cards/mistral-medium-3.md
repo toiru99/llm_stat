@@ -5,7 +5,7 @@ creator: Mistral
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.56
-output_speed_tps: 37.812548432018
+output_speed_tps: 38.4410606169778
 context_window: 128000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Medium 3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Mistral Medium 3
@@ -37,7 +37,7 @@ Mistral · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** 
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.4 · 출력 $2.0 · 혼합 $0.56/1M · 37.812548432018 t/s · TTFT 5.20165267190648s · 128k ctx`
+`입력 $0.4 · 출력 $2.0 · 혼합 $0.56/1M · 38.4410606169778 t/s · TTFT 5.26640552373999s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -37,6 +37,15 @@ function blendedPrice(o) {
   return (7 * cache + 2 * input + output) / 10;
 }
 
+// AA's size filter uses the unrounded count in billions (including the 4.5B cutoff).
+function parameterClass(parameters) {
+  if (!Number.isFinite(parameters) || parameters <= 0) return null;
+  if (parameters < 4.5) return 'tiny';
+  if (parameters <= 40) return 'small';
+  if (parameters <= 150) return 'medium';
+  return 'large';
+}
+
 export function extractModelAttrs(text) {
   const byName = new Map();   // 정확한 name 키 (우선)
   const byShort = new Map();  // shortName 키 (보조 — 테이블 표기)
@@ -48,7 +57,7 @@ export function extractModelAttrs(text) {
     try { o = JSON.parse(raw); } catch { continue; }
     if (typeof o.name !== 'string' || typeof o.deprecated !== 'boolean') continue;
     const attrs = {
-      paramClass: o.paramClass ?? null,
+      paramClass: o.paramClass ?? parameterClass(o.parameters),
       totalParameters: o.totalParameters ?? null,
       isReasoning: typeof o.isReasoning === 'boolean' ? o.isReasoning : null,
       deprecated: o.deprecated,

@@ -5,11 +5,11 @@ creator: Alibaba
 license: Open
 intelligence_index: 28.4739925645252
 price_blended_usd_1m: 0.0882
-output_speed_tps: 85.1253538840007
+output_speed_tps: 83.9625925936699
 context_window: 256000
 status: current
 size_class: Large
-params_b: 180
+params_b: 176
 is_reasoning: true
 radar:
   knowledge: { s: 76.2, z: 1.43, r: 71.5, estimated: false }  # 전문 지식
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8-Flash-Next
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Qwen3.8-Flash-Next
 
-Alibaba · Open · Large(180B) · 컨텍스트 256k · 종합지능 **28.4739925645252**
+Alibaba · Open · Large(176B) · 컨텍스트 256k · 종합지능 **28.4739925645252**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 전문 지식
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 85.1253538840007 t/s · TTFT 3.04310056907767s · 256k ctx` · 가성비 322.8
+`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 83.9625925936699 t/s · TTFT 2.93625709561489s · 256k ctx` · 가성비 322.8
 
 ## 레이더 8축 (평균=50 기준선)
 

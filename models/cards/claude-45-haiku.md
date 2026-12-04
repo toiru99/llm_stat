@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 7.43033851624488
 price_blended_usd_1m: 0.77
-output_speed_tps: 101.162746769919
+output_speed_tps: 97.702127755489
 context_window: 200000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 52.5, z: 0.39, r: 55.8, estimated: false }  # 코딩
   agentic: { s: 41.2, z: -0.21, r: 46.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 58.8, z: -0.65, r: 40.3, estimated: false }  # 멀티모달
+  multimodal: { s: 58.8, z: -0.65, r: 40.2, estimated: false }  # 멀티모달
   long_context: { s: 83.8, z: 0.8, r: 62.0, estimated: false }  # 긴문맥
   instruction: { s: 59.2, z: 0.36, r: 55.5, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 4.5 Haiku
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Claude 4.5 Haiku
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **7.430
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $1.0 · 출력 $5.0 · 혼합 $0.77/1M · 101.162746769919 t/s · TTFT 22.9481061561193s · 200k ctx` · 가성비 9.6
+`입력 $1.0 · 출력 $5.0 · 혼합 $0.77/1M · 97.702127755489 t/s · TTFT 11.3172568366972s · 200k ctx` · 가성비 9.6
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **7.430
 | 코딩 | 55.8 | +0.39 | 실측 | [[scicode]] 42.2454%×1.0, [[terminal-bench]] 27.2727%×0.5 |
 | 에이전트 | 46.8 | -0.21 | 실측 | [[gdpval]] 739.32 Elo×1.0, [[tau2-bench]] 54.6784%×1.0, [[tau3-banking]] 9.27835%×1.0, [[terminal-bench]] 27.2727%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 40.3 | -0.65 | 실측 | [[mmmu-pro]] 58.5549%×1.0 |
+| 멀티모달 | 40.2 | -0.65 | 실측 | [[mmmu-pro]] 58.5549%×1.0 |
 | 긴문맥 | 62.0 | +0.8 | 실측 | [[aa-lcr]] 74.3333%×1.0 |
 | 지시 따르기 | 55.5 | +0.36 | 실측 | [[ifbench]] 54.2857%×1.0 |
 

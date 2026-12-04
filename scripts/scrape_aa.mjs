@@ -91,8 +91,8 @@ const run = async () => {
   // 초기 임베드와 지연 로드 데이터를 함께 파싱해 상세 속성을 유지한다.
   const normalized = normalizeModels(JSON.parse(loaded));
   if (!normalized.length) throw new Error("v2 구조화 모델 수집 실패 — 이전 데이터 보존");
-  const openWithClass = normalized.filter(r=>r.License==='Open' && r.paramClass!=null).length;
-  const sizeTable = await readSizeTable(page, Math.max(1,Math.ceil(openWithClass/2)));
+  const sizeTable = await readSizeTable(page, normalized);
+  console.log(`[수집] 공개 가중치 표 ${sizeTable.length}행`);
   await browser.close();
   attachModelSizes(normalized, sizeTable);
   if (normalized.length) data = {structured:true,headerCount:Object.keys(normalized[0]).length, headers:Object.keys(normalized[0]), modelCount:normalized.length, rows:normalized};

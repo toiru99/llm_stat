@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1365
-output_speed_tps: 123.428614061355
+output_speed_tps: 120.160270451827
 context_window: 128000
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.1 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-01
-timestamp: 2026-12-01T00:00:00Z
+updated: 2026-12-04
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Llama 3.1 8B
@@ -37,7 +37,7 @@ Meta · Open · Small(8B) · 컨텍스트 128k · 종합지능 **None** · ⚠�
 - **약점**: 에이전트, 전문 지식
 
 ## 실용 지표
-`입력 $0.135 · 출력 $0.15 · 혼합 $0.1365/1M · 123.428614061355 t/s · TTFT 1.38773241594722s · 128k ctx`
+`입력 $0.135 · 출력 $0.15 · 혼합 $0.1365/1M · 120.160270451827 t/s · TTFT 1.87004576906991s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
