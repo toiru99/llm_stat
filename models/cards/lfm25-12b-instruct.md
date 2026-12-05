@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 18.4, z: -1.38, r: 29.3, estimated: false }  # 전문 지식
   reasoning: { s: 11.4, z: -1.18, r: 32.3, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 5.5, z: -1.47, r: 28.0, estimated: false }  # 에이전트
+  agentic: { s: 5.5, z: -1.47, r: 27.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — LFM2.5-1.2B-Instruct
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # LFM2.5-1.2B-Instruct
@@ -46,7 +46,7 @@ Liquid AI · Open · Tiny(1.2B) · 컨텍스트 32k · 종합지능 **None**
 | 전문 지식 | 29.3 | -1.38 | 실측 | [[gpqa-diamond]] 32.6263%×0.4, [[humanitys-last-exam]] 6.71918%×0.3 |
 | 추론 | 32.3 | -1.18 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 32.6263%×1.0, [[humanitys-last-exam]] 6.71918%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 28.0 | -1.47 | 실측 | [[tau2-bench]] 10.8187%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 27.9 | -1.47 | 실측 | [[tau2-bench]] 10.8187%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

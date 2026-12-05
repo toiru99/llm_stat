@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.965
-output_speed_tps: 66.0753278554664
+output_speed_tps: 72.52654259411804
 context_window: 200000
 status: past
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 64.7, z: 0.87, r: 63.1, estimated: false }  # 전문 지식
   reasoning: { s: 40.8, z: 0.28, r: 54.2, estimated: false }  # 추론
   coding: { s: 54.0, z: 0.44, r: 56.6, estimated: false }  # 코딩
-  agentic: { s: 76.0, z: 1.01, r: 65.2, estimated: false }  # 에이전트
+  agentic: { s: 76.0, z: 1.01, r: 65.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 60.2, z: 0.07, r: 51.1, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.1 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # GLM-5.1 (non-reasoning)
@@ -37,7 +37,7 @@ Z AI · Open · Large(744B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 - **약점**: 지시 따르기, 긴문맥
 
 ## 실용 지표
-`입력 $1.285 · 출력 $4.07 · 혼합 $0.965/1M · 66.0753278554664 t/s · TTFT 1.62687620740834s · 200k ctx`
+`입력 $1.285 · 출력 $4.07 · 혼합 $0.965/1M · 72.52654259411804 t/s · TTFT 1.62704959674169s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Z AI · Open · Large(744B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 | 전문 지식 | 63.1 | +0.87 | 실측 | [[gpqa-diamond]] 83.9394%×0.4, [[humanitys-last-exam]] 27.9425%×0.3 |
 | 추론 | 54.2 | +0.28 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 83.9394%×1.0, [[humanitys-last-exam]] 27.9425%×1.0 |
 | 코딩 | 56.6 | +0.44 | 실측 | [[terminal-bench]] 35.6061%×0.5 |
-| 에이전트 | 65.2 | +1.01 | 실측 | [[tau2-bench]] 97.076%×1.0, [[terminal-bench]] 35.6061%×1.0 |
+| 에이전트 | 65.1 | +1.01 | 실측 | [[tau2-bench]] 97.076%×1.0, [[terminal-bench]] 35.6061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 51.1 | +0.07 | 실측 | [[aa-lcr]] 53.3333%×1.0 |

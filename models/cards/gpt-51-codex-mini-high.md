@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.2675
-output_speed_tps: 150.952137835736
+output_speed_tps: 150.128607413178
 context_window: 400000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 57.5, z: 0.52, r: 57.8, estimated: false }  # 전문 지식
   reasoning: { s: 35.5, z: 0.02, r: 50.2, estimated: false }  # 추론
   coding: { s: 50.6, z: 0.32, r: 54.8, estimated: false }  # 코딩
-  agentic: { s: 57.0, z: 0.35, r: 55.2, estimated: false }  # 에이전트
+  agentic: { s: 57.0, z: 0.34, r: 55.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 72.7, z: 0.06, r: 50.9, estimated: false }  # 멀티모달
   long_context: { s: 75.2, z: 0.54, r: 58.0, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.1 Codex mini (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # GPT-5.1 Codex mini (high)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $0.25 · 출력 $2.0 · 혼합 $0.2675/1M · 150.952137835736 t/s · TTFT 10.1659895867194s · 400k ctx`
+`입력 $0.25 · 출력 $2.0 · 혼합 $0.2675/1M · 150.128607413178 t/s · TTFT 12.5383919610111s · 400k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 | 전문 지식 | 57.8 | +0.52 | 실측 | [[gpqa-diamond]] 81.3131%×0.4, [[humanitys-last-exam]] 18.4893%×0.3 |
 | 추론 | 50.2 | +0.02 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 81.3131%×1.0, [[humanitys-last-exam]] 18.4893%×1.0 |
 | 코딩 | 54.8 | +0.32 | 실측 | [[terminal-bench]] 33.3333%×0.5 |
-| 에이전트 | 55.2 | +0.35 | 실측 | [[tau2-bench]] 62.8655%×1.0, [[terminal-bench]] 33.3333%×1.0 |
+| 에이전트 | 55.1 | +0.34 | 실측 | [[tau2-bench]] 62.8655%×1.0, [[terminal-bench]] 33.3333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 50.9 | +0.06 | 실측 | [[mmmu-pro]] 69.0173%×1.0 |
 | 긴문맥 | 58.0 | +0.54 | 실측 | [[aa-lcr]] 66.6667%×1.0 |

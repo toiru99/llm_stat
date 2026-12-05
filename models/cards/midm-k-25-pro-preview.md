@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 45.9, z: -0.04, r: 49.4, estimated: false }  # 전문 지식
   reasoning: { s: 27.7, z: -0.37, r: 44.4, estimated: false }  # 추론
   coding: { s: 4.6, z: -1.23, r: 31.6, estimated: false }  # 코딩
-  agentic: { s: 27.2, z: -0.7, r: 39.5, estimated: false }  # 에이전트
+  agentic: { s: 27.2, z: -0.71, r: 39.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 16.5, z: -1.26, r: 31.1, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mi:dm K 2.5 Pro Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Mi:dm K 2.5 Pro Preview
@@ -46,7 +46,7 @@ Korea Telecom · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **N
 | 전문 지식 | 49.4 | -0.04 | 실측 | [[gpqa-diamond]] 72.2222%×0.4, [[humanitys-last-exam]] 9.08248%×0.3 |
 | 추론 | 44.4 | -0.37 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 72.2222%×1.0, [[humanitys-last-exam]] 9.08248%×1.0 |
 | 코딩 | 31.6 | -1.23 | 실측 | [[terminal-bench]] 3.0303%×0.5 |
-| 에이전트 | 39.5 | -0.7 | 실측 | [[tau2-bench]] 49.4152%×1.0, [[terminal-bench]] 3.0303%×1.0 |
+| 에이전트 | 39.4 | -0.71 | 실측 | [[tau2-bench]] 49.4152%×1.0, [[terminal-bench]] 3.0303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 31.1 | -1.26 | 실측 | [[aa-lcr]] 14.6667%×1.0 |

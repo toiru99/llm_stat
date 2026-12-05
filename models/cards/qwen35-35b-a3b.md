@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.425
-output_speed_tps: 120.192744496884
+output_speed_tps: 121.659412043174
 context_window: 262144
 status: past
 size_class: Small
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 61.1, z: 0.7, r: 60.4, estimated: false }  # 전문 지식
   reasoning: { s: 38.7, z: 0.18, r: 52.6, estimated: false }  # 추론
   coding: { s: 40.2, z: -0.03, r: 49.6, estimated: false }  # 코딩
-  agentic: { s: 65.1, z: 0.63, r: 59.5, estimated: false }  # 에이전트
+  agentic: { s: 65.1, z: 0.62, r: 59.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 77.6, z: 0.31, r: 54.7, estimated: false }  # 멀티모달
+  multimodal: { s: 77.6, z: 0.31, r: 54.6, estimated: false }  # 멀티모달
   long_context: { s: 81.2, z: 0.72, r: 60.8, estimated: false }  # 긴문맥
   instruction: { s: 84.8, z: 1.43, r: 71.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 35B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Qwen3.5 35B A3B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.25 · 출력 $2.0 · 혼합 $0.425/1M · 120.192744496884 t/s · TTFT 3.59090055660437s · 262k ctx`
+`입력 $0.25 · 출력 $2.0 · 혼합 $0.425/1M · 121.659412043174 t/s · TTFT 3.60549252396269s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 | 전문 지식 | 60.4 | +0.7 | 실측 | [[gpqa-diamond]] 84.5455%×0.4, [[humanitys-last-exam]] 21.038%×0.3 |
 | 추론 | 52.6 | +0.18 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 84.5455%×1.0, [[humanitys-last-exam]] 21.038%×1.0 |
 | 코딩 | 49.6 | -0.03 | 실측 | [[terminal-bench]] 26.5152%×0.5 |
-| 에이전트 | 59.5 | +0.63 | 실측 | [[tau2-bench]] 89.1813%×1.0, [[terminal-bench]] 26.5152%×1.0 |
+| 에이전트 | 59.4 | +0.62 | 실측 | [[tau2-bench]] 89.1813%×1.0, [[terminal-bench]] 26.5152%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 54.7 | +0.31 | 실측 | [[mmmu-pro]] 72.659%×1.0 |
+| 멀티모달 | 54.6 | +0.31 | 실측 | [[mmmu-pro]] 72.659%×1.0 |
 | 긴문맥 | 60.8 | +0.72 | 실측 | [[aa-lcr]] 72%×1.0 |
 | 지시 따르기 | 71.4 | +1.43 | 실측 | [[ifbench]] 72.517%×1.0 |
 

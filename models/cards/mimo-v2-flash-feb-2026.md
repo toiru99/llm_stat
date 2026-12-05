@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 61.0, z: 0.69, r: 60.4, estimated: false }  # 전문 지식
   reasoning: { s: 40.7, z: 0.27, r: 54.1, estimated: false }  # 추론
   coding: { s: 47.1, z: 0.2, r: 53.1, estimated: false }  # 코딩
-  agentic: { s: 70.6, z: 0.83, r: 62.4, estimated: false }  # 에이전트
+  agentic: { s: 70.6, z: 0.82, r: 62.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 80.5, z: 0.7, r: 60.4, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2-Flash (Feb 2026)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # MiMo-V2-Flash (Feb 2026)
@@ -46,7 +46,7 @@ Xiaomi · Open · Large(309B) · 컨텍스트 256k · 종합지능 **None** · �
 | 전문 지식 | 60.4 | +0.69 | 실측 | [[gpqa-diamond]] 83.5354%×0.4, [[humanitys-last-exam]] 22.1038%×0.3 |
 | 추론 | 54.1 | +0.27 | 실측 | [[critpt]] 2.85714%×1.0, [[gpqa-diamond]] 83.5354%×1.0, [[humanitys-last-exam]] 22.1038%×1.0 |
 | 코딩 | 53.1 | +0.2 | 실측 | [[terminal-bench]] 31.0606%×0.5 |
-| 에이전트 | 62.4 | +0.83 | 실측 | [[tau2-bench]] 93.2749%×1.0, [[terminal-bench]] 31.0606%×1.0 |
+| 에이전트 | 62.3 | +0.82 | 실측 | [[tau2-bench]] 93.2749%×1.0, [[terminal-bench]] 31.0606%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 60.4 | +0.7 | 실측 | [[aa-lcr]] 71.3333%×1.0 |

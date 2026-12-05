@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1365
-output_speed_tps: 120.160270451827
+output_speed_tps: 122.482201496489
 context_window: 128000
 status: past
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 13.1, z: -1.64, r: 25.4, estimated: false }  # 전문 지식
   reasoning: { s: 8.1, z: -1.35, r: 29.8, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 6.2, z: -1.44, r: 28.4, estimated: false }  # 에이전트
+  agentic: { s: 6.2, z: -1.44, r: 28.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 20.3, z: -1.15, r: 32.8, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.1 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Llama 3.1 8B
@@ -37,7 +37,7 @@ Meta · Open · Small(8B) · 컨텍스트 128k · 종합지능 **None** · ⚠�
 - **약점**: 에이전트, 전문 지식
 
 ## 실용 지표
-`입력 $0.135 · 출력 $0.15 · 혼합 $0.1365/1M · 120.160270451827 t/s · TTFT 1.87004576906991s · 128k ctx`
+`입력 $0.135 · 출력 $0.15 · 혼합 $0.1365/1M · 122.482201496489 t/s · TTFT 1.9452626805833s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Meta · Open · Small(8B) · 컨텍스트 128k · 종합지능 **None** · ⚠�
 | 전문 지식 | 25.4 | -1.64 | 실측 | [[gpqa-diamond]] 25.8586%×0.4, [[humanitys-last-exam]] 5.29%×0.3 |
 | 추론 | 29.8 | -1.35 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 25.8586%×1.0, [[humanitys-last-exam]] 5.29%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 28.4 | -1.44 | 실측 | [[gdpval]] -379.93 Elo×1.0, [[tau2-bench]] 16.3743%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 28.3 | -1.44 | 실측 | [[gdpval]] -376.9 Elo×1.0, [[tau2-bench]] 16.3743%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 32.8 | -1.15 | 실측 | [[aa-lcr]] 18%×1.0 |

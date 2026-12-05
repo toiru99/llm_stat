@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 51.8, z: 0.24, r: 53.7, estimated: false }  # 전문 지식
   reasoning: { s: 31.9, z: -0.16, r: 47.5, estimated: false }  # 추론
   coding: { s: 27.6, z: -0.45, r: 43.2, estimated: false }  # 코딩
-  agentic: { s: 33.7, z: -0.47, r: 42.9, estimated: false }  # 에이전트
+  agentic: { s: 33.7, z: -0.48, r: 42.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 73.6, z: 0.11, r: 51.6, estimated: false }  # 멀티모달
+  multimodal: { s: 73.6, z: 0.1, r: 51.5, estimated: false }  # 멀티모달
   long_context: { s: 71.8, z: 0.43, r: 56.5, estimated: false }  # 긴문맥
   instruction: { s: 86.2, z: 1.49, r: 72.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 12B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Gemma 4 12B
@@ -46,9 +46,9 @@ Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 53.7 | +0.24 | 실측 | [[gpqa-diamond]] 75.2525%×0.4, [[humanitys-last-exam]] 15.6627%×0.3 |
 | 추론 | 47.5 | -0.16 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 75.2525%×1.0, [[humanitys-last-exam]] 15.6627%×1.0 |
 | 코딩 | 43.2 | -0.45 | 실측 | [[terminal-bench]] 18.1818%×0.5 |
-| 에이전트 | 42.9 | -0.47 | 실측 | [[gdpval]] 434.87 Elo×1.0, [[tau2-bench]] 36.2573%×1.0, [[terminal-bench]] 18.1818%×1.0 |
+| 에이전트 | 42.8 | -0.48 | 실측 | [[gdpval]] 437.65 Elo×1.0, [[tau2-bench]] 36.2573%×1.0, [[terminal-bench]] 18.1818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 51.6 | +0.11 | 실측 | [[mmmu-pro]] 69.6532%×1.0 |
+| 멀티모달 | 51.5 | +0.1 | 실측 | [[mmmu-pro]] 69.6532%×1.0 |
 | 긴문맥 | 56.5 | +0.43 | 실측 | [[aa-lcr]] 63.6667%×1.0 |
 | 지시 따르기 | 72.3 | +1.49 | 실측 | [[ifbench]] 73.5374%×1.0 |
 

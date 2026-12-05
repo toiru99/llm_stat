@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 14.3, z: -1.58, r: 26.3, estimated: false }  # 전문 지식
   reasoning: { s: 8.8, z: -1.31, r: 30.3, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 11.5, z: -1.26, r: 31.2, estimated: false }  # 에이전트
+  agentic: { s: 11.5, z: -1.26, r: 31.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 6.8, z: -1.56, r: 26.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.0 1B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Granite 4.0 1B
@@ -46,7 +46,7 @@ IBM · Open · Tiny(1.6B) · 컨텍스트 128k · 종합지능 **None** · ⚠�
 | 전문 지식 | 26.3 | -1.58 | 실측 | [[gpqa-diamond]] 28.0808%×0.4, [[humanitys-last-exam]] 4.81928%×0.3 |
 | 추론 | 30.3 | -1.31 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 28.0808%×1.0, [[humanitys-last-exam]] 4.81928%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 31.2 | -1.26 | 실측 | [[tau2-bench]] 22.807%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 31.1 | -1.26 | 실측 | [[tau2-bench]] 22.807%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 26.6 | -1.56 | 실측 | [[aa-lcr]] 6%×1.0 |

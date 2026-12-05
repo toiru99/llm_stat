@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 32.1, z: -0.71, r: 39.3, estimated: false }  # 전문 지식
   reasoning: { s: 19.0, z: -0.8, r: 38.0, estimated: false }  # 추론
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
-  agentic: { s: 19.5, z: -0.97, r: 35.4, estimated: false }  # 에이전트
+  agentic: { s: 19.5, z: -0.98, r: 35.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Pro 2 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Solar Pro 2 (non-reasoning)
@@ -46,7 +46,7 @@ Upstage · Proprietary · Unknown · 컨텍스트 65k · 종합지능 **None** �
 | 전문 지식 | 39.3 | -0.71 | 실측 | [[gpqa-diamond]] 56.0606%×0.4, [[humanitys-last-exam]] 3.70714%×0.3 |
 | 추론 | 38.0 | -0.8 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 56.0606%×1.0, [[humanitys-last-exam]] 3.70714%×1.0 |
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
-| 에이전트 | 35.4 | -0.97 | 실측 | [[tau2-bench]] 31.8713%×1.0, [[terminal-bench]] 4.54545%×1.0 |
+| 에이전트 | 35.3 | -0.98 | 실측 | [[tau2-bench]] 31.8713%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

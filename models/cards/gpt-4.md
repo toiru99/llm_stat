@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # GPT-4
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 8k · 종합지능 **None** · 
 | 전문 지식 | 37.1 | -0.86 | 실측 | [[gpqa-diamond]] 34.9495%×0.4 |
 | 추론 | 45.5 | -0.3 | 실측 | [[gpqa-diamond]] 34.9495%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 34.1 | -1.06 | 실측 | [[gdpval]] -13.11 Elo×1.0 |
+| 에이전트 | 34.1 | -1.06 | 실측 | [[gdpval]] -10.08 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |

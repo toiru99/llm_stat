@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 52.8, z: 0.29, r: 54.4, estimated: false }  # 전문 지식
   reasoning: { s: 33.3, z: -0.09, r: 48.6, estimated: false }  # 추론
   coding: { s: 34.5, z: -0.22, r: 46.7, estimated: false }  # 코딩
-  agentic: { s: 47.9, z: 0.03, r: 50.4, estimated: false }  # 에이전트
+  agentic: { s: 47.9, z: 0.02, r: 50.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 69.2, z: 0.35, r: 55.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K-EXAONE
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # K-EXAONE
@@ -46,7 +46,7 @@ LG AI Research · Open · Large(236B) · 컨텍스트 256k · 종합지능 **Non
 | 전문 지식 | 54.4 | +0.29 | 실측 | [[gpqa-diamond]] 78.2828%×0.4, [[humanitys-last-exam]] 13.9481%×0.3 |
 | 추론 | 48.6 | -0.09 | 실측 | [[critpt]] 1.11837%×1.0, [[gpqa-diamond]] 78.2828%×1.0, [[humanitys-last-exam]] 13.9481%×1.0 |
 | 코딩 | 46.7 | -0.22 | 실측 | [[terminal-bench]] 22.7273%×0.5 |
-| 에이전트 | 50.4 | +0.03 | 실측 | [[gdpval]] 374.35 Elo×1.0, [[tau2-bench]] 74.269%×1.0, [[terminal-bench]] 22.7273%×1.0 |
+| 에이전트 | 50.3 | +0.02 | 실측 | [[gdpval]] 377.37 Elo×1.0, [[tau2-bench]] 74.269%×1.0, [[terminal-bench]] 22.7273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 55.3 | +0.35 | 실측 | [[aa-lcr]] 61.3333%×1.0 |

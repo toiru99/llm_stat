@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 54.5, z: 0.37, r: 55.6, estimated: false }  # 전문 지식
   reasoning: { s: 61.6, z: 1.32, r: 69.7, estimated: false }  # 추론
   coding: { s: 77.1, z: 1.22, r: 68.3, estimated: false }  # 코딩
-  agentic: { s: 77.2, z: 1.06, r: 65.9, estimated: false }  # 에이전트
+  agentic: { s: 77.3, z: 1.05, r: 65.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 87.9, z: 0.84, r: 62.6, estimated: false }  # 멀티모달
+  multimodal: { s: 87.9, z: 0.84, r: 62.5, estimated: false }  # 멀티모달
   long_context: { s: 92.9, z: 1.08, r: 66.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # GPT-6 Sol (medium)
@@ -46,9 +46,9 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 55.6 | +0.37 | 실측 | [[humanitys-last-exam]] 40.9639%×0.3 |
 | 추론 | 69.7 | +1.32 | 실측 | [[critpt]] 24.5714%×1.0, [[humanitys-last-exam]] 40.9639%×1.0 |
 | 코딩 | 68.3 | +1.22 | 실측 | [[scicode]] 53.8194%×1.0 |
-| 에이전트 | 65.9 | +1.06 | 실측 | [[gdpval]] 1349.41 Elo×1.0 |
+| 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1352.13 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 62.6 | +0.84 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
+| 멀티모달 | 62.5 | +0.84 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
 | 긴문맥 | 66.1 | +1.08 | 실측 | [[aa-lcr]] 82.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

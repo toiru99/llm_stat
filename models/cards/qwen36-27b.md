@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.9
-output_speed_tps: 37.4707268216833
+output_speed_tps: 41.987388680912
 context_window: 262144
 status: past
 size_class: Small
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 62.1, z: 0.74, r: 61.2, estimated: false }  # 전문 지식
   reasoning: { s: 39.8, z: 0.23, r: 53.4, estimated: false }  # 추론
   coding: { s: 57.0, z: 0.54, r: 58.1, estimated: false }  # 코딩
-  agentic: { s: 60.4, z: 0.47, r: 57.0, estimated: false }  # 에이전트
+  agentic: { s: 60.4, z: 0.46, r: 56.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 80.2, z: 0.45, r: 56.7, estimated: false }  # 멀티모달
+  multimodal: { s: 80.2, z: 0.44, r: 56.6, estimated: false }  # 멀티모달
   long_context: { s: 87.2, z: 0.9, r: 63.6, estimated: false }  # 긴문맥
   instruction: { s: 77.8, z: 1.14, r: 67.1, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.6 27B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Qwen3.6 27B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(27.8B) · 컨텍스트 262k · 종합지능 **None** ·
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $0.6 · 출력 $3.6 · 혼합 $0.9/1M · 37.4707268216833 t/s · TTFT 11.3553730738722s · 262k ctx`
+`입력 $0.6 · 출력 $3.6 · 혼합 $0.9/1M · 41.987388680912 t/s · TTFT 9.08277104122501s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Alibaba · Open · Small(27.8B) · 컨텍스트 262k · 종합지능 **None** ·
 | 전문 지식 | 61.2 | +0.74 | 실측 | [[gpqa-diamond]] 84.2424%×0.4, [[humanitys-last-exam]] 23.0769%×0.3 |
 | 추론 | 53.4 | +0.23 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 84.2424%×1.0, [[humanitys-last-exam]] 23.0769%×1.0 |
 | 코딩 | 58.1 | +0.54 | 실측 | [[scicode]] 42.8241%×1.0, [[terminal-bench]] 34.8485%×0.5 |
-| 에이전트 | 57.0 | +0.47 | 실측 | [[gdpval]] 992.88 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 16.701%×1.0, [[terminal-bench]] 34.8485%×1.0 |
+| 에이전트 | 56.9 | +0.46 | 실측 | [[gdpval]] 995.63 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 16.701%×1.0, [[terminal-bench]] 34.8485%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 56.7 | +0.45 | 실측 | [[mmmu-pro]] 74.6243%×1.0 |
+| 멀티모달 | 56.6 | +0.44 | 실측 | [[mmmu-pro]] 74.6243%×1.0 |
 | 긴문맥 | 63.6 | +0.9 | 실측 | [[aa-lcr]] 77.3333%×1.0 |
 | 지시 따르기 | 67.1 | +1.14 | 실측 | [[ifbench]] 67.551%×1.0 |
 

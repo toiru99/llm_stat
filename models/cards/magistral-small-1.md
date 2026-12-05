@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 39.7, z: -0.34, r: 44.8, estimated: false }  # 전문 지식
   reasoning: { s: 23.9, z: -0.56, r: 41.6, estimated: false }  # 추론
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
-  agentic: { s: 16.9, z: -1.07, r: 34.0, estimated: false }  # 에이전트
+  agentic: { s: 16.9, z: -1.07, r: 33.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Magistral Small 1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Magistral Small 1
@@ -46,7 +46,7 @@ Mistral · Open · Small(23.6B) · 컨텍스트 40k · 종합지능 **None** · 
 | 전문 지식 | 44.8 | -0.34 | 실측 | [[gpqa-diamond]] 64.1414%×0.4, [[humanitys-last-exam]] 7.55329%×0.3 |
 | 추론 | 41.6 | -0.56 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 64.1414%×1.0, [[humanitys-last-exam]] 7.55329%×1.0 |
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
-| 에이전트 | 34.0 | -1.07 | 실측 | [[tau2-bench]] 26.6082%×1.0, [[terminal-bench]] 4.54545%×1.0 |
+| 에이전트 | 33.9 | -1.07 | 실측 | [[tau2-bench]] 26.6082%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

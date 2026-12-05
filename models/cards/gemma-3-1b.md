@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 11.7, z: -1.71, r: 24.4, estimated: false }  # 전문 지식
   reasoning: { s: 7.3, z: -1.38, r: 29.2, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 5.3, z: -1.47, r: 27.9, estimated: false }  # 에이전트
+  agentic: { s: 5.3, z: -1.48, r: 27.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3 1B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Gemma 3 1B
@@ -46,7 +46,7 @@ Google · Open · Tiny(1B) · 컨텍스트 32k · 종합지능 **None** · ⚠�
 | 전문 지식 | 24.4 | -1.71 | 실측 | [[gpqa-diamond]] 23.7374%×0.4, [[humanitys-last-exam]] 5.32901%×0.3 |
 | 추론 | 29.2 | -1.38 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 23.7374%×1.0, [[humanitys-last-exam]] 5.32901%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 27.9 | -1.47 | 실측 | [[tau2-bench]] 10.5263%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 27.9 | -1.48 | 실측 | [[tau2-bench]] 10.5263%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

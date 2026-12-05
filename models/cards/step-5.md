@@ -5,7 +5,7 @@ creator: StepFun
 license: Proprietary
 intelligence_index: 40.3986490634184
 price_blended_usd_1m: 0.54
-output_speed_tps: 111.840280185527
+output_speed_tps: 113.779213226322
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 82.0, z: 0.54, r: 58.1, estimated: false }  # 멀티모달
+  multimodal: { s: 82.0, z: 0.54, r: 58.0, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Step 5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Step 5
@@ -37,7 +37,7 @@ StepFun · Proprietary · Large · 컨텍스트 1M · 종합지능 **40.39864906
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 111.840280185527 t/s · TTFT 2.37935093737521s · 1M ctx` · 가성비 74.8
+`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 113.779213226322 t/s · TTFT 2.20513775123751s · 1M ctx` · 가성비 74.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ StepFun · Proprietary · Large · 컨텍스트 1M · 종합지능 **40.39864906
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 58.1 | +0.54 | 실측 | [[mmmu-pro]] 76.0116%×1.0 |
+| 멀티모달 | 58.0 | +0.54 | 실측 | [[mmmu-pro]] 76.0116%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

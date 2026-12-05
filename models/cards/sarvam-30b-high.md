@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 39.2, z: -0.37, r: 44.4, estimated: false }  # 전문 지식
   reasoning: { s: 23.8, z: -0.56, r: 41.5, estimated: false }  # 추론
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
-  agentic: { s: 19.1, z: -0.99, r: 35.2, estimated: false }  # 에이전트
+  agentic: { s: 19.1, z: -0.99, r: 35.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Sarvam 30B (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Sarvam 30B (high)
@@ -46,7 +46,7 @@ Sarvam · Open · Small(32.2B) · 컨텍스트 65k · 종합지능 **None**
 | 전문 지식 | 44.4 | -0.37 | 실측 | [[gpqa-diamond]] 63.3333%×0.4, [[humanitys-last-exam]] 7.50695%×0.3 |
 | 추론 | 41.5 | -0.56 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 63.3333%×1.0, [[humanitys-last-exam]] 7.50695%×1.0 |
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
-| 에이전트 | 35.2 | -0.99 | 실측 | [[tau2-bench]] 34.5029%×1.0, [[terminal-bench]] 2.27273%×1.0 |
+| 에이전트 | 35.1 | -0.99 | 실측 | [[tau2-bench]] 34.5029%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

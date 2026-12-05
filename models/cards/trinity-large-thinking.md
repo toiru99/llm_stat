@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 51.8, z: 0.25, r: 53.7, estimated: false }  # 전문 지식
   reasoning: { s: 32.7, z: -0.12, r: 48.2, estimated: false }  # 추론
   coding: { s: 48.4, z: 0.25, r: 53.7, estimated: false }  # 코딩
-  agentic: { s: 42.3, z: -0.17, r: 47.4, estimated: false }  # 에이전트
+  agentic: { s: 42.3, z: -0.18, r: 47.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 42.9, z: -0.45, r: 43.2, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Trinity Large Thinking
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Trinity Large Thinking
@@ -46,7 +46,7 @@ Arcee AI · Open · Large(399B) · 컨텍스트 512k · 종합지능 **None**
 | 전문 지식 | 53.7 | +0.25 | 실측 | [[gpqa-diamond]] 75.1515%×0.4, [[humanitys-last-exam]] 15.848%×0.3 |
 | 추론 | 48.2 | -0.12 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 75.1515%×1.0, [[humanitys-last-exam]] 15.848%×1.0 |
 | 코딩 | 53.7 | +0.25 | 실측 | [[scicode]] 40.625%×1.0, [[terminal-bench]] 22.7273%×0.5 |
-| 에이전트 | 47.4 | -0.17 | 실측 | [[gdpval]] 343.39 Elo×1.0, [[tau2-bench]] 90.0585%×1.0, [[tau3-banking]] 5.7732%×1.0, [[terminal-bench]] 22.7273%×1.0 |
+| 에이전트 | 47.3 | -0.18 | 실측 | [[gdpval]] 346.42 Elo×1.0, [[tau2-bench]] 90.0585%×1.0, [[tau3-banking]] 5.7732%×1.0, [[terminal-bench]] 22.7273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 43.2 | -0.45 | 실측 | [[aa-lcr]] 38%×1.0 |

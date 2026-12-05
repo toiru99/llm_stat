@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 58.3597925032889
 price_blended_usd_1m: 2.94
-output_speed_tps: 52.285722473089
+output_speed_tps: 51.8810978358751
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 99.7, z: 1.44, r: 71.7, estimated: false }  # 멀티모달
+  multimodal: { s: 99.7, z: 1.44, r: 71.6, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Carbon (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Gemini 4 Carbon (medium)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **58.3597925
 - **약점**: —
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 52.285722473089 t/s · TTFT 27.1594899490615s · 1M ctx` · 가성비 19.9
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 51.8810978358751 t/s · TTFT 28.6864460436395s · 1M ctx` · 가성비 19.9
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **58.3597925
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 71.7 | +1.44 | 실측 | [[mmmu-pro]] 89.2486%×1.0 |
+| 멀티모달 | 71.6 | +1.44 | 실측 | [[mmmu-pro]] 89.2486%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Devstral 2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Devstral 2
@@ -46,7 +46,7 @@ Mistral · Open · Medium(125B) · 컨텍스트 256k · 종합지능 **None** ·
 | 전문 지식 | 40.8 | -0.61 | 실측 | [[gpqa-diamond]] 59.3939%×0.4, [[humanitys-last-exam]] 3.56812%×0.3 |
 | 추론 | 38.9 | -0.74 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 59.3939%×1.0, [[humanitys-last-exam]] 3.56812%×1.0 |
 | 코딩 | 48.4 | -0.11 | 실측 | [[scicode]] 32.7546%×1.0, [[terminal-bench]] 18.9394%×0.5 |
-| 에이전트 | 40.4 | -0.64 | 실측 | [[gdpval]] 551.5 Elo×1.0, [[tau2-bench]] 24.8538%×1.0, [[tau3-banking]] 10.5155%×1.0, [[terminal-bench]] 18.9394%×1.0 |
+| 에이전트 | 40.4 | -0.64 | 실측 | [[gdpval]] 554.55 Elo×1.0, [[tau2-bench]] 24.8538%×1.0, [[tau3-banking]] 10.5155%×1.0, [[terminal-bench]] 18.9394%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 40.2 | -0.65 | 실측 | [[aa-lcr]] 32.3333%×1.0 |

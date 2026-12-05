@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.71
-output_speed_tps: 71.8195187923895
+output_speed_tps: 73.041693860352
 context_window: 128000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.3 70B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Llama 3.3 70B
@@ -37,7 +37,7 @@ Meta · Open · Medium(70B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $0.71 · 출력 $0.71 · 혼합 $0.71/1M · 71.8195187923895 t/s · TTFT 1.61724748573004s · 128k ctx`
+`입력 $0.71 · 출력 $0.71 · 혼합 $0.71/1M · 73.041693860352 t/s · TTFT 1.63180235482808s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Meta · Open · Medium(70B) · 컨텍스트 128k · 종합지능 **None**
 | 전문 지식 | 36.2 | -0.92 | 실측 | [[gpqa-diamond]] 49.798%×0.4, [[humanitys-last-exam]] 3.56%×0.3 |
 | 추론 | 36.1 | -0.93 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 49.798%×1.0, [[humanitys-last-exam]] 3.56%×1.0 |
 | 코딩 | 31.6 | -1.23 | 실측 | [[terminal-bench]] 3.0303%×0.5 |
-| 에이전트 | 32.4 | -1.17 | 실측 | [[gdpval]] -166.76 Elo×1.0, [[tau2-bench]] 26.6082%×1.0, [[terminal-bench]] 3.0303%×1.0 |
+| 에이전트 | 32.4 | -1.17 | 실측 | [[gdpval]] -163.73 Elo×1.0, [[tau2-bench]] 26.6082%×1.0, [[terminal-bench]] 3.0303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 31.6 | -1.23 | 실측 | [[aa-lcr]] 15.6667%×1.0 |

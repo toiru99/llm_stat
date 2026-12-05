@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 2.6 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Ling 2.6 Flash
@@ -46,7 +46,7 @@ InclusionAI · Open · Medium(107B) · 컨텍스트 262k · 종합지능 **None*
 | 전문 지식 | 41.9 | -0.54 | 실측 | [[gpqa-diamond]] 59.2929%×0.4, [[humanitys-last-exam]] 6.25579%×0.3 |
 | 추론 | 39.8 | -0.68 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 59.2929%×1.0, [[humanitys-last-exam]] 6.25579%×1.0 |
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
-| 에이전트 | 45.7 | -0.29 | 실측 | [[gdpval]] 325.73 Elo×1.0, [[tau2-bench]] 85.9649%×1.0, [[tau3-banking]] 2.8866%×1.0, [[terminal-bench]] 21.2121%×1.0 |
+| 에이전트 | 45.7 | -0.29 | 실측 | [[gdpval]] 328.75 Elo×1.0, [[tau2-bench]] 85.9649%×1.0, [[tau3-banking]] 2.8866%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 39.7 | -0.68 | 실측 | [[aa-lcr]] 31.3333%×1.0 |

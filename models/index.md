@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-04 · 제작사 61곳 · current 294 + past 481 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-05 · 제작사 61곳 · current 293 + past 484 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 775개)
+## 모델 목록 (종합지능 내림차순, 777개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -47,6 +47,7 @@
 * [Claude Opus 5.5 (medium)](cards/claude-opus-55-medium.md) - 종합지능 48.2586075465741
 * [Gemini 4 Argon (medium)](cards/gemini-4-argon-medium.md) - 종합지능 47.7050699299147
 * [Claude Fable 5.1 (high)](cards/claude-fable-51-high.md) - 종합지능 47.174988245604 · past
+* [MiniMax-M4](cards/minimax-m4.md) - 종합지능 46.6982704751241
 * [Kimi K3.1 Pro](cards/kimi-k31-pro.md) - 종합지능 46.553633775429
 * [GPT-6.1 Sol (medium)](cards/gpt-61-sol-medium.md) - 종합지능 46.3468797067114 · past
 * [GPT-6.2 Astra (low)](cards/gpt-62-astra-low.md) - 종합지능 45.6504174923967
@@ -59,6 +60,7 @@
 * [Claude Fable 5.1 (medium)](cards/claude-fable-51-medium.md) - 종합지능 43.222102878789 · past
 * [Qwen4 Max](cards/qwen4-max.md) - 종합지능 42.7904442277464
 * [GPT-6.1 Terra (high)](cards/gpt-61-terra-high.md) - 종합지능 42.5354609722664
+* [GLM-5.4 (max)](cards/glm-54-max.md) - 종합지능 41.6819477980116
 * [Claude Sonnet 5.5 (high)](cards/claude-sonnet-55-high.md) - 종합지능 41.4835446931087
 * [Gemini 4 Hydrogen (medium)](cards/gemini-4-hydrogen-medium.md) - 종합지능 41.1319465982478
 * [GPT-6.2 Sol (low)](cards/gpt-62-sol-low.md) - 종합지능 40.552508943285
@@ -80,7 +82,7 @@
 * [Qwen3.8 Max (0902)](cards/qwen38-max-0902.md) - 종합지능 33.6861915246676 · past
 * [DeepSeek V4.1 Flash 1017 (max)](cards/deepseek-v41-flash-1017-max.md) - 종합지능 32.4041772319906
 * [GPT-5.6 Terra (max)](cards/gpt-56-terra-max.md) - 종합지능 32.242346264636 · past
-* [GLM-5.3 (max)](cards/glm-53-max.md) - 종합지능 31.5523717428719
+* [GLM-5.3 (max)](cards/glm-53-max.md) - 종합지능 31.5523717428719 · past
 * [ERNIE 5.5 Flash Preview](cards/ernie-55-flash-preview.md) - 종합지능 31.2872256906399
 * [Grok 4.7 (low)](cards/grok-47-low.md) - 종합지능 31.132077602567
 * [Grok 4.6 (xhigh)](cards/grok-46-xhigh.md) - 종합지능 31.028795176621 · past
@@ -113,7 +115,7 @@
 * [GPT-5.6 Luna (max)](cards/gpt-56-luna-max.md) - 종합지능 23.7902433286348 · past
 * [GPT-6 Luna (xhigh)](cards/gpt-6-luna-xhigh.md) - 종합지능 23.4508728089378
 * [Ling-3.2-air](cards/ling-32-air.md) - 종합지능 23.4382598395346
-* [GLM-5.3 (low)](cards/glm-53-low.md) - 종합지능 23.1079373025379
+* [GLM-5.3 (low)](cards/glm-53-low.md) - 종합지능 23.1079373025379 · past
 * [Quasar 1.2 358B (max)](cards/quasar-12-358b-max.md) - 종합지능 23.0788933047591
 * [Mistral Large 4 (medium)](cards/mistral-large-4-medium.md) - 종합지능 23.0772271237215
 * [DeepSeek V4 Pro 0813 (max)](cards/deepseek-v4-pro-0813-max.md) - 종합지능 23.0632981493003
@@ -123,7 +125,7 @@
 * [Nanbeige4.3-33B](cards/nanbeige43-33b.md) - 종합지능 20.3566069083032
 * [Inkling 2 Mini](cards/inkling-2-mini.md) - 종합지능 20.1315214698783
 * [Qwen3.8 27B (xhigh)](cards/qwen38-27b-xhigh.md) - 종합지능 20.1068756031705 · past
-* [MiniMax-M3](cards/minimax-m3.md) - 종합지능 19.0483629313801
+* [MiniMax-M3](cards/minimax-m3.md) - 종합지능 19.0483629313801 · past
 * [JT-4.1 Flash 236B A21B](cards/jt-41-flash-236b-a21b.md) - 종합지능 18.952876906667
 * [Claude Haiku 5.5 (low)](cards/claude-haiku-55-low.md) - 종합지능 18.6180055310996
 * [DeepSeek V4.1 Flash 1017 (non-reasoning)](cards/deepseek-v41-flash-1017-non-reasoning.md) - 종합지능 18.5131594039446

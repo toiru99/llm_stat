@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 27.2, z: -0.95, r: 35.7, estimated: false }  # 전문 지식
   reasoning: { s: 16.2, z: -0.94, r: 35.9, estimated: false }  # 추론
   coding: { s: 5.7, z: -1.19, r: 32.1, estimated: false }  # 코딩
-  agentic: { s: 15.6, z: -1.11, r: 33.3, estimated: false }  # 에이전트
+  agentic: { s: 15.6, z: -1.12, r: 33.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 27.8, z: -0.92, r: 36.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama Nemotron Super 49B v1.5 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Llama Nemotron Super 49B v1.5 (non-reasoning)
@@ -46,7 +46,7 @@ NVIDIA · Open · Medium(49B) · 컨텍스트 128k · 종합지능 **None** · �
 | 전문 지식 | 35.7 | -0.95 | 실측 | [[gpqa-diamond]] 48.0808%×0.4, [[humanitys-last-exam]] 4.30955%×0.3 |
 | 추론 | 35.9 | -0.94 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 48.0808%×1.0, [[humanitys-last-exam]] 4.30955%×1.0 |
 | 코딩 | 32.1 | -1.19 | 실측 | [[terminal-bench]] 3.78788%×0.5 |
-| 에이전트 | 33.3 | -1.11 | 실측 | [[tau2-bench]] 25.1462%×1.0, [[terminal-bench]] 3.78788%×1.0 |
+| 에이전트 | 33.3 | -1.12 | 실측 | [[tau2-bench]] 25.1462%×1.0, [[terminal-bench]] 3.78788%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 36.3 | -0.92 | 실측 | [[aa-lcr]] 24.6667%×1.0 |

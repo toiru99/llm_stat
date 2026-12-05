@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.294
-output_speed_tps: 33.47605442780265
+output_speed_tps: 34.98979727120275
 context_window: 128000
 status: past
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 49.1, z: 0.11, r: 51.7, estimated: false }  # 전문 지식
   reasoning: { s: 30.6, z: -0.23, r: 46.6, estimated: false }  # 추론
   coding: { s: 49.4, z: 0.28, r: 54.2, estimated: false }  # 코딩
-  agentic: { s: 64.5, z: 0.61, r: 59.2, estimated: false }  # 에이전트
+  agentic: { s: 64.5, z: 0.61, r: 59.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 51.5, z: -0.19, r: 47.2, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V3.2 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # DeepSeek V3.2 (non-reasoning)
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(685B) · 컨텍스트 128k · 종합지능 **None** ·
 - **약점**: 긴문맥, 추론
 
 ## 실용 지표
-`입력 $0.28 · 출력 $0.42 · 혼합 $0.294/1M · 33.47605442780265 t/s · TTFT 3.559172807486065s · 128k ctx`
+`입력 $0.28 · 출력 $0.42 · 혼합 $0.294/1M · 34.98979727120275 t/s · TTFT 3.57261288681664s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ DeepSeek · Open · Large(685B) · 컨텍스트 128k · 종합지능 **None** ·
 | 전문 지식 | 51.7 | +0.11 | 실측 | [[gpqa-diamond]] 75.0505%×0.4, [[humanitys-last-exam]] 11.2141%×0.3 |
 | 추론 | 46.6 | -0.23 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 75.0505%×1.0, [[humanitys-last-exam]] 11.2141%×1.0 |
 | 코딩 | 54.2 | +0.28 | 실측 | [[terminal-bench]] 32.5758%×0.5 |
-| 에이전트 | 59.2 | +0.61 | 실측 | [[tau2-bench]] 78.9474%×1.0, [[terminal-bench]] 32.5758%×1.0 |
+| 에이전트 | 59.1 | +0.61 | 실측 | [[tau2-bench]] 78.9474%×1.0, [[terminal-bench]] 32.5758%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 47.2 | -0.19 | 실측 | [[aa-lcr]] 45.6667%×1.0 |

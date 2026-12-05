@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 27.9, z: -0.92, r: 36.2, estimated: false }  # 전문 지식
   reasoning: { s: 24.7, z: -0.52, r: 42.2, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
-  agentic: { s: 36.9, z: -0.36, r: 44.6, estimated: false }  # 에이전트
+  agentic: { s: 36.9, z: -0.37, r: 44.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 48.1, z: -1.2, r: 32.1, estimated: false }  # 멀티모달
+  multimodal: { s: 48.1, z: -1.2, r: 32.0, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: 31.4, z: -0.79, r: 38.1, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Pixtral Large
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Pixtral Large
@@ -46,9 +46,9 @@ Mistral · Open · Medium(124B) · 컨텍스트 128k · 종합지능 **None** ·
 | 전문 지식 | 36.2 | -0.92 | 실측 | [[gpqa-diamond]] 50.5051%×0.4, [[humanitys-last-exam]] 2.8%×0.3 |
 | 추론 | 42.2 | -0.52 | 실측 | [[gpqa-diamond]] 50.5051%×1.0, [[humanitys-last-exam]] 2.8%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 44.6 | -0.36 | 실측 | [[tau2-bench]] 36.5497%×1.0 |
+| 에이전트 | 44.5 | -0.37 | 실측 | [[tau2-bench]] 36.5497%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 32.1 | -1.2 | 실측 | [[mmmu-pro]] 50.578%×1.0 |
+| 멀티모달 | 32.0 | -1.2 | 실측 | [[mmmu-pro]] 50.578%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | 38.1 | -0.79 | 실측 | [[ifbench]] 34.4898%×1.0 |
 

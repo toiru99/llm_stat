@@ -5,7 +5,7 @@ creator: Reflection
 license: Open
 intelligence_index: 17.6630199213872
 price_blended_usd_1m: 0.228
-output_speed_tps: 362.6216274021
+output_speed_tps: 361.230241778345
 context_window: 1048576
 status: current
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 45.9, z: -0.04, r: 49.3, estimated: false }  # 전문 지식
   reasoning: { s: 41.3, z: 0.31, r: 54.6, estimated: false }  # 추론
   coding: { s: 68.4, z: 0.92, r: 63.8, estimated: false }  # 코딩
-  agentic: { s: 69.6, z: 0.79, r: 61.9, estimated: false }  # 에이전트
+  agentic: { s: 69.6, z: 0.78, r: 61.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 88.0, z: 0.93, r: 63.9, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Beam 1.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Beam 1.0
@@ -37,7 +37,7 @@ Reflection · Open · Large(501B) · 컨텍스트 1M · 종합지능 **17.663019
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.4 · 출력 $1.2 · 혼합 $0.228/1M · 362.6216274021 t/s · TTFT 0.711630430194878s · 1M ctx` · 가성비 77.5
+`입력 $0.4 · 출력 $1.2 · 혼합 $0.228/1M · 361.230241778345 t/s · TTFT 0.701553994794042s · 1M ctx` · 가성비 77.5
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Reflection · Open · Large(501B) · 컨텍스트 1M · 종합지능 **17.663019
 | 전문 지식 | 49.3 | -0.04 | 실측 | [[humanitys-last-exam]] 34.6617%×0.3 |
 | 추론 | 54.6 | +0.31 | 실측 | [[critpt]] 13.1429%×1.0, [[humanitys-last-exam]] 34.6617%×1.0 |
 | 코딩 | 63.8 | +0.92 | 실측 | [[scicode]] 48.4954%×1.0 |
-| 에이전트 | 61.9 | +0.79 | 실측 | [[gdpval]] 1177.08 Elo×1.0 |
+| 에이전트 | 61.7 | +0.78 | 실측 | [[gdpval]] 1177.08 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 63.9 | +0.93 | 실측 | [[aa-lcr]] 78%×1.0 |

@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 49.6, z: 0.14, r: 52.0, estimated: false }  # 전문 지식
   reasoning: { s: 30.7, z: -0.22, r: 46.7, estimated: false }  # 추론
   coding: { s: 32.2, z: -0.3, r: 45.5, estimated: false }  # 코딩
-  agentic: { s: 43.7, z: -0.12, r: 48.2, estimated: false }  # 에이전트
+  agentic: { s: 43.7, z: -0.13, r: 48.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 3.7 Sonnet
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Claude 3.7 Sonnet
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 | 전문 지식 | 52.0 | +0.14 | 실측 | [[gpqa-diamond]] 77.1717%×0.4, [[humanitys-last-exam]] 9.67%×0.3 |
 | 추론 | 46.7 | -0.22 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 77.1717%×1.0, [[humanitys-last-exam]] 9.67%×1.0 |
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
-| 에이전트 | 48.2 | -0.12 | 실측 | [[tau2-bench]] 54.6784%×1.0, [[terminal-bench]] 21.2121%×1.0 |
+| 에이전트 | 48.1 | -0.13 | 실측 | [[tau2-bench]] 54.6784%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |

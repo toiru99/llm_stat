@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 3.85
-output_speed_tps: 53.6539613240051
+output_speed_tps: 58.5983047495905
 context_window: 200000
 status: past
 size_class: Unknown
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 54.1, z: 0.36, r: 55.4, estimated: false }  # 전문 지식
   reasoning: { s: 33.2, z: -0.1, r: 48.5, estimated: false }  # 추론
   coding: { s: 62.1, z: 0.71, r: 60.6, estimated: false }  # 코딩
-  agentic: { s: 74.5, z: 0.96, r: 64.5, estimated: false }  # 에이전트
+  agentic: { s: 74.5, z: 0.96, r: 64.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 75.6, z: 0.21, r: 53.2, estimated: false }  # 멀티모달
+  multimodal: { s: 75.6, z: 0.21, r: 53.1, estimated: false }  # 멀티모달
   long_context: { s: 79.7, z: 0.67, r: 60.1, estimated: false }  # 긴문맥
   instruction: { s: 43.4, z: -0.3, r: 45.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Opus 4.5 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Claude Opus 4.5 (non-reasoning)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 53.6539613240051 t/s · TTFT 1.25763498955925s · 200k ctx`
+`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 58.5983047495905 t/s · TTFT 1.26907856980182s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 | 전문 지식 | 55.4 | +0.36 | 실측 | [[gpqa-diamond]] 81.0101%×0.4, [[humanitys-last-exam]] 13.1603%×0.3 |
 | 추론 | 48.5 | -0.1 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 81.0101%×1.0, [[humanitys-last-exam]] 13.1603%×1.0 |
 | 코딩 | 60.6 | +0.71 | 실측 | [[terminal-bench]] 40.9091%×0.5 |
-| 에이전트 | 64.5 | +0.96 | 실측 | [[tau2-bench]] 86.2573%×1.0, [[terminal-bench]] 40.9091%×1.0 |
+| 에이전트 | 64.4 | +0.96 | 실측 | [[tau2-bench]] 86.2573%×1.0, [[terminal-bench]] 40.9091%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 53.2 | +0.21 | 실측 | [[mmmu-pro]] 71.2139%×1.0 |
+| 멀티모달 | 53.1 | +0.21 | 실측 | [[mmmu-pro]] 71.2139%×1.0 |
 | 긴문맥 | 60.1 | +0.67 | 실측 | [[aa-lcr]] 70.6667%×1.0 |
 | 지시 따르기 | 45.6 | -0.3 | 실측 | [[ifbench]] 42.9932%×1.0 |
 

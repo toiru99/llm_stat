@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 60.6, z: 0.67, r: 60.0, estimated: false }  # 전문 지식
   reasoning: { s: 40.1, z: 0.24, r: 53.6, estimated: false }  # 추론
   coding: { s: 36.8, z: -0.14, r: 47.8, estimated: false }  # 코딩
-  agentic: { s: 65.4, z: 0.64, r: 59.7, estimated: false }  # 에이전트
+  agentic: { s: 65.4, z: 0.64, r: 59.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 65.1, z: -0.33, r: 45.1, estimated: false }  # 멀티모달
+  multimodal: { s: 65.1, z: -0.33, r: 45.0, estimated: false }  # 멀티모달
   long_context: { s: 83.5, z: 0.79, r: 61.8, estimated: false }  # 긴문맥
   instruction: { s: 57.0, z: 0.27, r: 54.1, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.1 Fast
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Grok 4.1 Fast
@@ -46,9 +46,9 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 2M · 종합지능 **None** �
 | 전문 지식 | 60.0 | +0.67 | 실측 | [[gpqa-diamond]] 85.2525%×0.4, [[humanitys-last-exam]] 19.3234%×0.3 |
 | 추론 | 53.6 | +0.24 | 실측 | [[critpt]] 2.85714%×1.0, [[gpqa-diamond]] 85.2525%×1.0, [[humanitys-last-exam]] 19.3234%×1.0 |
 | 코딩 | 47.8 | -0.14 | 실측 | [[terminal-bench]] 24.2424%×0.5 |
-| 에이전트 | 59.7 | +0.64 | 실측 | [[tau2-bench]] 93.2749%×1.0, [[terminal-bench]] 24.2424%×1.0 |
+| 에이전트 | 59.6 | +0.64 | 실측 | [[tau2-bench]] 93.2749%×1.0, [[terminal-bench]] 24.2424%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.1 | -0.33 | 실측 | [[mmmu-pro]] 63.2948%×1.0 |
+| 멀티모달 | 45.0 | -0.33 | 실측 | [[mmmu-pro]] 63.2948%×1.0 |
 | 긴문맥 | 61.8 | +0.79 | 실측 | [[aa-lcr]] 74%×1.0 |
 | 지시 따르기 | 54.1 | +0.27 | 실측 | [[ifbench]] 52.7211%×1.0 |
 

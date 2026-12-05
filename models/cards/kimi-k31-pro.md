@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: 46.553633775429
 price_blended_usd_1m: 1.54
-output_speed_tps: 31.6362729804485
+output_speed_tps: 30.6892175251962
 context_window: 1000000
 status: current
 size_class: Large
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 70.2, z: 1.14, r: 67.1, estimated: false }  # 전문 지식
   reasoning: { s: 69.5, z: 1.71, r: 75.6, estimated: false }  # 추론
   coding: { s: 88.6, z: 1.6, r: 74.0, estimated: false }  # 코딩
-  agentic: { s: 99.6, z: 1.85, r: 77.7, estimated: false }  # 에이전트
+  agentic: { s: 99.7, z: 1.84, r: 77.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 92.5, z: 1.08, r: 66.2, estimated: false }  # 멀티모달
+  multimodal: { s: 92.5, z: 1.07, r: 66.1, estimated: false }  # 멀티모달
   long_context: { s: 97.4, z: 1.21, r: 68.2, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K3.1 Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Kimi K3.1 Pro
@@ -37,7 +37,7 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **46.55363377542
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 31.6362729804485 t/s · TTFT 4.07699835058768s · 1M ctx` · 가성비 30.2
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 30.6892175251962 t/s · TTFT 3.93086594206656s · 1M ctx` · 가성비 30.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **46.55363377542
 | 전문 지식 | 67.1 | +1.14 | 실측 | [[humanitys-last-exam]] 52.456%×0.3 |
 | 추론 | 75.6 | +1.71 | 실측 | [[critpt]] 24.5714%×1.0, [[humanitys-last-exam]] 52.456%×1.0 |
 | 코딩 | 74.0 | +1.6 | 실측 | [[scicode]] 60.7639%×1.0 |
-| 에이전트 | 77.7 | +1.85 | 실측 | [[gdpval]] 1858.14 Elo×1.0 |
+| 에이전트 | 77.6 | +1.84 | 실측 | [[gdpval]] 1858.34 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 66.2 | +1.08 | 실측 | [[mmmu-pro]] 83.8728%×1.0 |
+| 멀티모달 | 66.1 | +1.07 | 실측 | [[mmmu-pro]] 83.8728%×1.0 |
 | 긴문맥 | 68.2 | +1.21 | 실측 | [[aa-lcr]] 86.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

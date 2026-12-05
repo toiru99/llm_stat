@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: 43.7263377513583
 price_blended_usd_1m: 2.94
-output_speed_tps: 91.01728815292
+output_speed_tps: 92.2710748531539
 context_window: 1048576
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 67.0, z: 0.98, r: 64.7, estimated: false }  # 전문 지식
   reasoning: { s: 73.1, z: 1.88, r: 78.3, estimated: false }  # 추론
   coding: { s: 87.8, z: 1.58, r: 73.6, estimated: false }  # 코딩
-  agentic: { s: 95.8, z: 1.71, r: 75.7, estimated: false }  # 에이전트
+  agentic: { s: 95.8, z: 1.7, r: 75.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 91.0, z: 1.02, r: 65.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Wonder (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Muse Wonder (max)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **43.726337751
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 91.01728815292 t/s · TTFT 26.3529894148282s · 1M ctx` · 가성비 14.9
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 92.2710748531539 t/s · TTFT 27.4628153844901s · 1M ctx` · 가성비 14.9
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **43.726337751
 | 전문 지식 | 64.7 | +0.98 | 실측 | [[humanitys-last-exam]] 50.0927%×0.3 |
 | 추론 | 78.3 | +1.88 | 실측 | [[critpt]] 28.2857%×1.0, [[humanitys-last-exam]] 50.0927%×1.0 |
 | 코딩 | 73.6 | +1.58 | 실측 | [[scicode]] 60.3009%×1.0 |
-| 에이전트 | 75.7 | +1.71 | 실측 | [[gdpval]] 1770.34 Elo×1.0 |
+| 에이전트 | 75.5 | +1.7 | 실측 | [[gdpval]] 1770.34 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 65.3 | +1.02 | 실측 | [[aa-lcr]] 80.6667%×1.0 |

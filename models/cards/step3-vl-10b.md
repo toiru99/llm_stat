@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 44.8, z: -0.09, r: 48.6, estimated: false }  # 전문 지식
   reasoning: { s: 27.3, z: -0.39, r: 44.1, estimated: false }  # 추론
   coding: { s: 8.0, z: -1.11, r: 33.3, estimated: false }  # 코딩
-  agentic: { s: 12.1, z: -1.23, r: 31.5, estimated: false }  # 에이전트
+  agentic: { s: 12.1, z: -1.24, r: 31.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 66.0, z: -0.28, r: 45.8, estimated: false }  # 멀티모달
+  multimodal: { s: 66.0, z: -0.29, r: 45.7, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 53.5, z: 0.13, r: 51.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Step3 VL 10B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Step3 VL 10B
@@ -46,9 +46,9 @@ StepFun · Open · Small(10.2B) · 컨텍스트 65k · 종합지능 **None**
 | 전문 지식 | 48.6 | -0.09 | 실측 | [[gpqa-diamond]] 68.9899%×0.4, [[humanitys-last-exam]] 10.8434%×0.3 |
 | 추론 | 44.1 | -0.39 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 68.9899%×1.0, [[humanitys-last-exam]] 10.8434%×1.0 |
 | 코딩 | 33.3 | -1.11 | 실측 | [[terminal-bench]] 5.30303%×0.5 |
-| 에이전트 | 31.5 | -1.23 | 실측 | [[tau2-bench]] 16.0819%×1.0, [[terminal-bench]] 5.30303%×1.0 |
+| 에이전트 | 31.5 | -1.24 | 실측 | [[tau2-bench]] 16.0819%×1.0, [[terminal-bench]] 5.30303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.8 | -0.28 | 실측 | [[mmmu-pro]] 63.9884%×1.0 |
+| 멀티모달 | 45.7 | -0.29 | 실측 | [[mmmu-pro]] 63.9884%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 51.9 | +0.13 | 실측 | [[ifbench]] 50.2041%×1.0 |
 

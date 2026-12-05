@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 36.1, z: -0.52, r: 42.2, estimated: false }  # 전문 지식
   reasoning: { s: 21.9, z: -0.66, r: 40.1, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 41.4, z: -0.2, r: 47.0, estimated: false }  # 에이전트
+  agentic: { s: 41.4, z: -0.21, r: 46.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 17.7, z: -1.23, r: 31.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Tri-21B-Think
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Tri-21B-Think
@@ -46,7 +46,7 @@ Trillion Labs · Open · Small(21B) · 컨텍스트 32k · 종합지능 **None**
 | 전문 지식 | 42.2 | -0.52 | 실측 | [[gpqa-diamond]] 60.101%×0.4, [[humanitys-last-exam]] 5.93142%×0.3 |
 | 추론 | 40.1 | -0.66 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 60.101%×1.0, [[humanitys-last-exam]] 5.93142%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 47.0 | -0.2 | 실측 | [[tau2-bench]] 80.9942%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 46.9 | -0.21 | 실측 | [[tau2-bench]] 80.9942%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 31.6 | -1.23 | 실측 | [[aa-lcr]] 15.6667%×1.0 |

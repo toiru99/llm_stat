@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 16.3, z: -1.09, r: 33.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 15.1, z: -2.88, r: 6.7, estimated: false }  # 멀티모달
+  multimodal: { s: 15.1, z: -2.89, r: 6.6, estimated: false }  # 멀티모달
   long_context: { s: 10.2, z: -1.46, r: 28.2, estimated: false }  # 긴문맥
   instruction: { s: 13.2, z: -1.55, r: 26.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 0.8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Qwen3.5 0.8B
@@ -46,9 +46,9 @@ Alibaba · Open · Tiny(0.9B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 16.5 | -2.23 | 실측 | [[gpqa-diamond]] 11.1111%×0.4, [[humanitys-last-exam]] 1.0658%×0.3 |
 | 추론 | 24.2 | -1.72 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 11.1111%×1.0, [[humanitys-last-exam]] 1.0658%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 33.7 | -1.09 | 실측 | [[gdpval]] -381.33 Elo×1.0, [[tau2-bench]] 47.6608%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 33.7 | -1.09 | 실측 | [[gdpval]] -378.31 Elo×1.0, [[tau2-bench]] 47.6608%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 6.7 | -2.88 | 실측 | [[mmmu-pro]] 25.8382%×1.0 |
+| 멀티모달 | 6.6 | -2.89 | 실측 | [[mmmu-pro]] 25.8382%×1.0 |
 | 긴문맥 | 28.2 | -1.46 | 실측 | [[aa-lcr]] 9%×1.0 |
 | 지시 따르기 | 26.7 | -1.55 | 실측 | [[ifbench]] 21.4966%×1.0 |
 

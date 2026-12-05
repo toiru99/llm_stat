@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K2 Horizon 0.9B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # K2 Horizon 0.9B
@@ -46,7 +46,7 @@ Institute of Foundation Models · Open · Tiny(0.9B) · 컨텍스트 131k · 종
 | 전문 지식 | 27.1 | -1.53 | 실측 | [[gpqa-diamond]] 29.2929%×0.4, [[humanitys-last-exam]] 5.37535%×0.3 |
 | 추론 | 30.8 | -1.28 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 29.2929%×1.0, [[humanitys-last-exam]] 5.37535%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[scicode]] 6.94444%×1.0 |
-| 에이전트 | 27.5 | -1.5 | 실측 | [[gdpval]] -402.48 Elo×1.0, [[tau3-banking]] 4.94845%×1.0 |
+| 에이전트 | 27.5 | -1.5 | 실측 | [[gdpval]] -399.45 Elo×1.0, [[tau3-banking]] 4.94845%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 26.8 | -1.55 | 실측 | [[aa-lcr]] 6.33333%×1.0 |

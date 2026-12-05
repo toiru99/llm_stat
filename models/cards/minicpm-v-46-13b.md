@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 16.0, z: -1.5, r: 27.5, estimated: false }  # 전문 지식
   reasoning: { s: 9.8, z: -1.26, r: 31.1, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 30.1, z: -0.6, r: 41.0, estimated: false }  # 에이전트
+  agentic: { s: 30.1, z: -0.61, r: 40.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 31.2, z: -2.06, r: 19.1, estimated: false }  # 멀티모달
+  multimodal: { s: 31.2, z: -2.07, r: 19.0, estimated: false }  # 멀티모달
   long_context: { s: 7.9, z: -1.53, r: 27.1, estimated: false }  # 긴문맥
   instruction: { s: 20.5, z: -1.25, r: 31.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — MiniCPM-V 4.6 1.3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # MiniCPM-V 4.6 1.3B
@@ -46,9 +46,9 @@ OpenBMB · Open · Tiny(1.3B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 27.5 | -1.5 | 실측 | [[gpqa-diamond]] 30.5051%×0.4, [[humanitys-last-exam]] 5.05097%×0.3 |
 | 추론 | 31.1 | -1.26 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 30.5051%×1.0, [[humanitys-last-exam]] 5.05097%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 41.0 | -0.6 | 실측 | [[gdpval]] -362.61 Elo×1.0, [[tau2-bench]] 87.7193%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 40.9 | -0.61 | 실측 | [[gdpval]] -359.59 Elo×1.0, [[tau2-bench]] 87.7193%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 19.1 | -2.06 | 실측 | [[mmmu-pro]] 37.9191%×1.0 |
+| 멀티모달 | 19.0 | -2.07 | 실측 | [[mmmu-pro]] 37.9191%×1.0 |
 | 긴문맥 | 27.1 | -1.53 | 실측 | [[aa-lcr]] 7%×1.0 |
 | 지시 따르기 | 31.3 | -1.25 | 실측 | [[ifbench]] 26.7347%×1.0 |
 

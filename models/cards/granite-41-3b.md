@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.1 3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-04
-timestamp: 2026-12-04T00:00:00Z
+updated: 2026-12-05
+timestamp: 2026-12-05T00:00:00Z
 ---
 
 # Granite 4.1 3B
@@ -46,7 +46,7 @@ IBM · Open · Tiny(3B) · 컨텍스트 131k · 종합지능 **None** · ⚠️ 
 | 전문 지식 | 27.3 | -1.51 | 실측 | [[gpqa-diamond]] 31.4141%×0.4, [[humanitys-last-exam]] 3.4291%×0.3 |
 | 추론 | 30.8 | -1.28 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 31.4141%×1.0, [[humanitys-last-exam]] 3.4291%×1.0 |
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
-| 에이전트 | 31.2 | -1.25 | 실측 | [[gdpval]] -138.41 Elo×1.0, [[tau2-bench]] 19.5906%×1.0, [[terminal-bench]] 2.27273%×1.0 |
+| 에이전트 | 31.2 | -1.25 | 실측 | [[gdpval]] -135.38 Elo×1.0, [[tau2-bench]] 19.5906%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 26.6 | -1.56 | 실측 | [[aa-lcr]] 6%×1.0 |
