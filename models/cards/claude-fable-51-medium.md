@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 43.222102878789
 price_blended_usd_1m: 7.175
-output_speed_tps: 77.2429542723443
+output_speed_tps: 80.038155739979
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5.1 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # Claude Fable 5.1 (medium)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **43.2221
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $10.0 · 출력 $50.0 · 혼합 $7.175/1M · 77.2429542723443 t/s · TTFT 4.91778789274723s · 1M ctx` · 가성비 6.0
+`입력 $10.0 · 출력 $50.0 · 혼합 $7.175/1M · 80.038155739979 t/s · TTFT 7.19305732934445s · 1M ctx` · 가성비 6.0
 
 ## 레이더 8축 (평균=50 기준선)
 

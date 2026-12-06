@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 49.8735277282191
 price_blended_usd_1m: 1.47
-output_speed_tps: 137.3643541806
+output_speed_tps: 138.908057583348
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # Claude Sonnet 5.5 (xhigh)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **49.8735
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 137.3643541806 t/s · TTFT 28.3530969475587s · 1M ctx` · 가성비 33.9
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 138.908057583348 t/s · TTFT 28.3871709601997s · 1M ctx` · 가성비 33.9
 
 ## 레이더 8축 (평균=50 기준선)
 

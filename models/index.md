@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-05 · 제작사 61곳 · current 293 + past 484 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-06 · 제작사 61곳 · current 294 + past 484 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 777개)
+## 모델 목록 (종합지능 내림차순, 778개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -80,6 +80,7 @@
 * [Tencent Hy4](cards/tencent-hy4.md) - 종합지능 34.5713610139983
 * [Muse Ember (xhigh)](cards/muse-ember-xhigh.md) - 종합지능 34.1654659114838
 * [Qwen3.8 Max (0902)](cards/qwen38-max-0902.md) - 종합지능 33.6861915246676 · past
+* [Ling 3.2 Flash](cards/ling-32-flash.md) - 종합지능 32.6594496648168
 * [DeepSeek V4.1 Flash 1017 (max)](cards/deepseek-v41-flash-1017-max.md) - 종합지능 32.4041772319906
 * [GPT-5.6 Terra (max)](cards/gpt-56-terra-max.md) - 종합지능 32.242346264636 · past
 * [GLM-5.3 (max)](cards/glm-53-max.md) - 종합지능 31.5523717428719 · past

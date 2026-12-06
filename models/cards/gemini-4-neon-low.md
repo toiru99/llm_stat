@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 44.0831506204565
 price_blended_usd_1m: 2.205
-output_speed_tps: 93.5854037431398
+output_speed_tps: 95.6909070573306
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Neon (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # Gemini 4 Neon (low)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **44.0831506
 - **약점**: —
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.205/1M · 93.5854037431398 t/s · TTFT 18.2106970008984s · 1M ctx` · 가성비 20.0
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.205/1M · 95.6909070573306 t/s · TTFT 17.5203695605263s · 1M ctx` · 가성비 20.0
 
 ## 레이더 8축 (평균=50 기준선)
 

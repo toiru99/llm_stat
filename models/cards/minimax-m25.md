@@ -5,7 +5,7 @@ creator: MiniMax
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2115
-output_speed_tps: 50.1893417976848
+output_speed_tps: 52.9571423998436
 context_window: 204800
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M2.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # MiniMax-M2.5
@@ -37,7 +37,7 @@ MiniMax · Open · Large(230B) · 컨텍스트 204k · 종합지능 **None** · 
 - **약점**: 코딩, 추론
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.2115/1M · 50.1893417976848 t/s · TTFT 3.94410936285008s · 204k ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.2115/1M · 52.9571423998436 t/s · TTFT 4.01353515201671s · 204k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

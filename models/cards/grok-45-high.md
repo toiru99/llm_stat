@@ -5,7 +5,7 @@ creator: SpaceXAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.21
-output_speed_tps: 68.9062100060303
+output_speed_tps: 72.8194093512345
 context_window: 500000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.5 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # Grok 4.5 (high)
@@ -37,7 +37,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **None**
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.21/1M · 68.9062100060303 t/s · TTFT 5.96159117032215s · 500k ctx`
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.21/1M · 72.8194093512345 t/s · TTFT 6.8002182819166s · 500k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

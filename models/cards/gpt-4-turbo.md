@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 12
-output_speed_tps: 77.1866486804836
+output_speed_tps: 83.9356791761343
 context_window: 128000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4 Turbo
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-05
-timestamp: 2026-12-05T00:00:00Z
+updated: 2026-12-06
+timestamp: 2026-12-06T00:00:00Z
 ---
 
 # GPT-4 Turbo
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 - **약점**: —
 
 ## 실용 지표
-`입력 $10.0 · 출력 $30.0 · 혼합 $12/1M · 77.1866486804836 t/s · TTFT 1.73984150271947s · 128k ctx`
+`입력 $10.0 · 출력 $30.0 · 혼합 $12/1M · 83.9356791761343 t/s · TTFT 1.49534371483336s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
