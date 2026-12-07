@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 27.19130867332395
+output_speed_tps: 30.771801790443348
 context_window: 128000
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 3 27B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Gemma 3 27B
@@ -37,7 +37,7 @@ Google · Open · Small(27.4B) · 컨텍스트 128k · 종합지능 **None** · 
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 27.19130867332395 t/s · TTFT 7.503885056544405s · 128k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 30.771801790443348 t/s · TTFT 7.394352722800685s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

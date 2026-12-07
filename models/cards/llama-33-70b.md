@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.71
-output_speed_tps: 74.7608252148323
+output_speed_tps: 74.5002194805289
 context_window: 128000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.3 70B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Llama 3.3 70B
@@ -37,7 +37,7 @@ Meta · Open · Medium(70B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $0.71 · 출력 $0.71 · 혼합 $0.71/1M · 74.7608252148323 t/s · TTFT 1.65973135315329s · 128k ctx`
+`입력 $0.71 · 출력 $0.71 · 혼합 $0.71/1M · 74.5002194805289 t/s · TTFT 1.6782548047138s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

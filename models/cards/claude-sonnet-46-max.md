@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.31
-output_speed_tps: 57.2052752779405
+output_speed_tps: 57.1229457422366
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 4.6 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Claude Sonnet 4.6 (max)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 지시 따르기, 멀티모달
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 57.2052752779405 t/s · TTFT 54.0524552305667s · 1M ctx`
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 57.1229457422366 t/s · TTFT 51.9437626600741s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

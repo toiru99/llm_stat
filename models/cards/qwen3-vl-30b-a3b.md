@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.375
-output_speed_tps: 41.2430933882098
+output_speed_tps: 41.1203542181798
 context_window: 256000
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Qwen3 VL 30B A3B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(30B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.35 · 출력 $0.6 · 혼합 $0.375/1M · 41.2430933882098 t/s · TTFT 1.59719019390553s · 256k ctx`
+`입력 $0.35 · 출력 $0.6 · 혼합 $0.375/1M · 41.1203542181798 t/s · TTFT 2.05955180349427s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

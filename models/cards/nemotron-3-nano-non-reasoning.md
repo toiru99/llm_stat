@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.051
-output_speed_tps: 170.740603960529
+output_speed_tps: 177.165081710894
 context_window: 1000000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Nano (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Nemotron 3 Nano (non-reasoning)
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $0.05 · 출력 $0.2 · 혼합 $0.051/1M · 170.740603960529 t/s · TTFT 0.862190778462518s · 1M ctx`
+`입력 $0.05 · 출력 $0.2 · 혼합 $0.051/1M · 177.165081710894 t/s · TTFT 0.825355244080762s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

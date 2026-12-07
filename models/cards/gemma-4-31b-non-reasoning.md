@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.173
-output_speed_tps: 68.73663064148265
+output_speed_tps: 53.795807834261154
 context_window: 256000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 31B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Gemma 4 31B (non-reasoning)
@@ -37,7 +37,7 @@ Google · Open · Small(30.7B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 긴문맥, 추론
 
 ## 실용 지표
-`입력 $0.175 · 출력 $0.4 · 혼합 $0.173/1M · 68.73663064148265 t/s · TTFT 3.5753510903285948s · 256k ctx`
+`입력 $0.175 · 출력 $0.4 · 혼합 $0.173/1M · 53.795807834261154 t/s · TTFT 3.70580477050737s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.24
-output_speed_tps: 122.576602186672
+output_speed_tps: 132.184685078479
 context_window: 128000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — NVIDIA Nemotron Nano 12B v2 VL (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # NVIDIA Nemotron Nano 12B v2 VL (non-reasoning)
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(13.2B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $0.6 · 혼합 $0.24/1M · 122.576602186672 t/s · TTFT 1.48182613174646s · 128k ctx`
+`입력 $0.2 · 출력 $0.6 · 혼합 $0.24/1M · 132.184685078479 t/s · TTFT 1.45191536329308s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

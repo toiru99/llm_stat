@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 2.31
-output_speed_tps: 40.0335681397555
+output_speed_tps: 39.0713793460339
 context_window: 1048576
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K3 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # Kimi K3 (max)
@@ -37,7 +37,7 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **None** · ⚠�
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 40.0335681397555 t/s · TTFT 4.41398736253334s · 1M ctx`
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 39.0713793460339 t/s · TTFT 4.04591776460835s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

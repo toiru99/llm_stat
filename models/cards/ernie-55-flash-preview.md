@@ -5,7 +5,7 @@ creator: Baidu
 license: Open
 intelligence_index: 31.2872256906399
 price_blended_usd_1m: 0.1886
-output_speed_tps: 162.869723614261
+output_speed_tps: 164.187559086157
 context_window: 1024000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — ERNIE 5.5 Flash Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-06
-timestamp: 2026-12-06T00:00:00Z
+updated: 2026-12-07
+timestamp: 2026-12-07T00:00:00Z
 ---
 
 # ERNIE 5.5 Flash Preview
@@ -37,7 +37,7 @@ Baidu · Open · Large(280B) · 컨텍스트 1M · 종합지능 **31.28722569063
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.28 · 출력 $1.13 · 혼합 $0.1886/1M · 162.869723614261 t/s · TTFT 7.10425780325902s · 1M ctx` · 가성비 165.9
+`입력 $0.28 · 출력 $1.13 · 혼합 $0.1886/1M · 164.187559086157 t/s · TTFT 7.0737312203757s · 1M ctx` · 가성비 165.9
 
 ## 레이더 8축 (평균=50 기준선)
 
