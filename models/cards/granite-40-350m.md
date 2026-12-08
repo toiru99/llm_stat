@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.0 350M
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Granite 4.0 350M

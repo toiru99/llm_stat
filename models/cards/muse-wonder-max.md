@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: 43.7263377513583
 price_blended_usd_1m: 2.94
-output_speed_tps: 83.9732341320361
+output_speed_tps: 82.6239101410505
 context_window: 1048576
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Wonder (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Muse Wonder (max)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **43.726337751
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 83.9732341320361 t/s · TTFT 28.6680940472968s · 1M ctx` · 가성비 14.9
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 82.6239101410505 t/s · TTFT 28.5293606862609s · 1M ctx` · 가성비 14.9
 
 ## 레이더 8축 (평균=50 기준선)
 

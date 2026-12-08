@@ -17,15 +17,15 @@ radar:
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
   agentic: { s: 11.2, z: -1.27, r: 31.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 21.7, z: -2.55, r: 11.7, estimated: false }  # 멀티모달
+  multimodal: { s: 21.7, z: -2.56, r: 11.6, estimated: false }  # 멀티모달
   long_context: { s: 31.2, z: -0.81, r: 37.8, estimated: false }  # 긴문맥
   instruction: { s: 33.7, z: -0.7, r: 39.5, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 3 Haiku
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Claude 3 Haiku
@@ -48,7 +48,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
 | 에이전트 | 31.0 | -1.27 | 실측 | [[tau2-bench]] 21.0526%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 11.7 | -2.55 | 실측 | [[mmmu-pro]] 30.8092%×1.0 |
+| 멀티모달 | 11.6 | -2.56 | 실측 | [[mmmu-pro]] 30.8092%×1.0 |
 | 긴문맥 | 37.8 | -0.81 | 실측 | [[aa-lcr]] 27.6667%×1.0 |
 | 지시 따르기 | 39.5 | -0.7 | 실측 | [[ifbench]] 36.1224%×1.0 |
 

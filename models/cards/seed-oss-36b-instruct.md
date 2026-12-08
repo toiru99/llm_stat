@@ -5,7 +5,7 @@ creator: ByteDance Seed
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.246
-output_speed_tps: 38.8600802223571
+output_speed_tps: 39.4194701865854
 context_window: 512000
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Seed-OSS-36B-Instruct
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Seed-OSS-36B-Instruct
@@ -37,7 +37,7 @@ ByteDance Seed · Open · Small(36.2B) · 컨텍스트 512k · 종합지능 **No
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.21 · 출력 $0.57 · 혼합 $0.246/1M · 38.8600802223571 t/s · TTFT 5.17593765014175s · 512k ctx`
+`입력 $0.21 · 출력 $0.57 · 혼합 $0.246/1M · 39.4194701865854 t/s · TTFT 5.20697486148894s · 512k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

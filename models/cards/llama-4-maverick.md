@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.318
-output_speed_tps: 67.6978102112307
+output_speed_tps: 127.353320069391
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 30.6, z: -0.35, r: 44.7, estimated: false }  # 코딩
   agentic: { s: 10.3, z: -1.3, r: 30.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 63.5, z: -0.41, r: 43.8, estimated: false }  # 멀티모달
+  multimodal: { s: 63.5, z: -0.42, r: 43.8, estimated: false }  # 멀티모달
   long_context: { s: 56.4, z: -0.04, r: 49.4, estimated: false }  # 긴문맥
   instruction: { s: 43.4, z: -0.3, r: 45.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 4 Maverick
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Llama 4 Maverick
@@ -37,7 +37,7 @@ Meta · Open · Large(402B) · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.25 · 출력 $1.0 · 혼합 $0.318/1M · 67.6978102112307 t/s · TTFT 1.16064577489275s · 1M ctx`
+`입력 $0.25 · 출력 $1.0 · 혼합 $0.318/1M · 127.353320069391 t/s · TTFT 1.21370596269821s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Meta · Open · Large(402B) · 컨텍스트 1M · 종합지능 **None**
 | 코딩 | 44.7 | -0.35 | 실측 | [[scicode]] 31.713%×1.0, [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 30.5 | -1.3 | 실측 | [[gdpval]] -265.08 Elo×1.0, [[tau2-bench]] 17.8363%×1.0, [[tau3-banking]] 3.71134%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 43.8 | -0.41 | 실측 | [[mmmu-pro]] 62.1387%×1.0 |
+| 멀티모달 | 43.8 | -0.42 | 실측 | [[mmmu-pro]] 62.1387%×1.0 |
 | 긴문맥 | 49.4 | -0.04 | 실측 | [[aa-lcr]] 50%×1.0 |
 | 지시 따르기 | 45.6 | -0.3 | 실측 | [[ifbench]] 42.9932%×1.0 |
 

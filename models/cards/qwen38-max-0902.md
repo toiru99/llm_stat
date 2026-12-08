@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: 33.6861915246676
 price_blended_usd_1m: 1.175
-output_speed_tps: 58.937491451565
+output_speed_tps: 58.653803345044
 context_window: 983616
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 Max (0902)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Qwen3.8 Max (0902)
@@ -37,7 +37,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **33.6861
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 58.937491451565 t/s · TTFT 3.92023740984999s · 983k ctx` · 가성비 28.7
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 58.653803345044 t/s · TTFT 3.90026704730277s · 983k ctx` · 가성비 28.7
 
 ## 레이더 8축 (평균=50 기준선)
 

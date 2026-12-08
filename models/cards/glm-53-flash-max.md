@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: 27.742995221489
 price_blended_usd_1m: 0.101
-output_speed_tps: 57.5419854669344
+output_speed_tps: 57.8931409436873
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.3-Flash (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # GLM-5.3-Flash (max)
@@ -37,7 +37,7 @@ Z AI · Open · Large(320B) · 컨텍스트 1M · 종합지능 **27.742995221489
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.5 · 혼합 $0.101/1M · 57.5419854669344 t/s · TTFT 1.94196482979075s · 1M ctx` · 가성비 274.7
+`입력 $0.15 · 출력 $0.5 · 혼합 $0.101/1M · 57.8931409436873 t/s · TTFT 2.13940645151964s · 1M ctx` · 가성비 274.7
 
 ## 레이더 8축 (평균=50 기준선)
 

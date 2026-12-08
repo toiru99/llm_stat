@@ -17,15 +17,15 @@ radar:
   coding: { s: 17.2, z: -0.8, r: 38.0, estimated: false }  # 코딩
   agentic: { s: 35.9, z: -0.4, r: 44.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 72.3, z: 0.04, r: 50.6, estimated: false }  # 멀티모달
+  multimodal: { s: 72.3, z: 0.04, r: 50.5, estimated: false }  # 멀티모달
   long_context: { s: 71.8, z: 0.43, r: 56.5, estimated: false }  # 긴문맥
   instruction: { s: 62.3, z: 0.49, r: 57.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 235B A22B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Qwen3 VL 235B A22B
@@ -48,7 +48,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 | 코딩 | 38.0 | -0.8 | 실측 | [[terminal-bench]] 11.3636%×0.5 |
 | 에이전트 | 44.0 | -0.4 | 실측 | [[tau2-bench]] 54.0936%×1.0, [[terminal-bench]] 11.3636%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 50.6 | +0.04 | 실측 | [[mmmu-pro]] 68.7283%×1.0 |
+| 멀티모달 | 50.5 | +0.04 | 실측 | [[mmmu-pro]] 68.7283%×1.0 |
 | 긴문맥 | 56.5 | +0.43 | 실측 | [[aa-lcr]] 63.6667%×1.0 |
 | 지시 따르기 | 57.4 | +0.49 | 실측 | [[ifbench]] 56.4626%×1.0 |
 

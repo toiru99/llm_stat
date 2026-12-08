@@ -17,15 +17,15 @@ radar:
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
   agentic: { s: 14.2, z: -1.16, r: 32.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 51.2, z: -1.04, r: 34.3, estimated: false }  # 멀티모달
+  multimodal: { s: 51.2, z: -1.05, r: 34.3, estimated: false }  # 멀티모달
   long_context: { s: 46.2, z: -0.35, r: 44.7, estimated: false }  # 긴문맥
   instruction: { s: 27.8, z: -0.94, r: 35.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — NVIDIA Nemotron Nano 12B v2 VL
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # NVIDIA Nemotron Nano 12B v2 VL
@@ -48,7 +48,7 @@ NVIDIA · Open · Small(13.2B) · 컨텍스트 128k · 종합지능 **None**
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
 | 에이전트 | 32.5 | -1.16 | 실측 | [[tau2-bench]] 21.345%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 34.3 | -1.04 | 실측 | [[mmmu-pro]] 52.8902%×1.0 |
+| 멀티모달 | 34.3 | -1.05 | 실측 | [[mmmu-pro]] 52.8902%×1.0 |
 | 긴문맥 | 44.7 | -0.35 | 실측 | [[aa-lcr]] 41%×1.0 |
 | 지시 따르기 | 35.8 | -0.94 | 실측 | [[ifbench]] 31.9048%×1.0 |
 

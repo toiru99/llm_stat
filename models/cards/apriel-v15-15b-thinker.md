@@ -17,15 +17,15 @@ radar:
   coding: { s: 16.1, z: -0.84, r: 37.4, estimated: false }  # 코딩
   agentic: { s: 42.6, z: -0.17, r: 47.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 56.7, z: -0.76, r: 38.6, estimated: false }  # 멀티모달
+  multimodal: { s: 56.7, z: -0.76, r: 38.5, estimated: false }  # 멀티모달
   long_context: { s: 24.1, z: -1.03, r: 34.5, estimated: false }  # 긴문맥
   instruction: { s: 69.6, z: 0.8, r: 62.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Apriel-v1.5-15B-Thinker
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Apriel-v1.5-15B-Thinker
@@ -48,7 +48,7 @@ ServiceNow · Open · Small(15B) · 컨텍스트 128k · 종합지능 **None** �
 | 코딩 | 37.4 | -0.84 | 실측 | [[terminal-bench]] 10.6061%×0.5 |
 | 에이전트 | 47.5 | -0.17 | 실측 | [[tau2-bench]] 68.4211%×1.0, [[terminal-bench]] 10.6061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 38.6 | -0.76 | 실측 | [[mmmu-pro]] 57.052%×1.0 |
+| 멀티모달 | 38.5 | -0.76 | 실측 | [[mmmu-pro]] 57.052%×1.0 |
 | 긴문맥 | 34.5 | -1.03 | 실측 | [[aa-lcr]] 21.3333%×1.0 |
 | 지시 따르기 | 62.0 | +0.8 | 실측 | [[ifbench]] 61.7007%×1.0 |
 

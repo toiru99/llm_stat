@@ -17,15 +17,15 @@ radar:
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
   agentic: { s: 7.9, z: -1.38, r: 29.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 19.7, z: -2.66, r: 10.2, estimated: false }  # 멀티모달
+  multimodal: { s: 19.7, z: -2.66, r: 10.0, estimated: false }  # 멀티모달
   long_context: { s: 14.3, z: -1.33, r: 30.1, estimated: false }  # 긴문맥
   instruction: { s: 25.7, z: -1.03, r: 34.5, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Llama 3.2 11B (Vision)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Llama 3.2 11B (Vision)
@@ -48,7 +48,7 @@ Meta · Open · Small(11B) · 컨텍스트 128k · 종합지능 **None**
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
 | 에이전트 | 29.2 | -1.38 | 실측 | [[tau2-bench]] 14.6199%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 10.2 | -2.66 | 실측 | [[mmmu-pro]] 29.3064%×1.0 |
+| 멀티모달 | 10.0 | -2.66 | 실측 | [[mmmu-pro]] 29.3064%×1.0 |
 | 긴문맥 | 30.1 | -1.33 | 실측 | [[aa-lcr]] 12.6667%×1.0 |
 | 지시 따르기 | 34.5 | -1.03 | 실측 | [[ifbench]] 30.4082%×1.0 |
 

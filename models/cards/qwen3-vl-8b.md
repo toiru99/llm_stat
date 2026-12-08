@@ -17,15 +17,15 @@ radar:
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
   agentic: { s: 16.5, z: -1.08, r: 33.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 43.8, z: -1.42, r: 28.7, estimated: false }  # 멀티모달
+  multimodal: { s: 43.8, z: -1.43, r: 28.6, estimated: false }  # 멀티모달
   long_context: { s: 18.8, z: -1.19, r: 32.1, estimated: false }  # 긴문맥
   instruction: { s: 28.4, z: -0.92, r: 36.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Qwen3 VL 8B
@@ -48,7 +48,7 @@ Alibaba · Open · Small(8.8B) · 컨텍스트 256k · 종합지능 **None** · 
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
 | 에이전트 | 33.7 | -1.08 | 실측 | [[tau2-bench]] 29.2398%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 28.7 | -1.42 | 실측 | [[mmmu-pro]] 47.341%×1.0 |
+| 멀티모달 | 28.6 | -1.43 | 실측 | [[mmmu-pro]] 47.341%×1.0 |
 | 긴문맥 | 32.1 | -1.19 | 실측 | [[aa-lcr]] 16.6667%×1.0 |
 | 지시 따르기 | 36.2 | -0.92 | 실측 | [[ifbench]] 32.3129%×1.0 |
 

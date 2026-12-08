@@ -17,15 +17,15 @@ radar:
   coding: { s: 36.4, z: -0.16, r: 47.6, estimated: false }  # 코딩
   agentic: { s: 27.7, z: -0.69, r: 39.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 40.2, z: -1.61, r: 25.9, estimated: false }  # 멀티모달
+  multimodal: { s: 40.2, z: -1.62, r: 25.8, estimated: false }  # 멀티모달
   long_context: { s: 31.6, z: -0.8, r: 38.0, estimated: false }  # 긴문맥
   instruction: { s: 26.7, z: -0.99, r: 35.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Devstral Small 2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Devstral Small 2
@@ -48,7 +48,7 @@ Mistral · Open · Small(24B) · 컨텍스트 256k · 종합지능 **None** · �
 | 코딩 | 47.6 | -0.16 | 실측 | [[scicode]] 32.4074%×1.0, [[terminal-bench]] 16.6667%×0.5 |
 | 에이전트 | 39.7 | -0.69 | 실측 | [[gdpval]] 538.15 Elo×1.0, [[tau2-bench]] 23.3918%×1.0, [[tau3-banking]] 10.7216%×1.0, [[terminal-bench]] 16.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 25.9 | -1.61 | 실측 | [[mmmu-pro]] 44.6243%×1.0 |
+| 멀티모달 | 25.8 | -1.62 | 실측 | [[mmmu-pro]] 44.6243%×1.0 |
 | 긴문맥 | 38.0 | -0.8 | 실측 | [[aa-lcr]] 28%×1.0 |
 | 지시 따르기 | 35.2 | -0.99 | 실측 | [[ifbench]] 31.1565%×1.0 |
 

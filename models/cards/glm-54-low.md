@@ -1,14 +1,14 @@
 ---
 type: Model
-title: MiniMax-M4
-creator: MiniMax
+title: GLM-5.4 (low)
+creator: Z AI
 license: Proprietary
-intelligence_index: 46.6982704751241
-price_blended_usd_1m: 0.505
-output_speed_tps: 149.332416866942
+intelligence_index: 31.0190071134168
+price_blended_usd_1m: 0.902
+output_speed_tps: 71.7610999435314
 context_window: 1000000
 status: current
-size_class: Large
+size_class: Unknown
 params_b: null
 is_reasoning: true
 radar:
@@ -17,27 +17,27 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 89.3, z: 0.91, r: 63.6, estimated: false }  # 멀티모달
+  multimodal: { s: 75.0, z: 0.17, r: 52.6, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
-    title: Artificial Analysis — MiniMax-M4
+    title: Artificial Analysis — GLM-5.4 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
-# MiniMax-M4
+# GLM-5.4 (low)
 
-MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **46.6982704751241**
+Z AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **31.0190071134168**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 149.332416866942 t/s · TTFT 1.18785562593959s · 1M ctx` · 가성비 92.5
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 71.7610999435314 t/s · TTFT 3.28329316587848s · 1M ctx` · 가성비 34.4
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **46.69827047
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 63.6 | +0.91 | 실측 | [[mmmu-pro]] 81.4451%×1.0 |
+| 멀티모달 | 52.6 | +0.17 | 실측 | [[mmmu-pro]] 70.7514%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-07 · 제작사 61곳 · current 294 + past 484 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-08 · 제작사 61곳 · current 296 + past 484 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 778개)
+## 모델 목록 (종합지능 내림차순, 780개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -47,7 +47,7 @@
 * [Claude Opus 5.5 (medium)](cards/claude-opus-55-medium.md) - 종합지능 48.2586075465741
 * [Gemini 4 Argon (medium)](cards/gemini-4-argon-medium.md) - 종합지능 47.7050699299147
 * [Claude Fable 5.1 (high)](cards/claude-fable-51-high.md) - 종합지능 47.174988245604 · past
-* [MiniMax-M4](cards/minimax-m4.md) - 종합지능 46.6982704751241
+* [MiniMax-M4 (max)](cards/minimax-m4-max.md) - 종합지능 46.6982704751241
 * [Kimi K3.1 Pro](cards/kimi-k31-pro.md) - 종합지능 46.553633775429
 * [GPT-6.1 Sol (medium)](cards/gpt-61-sol-medium.md) - 종합지능 46.3468797067114 · past
 * [GPT-6.2 Astra (low)](cards/gpt-62-astra-low.md) - 종합지능 45.6504174923967
@@ -72,6 +72,7 @@
 * [Muse Spark 1.3 (max)](cards/muse-spark-13-max.md) - 종합지능 36.6172039139368 · past
 * [Claude Haiku 5.5 (max)](cards/claude-haiku-55-max.md) - 종합지능 36.5350486385192
 * [Muse Ember (max)](cards/muse-ember-max.md) - 종합지능 36.0920058571983
+* [GLM-5.4 (high)](cards/glm-54-high.md) - 종합지능 35.8564967801431
 * [Grok 4.7 (xhigh)](cards/grok-47-xhigh.md) - 종합지능 35.3663261006589
 * [Grok 4.7 (high)](cards/grok-47-high.md) - 종합지능 35.1761675080915
 * [GPT-6.1 Sol (low)](cards/gpt-61-sol-low.md) - 종합지능 34.8029244314559 · past
@@ -87,6 +88,7 @@
 * [ERNIE 5.5 Flash Preview](cards/ernie-55-flash-preview.md) - 종합지능 31.2872256906399
 * [Grok 4.7 (low)](cards/grok-47-low.md) - 종합지능 31.132077602567
 * [Grok 4.6 (xhigh)](cards/grok-46-xhigh.md) - 종합지능 31.028795176621 · past
+* [GLM-5.4 (low)](cards/glm-54-low.md) - 종합지능 31.0190071134168
 * [Claude Sonnet 5.5 (medium)](cards/claude-sonnet-55-medium.md) - 종합지능 30.8700572653482
 * [Gemini 3.8 Flash (high)](cards/gemini-38-flash-high.md) - 종합지능 30.695296844214 · past
 * [Inkling 2 Small](cards/inkling-2-small.md) - 종합지능 30.6791832004009

@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 22.5, z: -0.87, r: 36.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 14.9, z: -2.9, r: 6.4, estimated: false }  # 멀티모달
+  multimodal: { s: 14.9, z: -2.91, r: 6.3, estimated: false }  # 멀티모달
   long_context: { s: 9.0, z: -1.49, r: 27.6, estimated: false }  # 긴문맥
   instruction: { s: 13.3, z: -1.55, r: 26.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 0.8B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Qwen3.5 0.8B (non-reasoning)
@@ -48,7 +48,7 @@ Alibaba · Open · Tiny(0.9B) · 컨텍스트 262k · 종합지능 **None**
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 36.9 | -0.87 | 실측 | [[gdpval]] -359.92 Elo×1.0, [[tau2-bench]] 65.2047%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 6.4 | -2.9 | 실측 | [[mmmu-pro]] 25.6647%×1.0 |
+| 멀티모달 | 6.3 | -2.91 | 실측 | [[mmmu-pro]] 25.6647%×1.0 |
 | 긴문맥 | 27.6 | -1.49 | 실측 | [[aa-lcr]] 8%×1.0 |
 | 지시 따르기 | 26.8 | -1.55 | 실측 | [[ifbench]] 21.5646%×1.0 |
 

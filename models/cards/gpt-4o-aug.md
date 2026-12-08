@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.375
-output_speed_tps: 93.9706370457947
+output_speed_tps: 93.2484219760719
 context_window: 128000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 12.6, z: -0.96, r: 35.6, estimated: false }  # 코딩
   agentic: { s: 20.9, z: -0.93, r: 36.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 55.7, z: -0.81, r: 37.8, estimated: false }  # 멀티모달
+  multimodal: { s: 55.7, z: -0.82, r: 37.8, estimated: false }  # 멀티모달
   long_context: { s: 46.2, z: -0.35, r: 44.7, estimated: false }  # 긴문맥
   instruction: { s: 33.5, z: -0.71, r: 39.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4o (Aug)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # GPT-4o (Aug)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $2.5 · 출력 $10.0 · 혼합 $2.375/1M · 93.9706370457947 t/s · TTFT 1.84349311411669s · 128k ctx`
+`입력 $2.5 · 출력 $10.0 · 혼합 $2.375/1M · 93.2484219760719 t/s · TTFT 1.83826523824724s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 | 코딩 | 35.6 | -0.96 | 실측 | [[terminal-bench]] 8.33333%×0.5 |
 | 에이전트 | 36.1 | -0.93 | 실측 | [[tau2-bench]] 28.9474%×1.0, [[terminal-bench]] 8.33333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 37.8 | -0.81 | 실측 | [[mmmu-pro]] 56.3006%×1.0 |
+| 멀티모달 | 37.8 | -0.82 | 실측 | [[mmmu-pro]] 56.3006%×1.0 |
 | 긴문맥 | 44.7 | -0.35 | 실측 | [[aa-lcr]] 41%×1.0 |
 | 지시 따르기 | 39.4 | -0.71 | 실측 | [[ifbench]] 35.9864%×1.0 |
 

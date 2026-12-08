@@ -2,14 +2,14 @@
 type: Model
 title: Ling 3.2 Flash
 creator: InclusionAI
-license: Proprietary
+license: Open
 intelligence_index: 32.6594496648168
-price_blended_usd_1m: None
-output_speed_tps: None
+price_blended_usd_1m: 0.0475
+output_speed_tps: 106.803698511915
 context_window: 1048576
 status: current
 size_class: Large
-params_b: null
+params_b: 560
 is_reasoning: true
 radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.2 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Ling 3.2 Flash
 
-InclusionAI · Proprietary · Large · 컨텍스트 1M · 종합지능 **32.6594496648168**
+InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **32.6594496648168**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 1M ctx`
+`입력 $0.075 · 출력 $0.22 · 혼합 $0.0475/1M · 106.803698511915 t/s · TTFT 4.10805092773333s · 1M ctx` · 가성비 687.6
 
 ## 레이더 8축 (평균=50 기준선)
 

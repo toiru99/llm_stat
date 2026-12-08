@@ -17,15 +17,15 @@ radar:
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
   agentic: { s: 4.3, z: -1.51, r: 27.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 16.0, z: -2.85, r: 7.3, estimated: false }  # 멀티모달
+  multimodal: { s: 16.0, z: -2.85, r: 7.2, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 29.5, z: -0.87, r: 36.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — LFM2.5-VL-1.6B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # LFM2.5-VL-1.6B
@@ -48,7 +48,7 @@ Liquid AI · Open · Tiny(1.6B) · 컨텍스트 32k · 종합지능 **None**
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
 | 에이전트 | 27.3 | -1.51 | 실측 | [[tau2-bench]] 8.47953%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 7.3 | -2.85 | 실측 | [[mmmu-pro]] 26.5318%×1.0 |
+| 멀티모달 | 7.2 | -2.85 | 실측 | [[mmmu-pro]] 26.5318%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 36.9 | -0.87 | 실측 | [[ifbench]] 33.1293%×1.0 |
 

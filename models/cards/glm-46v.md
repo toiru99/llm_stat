@@ -17,15 +17,15 @@ radar:
   coding: { s: 21.8, z: -0.65, r: 40.3, estimated: false }  # 코딩
   agentic: { s: 26.8, z: -0.72, r: 39.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 45.4, z: -1.34, r: 29.9, estimated: false }  # 멀티모달
+  multimodal: { s: 45.4, z: -1.35, r: 29.8, estimated: false }  # 멀티모달
   long_context: { s: 54.9, z: -0.09, r: 48.7, estimated: false }  # 긴문맥
   instruction: { s: 25.2, z: -1.05, r: 34.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6V
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # GLM-4.6V
@@ -48,7 +48,7 @@ Z AI · Open · Medium(108B) · 컨텍스트 128k · 종합지능 **None** · �
 | 코딩 | 40.3 | -0.65 | 실측 | [[terminal-bench]] 14.3939%×0.5 |
 | 에이전트 | 39.2 | -0.72 | 실측 | [[tau2-bench]] 31.5789%×1.0, [[terminal-bench]] 14.3939%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 29.9 | -1.34 | 실측 | [[mmmu-pro]] 48.5549%×1.0 |
+| 멀티모달 | 29.8 | -1.35 | 실측 | [[mmmu-pro]] 48.5549%×1.0 |
 | 긴문맥 | 48.7 | -0.09 | 실측 | [[aa-lcr]] 48.6667%×1.0 |
 | 지시 따르기 | 34.2 | -1.05 | 실측 | [[ifbench]] 30.068%×1.0 |
 

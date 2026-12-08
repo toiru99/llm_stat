@@ -17,15 +17,15 @@ radar:
   coding: { s: 33.3, z: -0.26, r: 46.1, estimated: false }  # 코딩
   agentic: { s: 51.8, z: 0.16, r: 52.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 66.1, z: -0.28, r: 45.8, estimated: false }  # 멀티모달
+  multimodal: { s: 66.1, z: -0.28, r: 45.7, estimated: false }  # 멀티모달
   long_context: { s: 28.6, z: -0.89, r: 36.6, estimated: false }  # 긴문맥
   instruction: { s: 50.1, z: -0.01, r: 49.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.20 0309 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Grok 4.20 0309 (non-reasoning)
@@ -48,7 +48,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 2M · 종합지능 **None** �
 | 코딩 | 46.1 | -0.26 | 실측 | [[terminal-bench]] 21.9697%×0.5 |
 | 에이전트 | 52.3 | +0.16 | 실측 | [[tau2-bench]] 69.5906%×1.0, [[terminal-bench]] 21.9697%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.8 | -0.28 | 실측 | [[mmmu-pro]] 64.0462%×1.0 |
+| 멀티모달 | 45.7 | -0.28 | 실측 | [[mmmu-pro]] 64.0462%×1.0 |
 | 긴문맥 | 36.6 | -0.89 | 실측 | [[aa-lcr]] 25.3333%×1.0 |
 | 지시 따르기 | 49.8 | -0.01 | 실측 | [[ifbench]] 47.8231%×1.0 |
 

@@ -17,15 +17,15 @@ radar:
   coding: { s: 12.6, z: -0.96, r: 35.6, estimated: false }  # 코딩
   agentic: { s: 28.9, z: -0.65, r: 40.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 51.6, z: -1.02, r: 34.6, estimated: false }  # 멀티모달
+  multimodal: { s: 51.6, z: -1.03, r: 34.6, estimated: false }  # 멀티모달
   long_context: { s: 44.7, z: -0.4, r: 44.0, estimated: false }  # 긴문맥
   instruction: { s: 71.7, z: 0.88, r: 63.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Nano Omni 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Nemotron 3 Nano Omni 30B A3B
@@ -48,7 +48,7 @@ NVIDIA · Open · Small(30B) · 컨텍스트 256k · 종합지능 **None**
 | 코딩 | 35.6 | -0.96 | 실측 | [[terminal-bench]] 8.33333%×0.5 |
 | 에이전트 | 40.3 | -0.65 | 실측 | [[gdpval]] 239.66 Elo×1.0, [[tau2-bench]] 45.3216%×1.0, [[terminal-bench]] 8.33333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 34.6 | -1.02 | 실측 | [[mmmu-pro]] 53.1792%×1.0 |
+| 멀티모달 | 34.6 | -1.03 | 실측 | [[mmmu-pro]] 53.1792%×1.0 |
 | 긴문맥 | 44.0 | -0.4 | 실측 | [[aa-lcr]] 39.6667%×1.0 |
 | 지시 따르기 | 63.3 | +0.88 | 실측 | [[ifbench]] 63.1973%×1.0 |
 

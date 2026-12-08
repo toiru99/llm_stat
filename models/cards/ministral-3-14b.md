@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.074
-output_speed_tps: 71.0981892637419
+output_speed_tps: 64.5042445496478
 context_window: 256000
 status: current
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 20.8, z: -0.68, r: 39.8, estimated: false }  # 코딩
   agentic: { s: 19.0, z: -1.0, r: 35.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 47.1, z: -1.25, r: 31.2, estimated: false }  # 멀티모달
+  multimodal: { s: 47.1, z: -1.26, r: 31.1, estimated: false }  # 멀티모달
   long_context: { s: 29.7, z: -0.86, r: 37.1, estimated: false }  # 긴문맥
   instruction: { s: 28.0, z: -0.94, r: 36.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Ministral 3 14B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Ministral 3 14B
@@ -37,7 +37,7 @@ Mistral · Open · Small(14B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $0.2 · 혼합 $0.074/1M · 71.0981892637419 t/s · TTFT 3.5569109833895s · 256k ctx`
+`입력 $0.2 · 출력 $0.2 · 혼합 $0.074/1M · 64.5042445496478 t/s · TTFT 3.5558517841685s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Mistral · Open · Small(14B) · 컨텍스트 256k · 종합지능 **None**
 | 코딩 | 39.8 | -0.68 | 실측 | [[scicode]] 23.8426%×1.0, [[terminal-bench]] 4.54545%×0.5 |
 | 에이전트 | 35.0 | -1.0 | 실측 | [[gdpval]] 257.54 Elo×1.0, [[tau2-bench]] 27.193%×1.0, [[tau3-banking]] 6.59794%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 31.2 | -1.25 | 실측 | [[mmmu-pro]] 49.8266%×1.0 |
+| 멀티모달 | 31.1 | -1.26 | 실측 | [[mmmu-pro]] 49.8266%×1.0 |
 | 긴문맥 | 37.1 | -0.86 | 실측 | [[aa-lcr]] 26.3333%×1.0 |
 | 지시 따르기 | 36.0 | -0.94 | 실측 | [[ifbench]] 32.0408%×1.0 |
 

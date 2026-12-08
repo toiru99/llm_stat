@@ -17,15 +17,15 @@ radar:
   coding: { s: 11.5, z: -1.0, r: 35.0, estimated: false }  # 코딩
   agentic: { s: 18.9, z: -1.0, r: 35.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 49.0, z: -1.16, r: 32.6, estimated: false }  # 멀티모달
+  multimodal: { s: 49.0, z: -1.16, r: 32.5, estimated: false }  # 멀티모달
   long_context: { s: 27.1, z: -0.94, r: 35.9, estimated: false }  # 긴문맥
   instruction: { s: 39.9, z: -0.44, r: 43.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 E4B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Gemma 4 E4B (non-reasoning)
@@ -48,7 +48,7 @@ Google · Open · Small(8B) · 컨텍스트 128k · 종합지능 **None**
 | 코딩 | 35.0 | -1.0 | 실측 | [[terminal-bench]] 7.57576%×0.5 |
 | 에이전트 | 35.0 | -1.0 | 실측 | [[tau2-bench]] 26.0234%×1.0, [[terminal-bench]] 7.57576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 32.6 | -1.16 | 실측 | [[mmmu-pro]] 51.2139%×1.0 |
+| 멀티모달 | 32.5 | -1.16 | 실측 | [[mmmu-pro]] 51.2139%×1.0 |
 | 긴문맥 | 35.9 | -0.94 | 실측 | [[aa-lcr]] 24%×1.0 |
 | 지시 따르기 | 43.4 | -0.44 | 실측 | [[ifbench]] 40.5442%×1.0 |
 

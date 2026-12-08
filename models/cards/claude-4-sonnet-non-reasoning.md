@@ -17,15 +17,15 @@ radar:
   coding: { s: 41.4, z: 0.01, r: 50.2, estimated: false }  # 코딩
   agentic: { s: 47.1, z: -0.01, r: 49.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 63.8, z: -0.4, r: 44.1, estimated: false }  # 멀티모달
+  multimodal: { s: 63.8, z: -0.4, r: 44.0, estimated: false }  # 멀티모달
   long_context: { s: 49.6, z: -0.25, r: 46.3, estimated: false }  # 긴문맥
   instruction: { s: 46.7, z: -0.16, r: 47.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 4 Sonnet (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-07
-timestamp: 2026-12-07T00:00:00Z
+updated: 2026-12-08
+timestamp: 2026-12-08T00:00:00Z
 ---
 
 # Claude 4 Sonnet (non-reasoning)
@@ -48,7 +48,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 코딩 | 50.2 | +0.01 | 실측 | [[terminal-bench]] 27.2727%×0.5 |
 | 에이전트 | 49.9 | -0.01 | 실측 | [[tau2-bench]] 52.3392%×1.0, [[terminal-bench]] 27.2727%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 44.1 | -0.4 | 실측 | [[mmmu-pro]] 62.3699%×1.0 |
+| 멀티모달 | 44.0 | -0.4 | 실측 | [[mmmu-pro]] 62.3699%×1.0 |
 | 긴문맥 | 46.3 | -0.25 | 실측 | [[aa-lcr]] 44%×1.0 |
 | 지시 따르기 | 47.6 | -0.16 | 실측 | [[ifbench]] 45.3741%×1.0 |
 
