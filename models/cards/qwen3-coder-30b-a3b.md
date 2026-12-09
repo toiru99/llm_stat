@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.2475
-output_speed_tps: 161.2699004089275
+output_speed_tps: 161.641299090107
 context_window: 262144
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Coder 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Qwen3 Coder 30B A3B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(30.5B) · 컨텍스트 262k · 종합지능 **None** ·
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $0.19 · 출력 $0.765 · 혼합 $0.2475/1M · 161.2699004089275 t/s · TTFT 1.88380696767221s · 262k ctx`
+`입력 $0.19 · 출력 $0.765 · 혼합 $0.2475/1M · 161.641299090107 t/s · TTFT 1.9468792418352652s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

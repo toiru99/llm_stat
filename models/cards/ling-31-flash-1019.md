@@ -7,7 +7,7 @@ intelligence_index: 29.654715329433
 price_blended_usd_1m: 0.192
 output_speed_tps: None
 context_window: 1048576
-status: current
+status: past
 size_class: Large
 params_b: 560
 is_reasoning: true
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.1 Flash 1019
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Ling 3.1 Flash 1019
 
-InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **29.654715329433**
+InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **29.654715329433** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 추론

@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.0271
-output_speed_tps: 215.428224282314
+output_speed_tps: 217.101980010686
 context_window: 130000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova Micro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Nova Micro
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 130k · 종합지능 **None**
 - **약점**: 전문 지식, 에이전트
 
 ## 실용 지표
-`입력 $0.035 · 출력 $0.14 · 혼합 $0.0271/1M · 215.428224282314 t/s · TTFT 1.26566527973439s · 130k ctx`
+`입력 $0.035 · 출력 $0.14 · 혼합 $0.0271/1M · 217.101980010686 t/s · TTFT 1.26644887881172s · 130k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: SpaceXAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.64
-output_speed_tps: 117.095391279813
+output_speed_tps: 125.639378451554
 context_window: 2000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.20 0309 v2 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Grok 4.20 0309 v2 (non-reasoning)
@@ -37,7 +37,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 2M · 종합지능 **None** �
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $1.25 · 출력 $2.5 · 혼합 $0.64/1M · 117.095391279813 t/s · TTFT 0.90511431235425s · 2M ctx`
+`입력 $1.25 · 출력 $2.5 · 혼합 $0.64/1M · 125.639378451554 t/s · TTFT 0.96752266498343s · 2M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

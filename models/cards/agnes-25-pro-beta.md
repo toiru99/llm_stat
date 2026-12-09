@@ -7,7 +7,7 @@ intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 1000000
-status: current
+status: past
 size_class: Unknown
 params_b: null
 is_reasoning: true
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Agnes 2.5 Pro Beta
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Agnes 2.5 Pro Beta
 
-Sapiens AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
+Sapiens AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 추론

@@ -7,7 +7,7 @@ intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 128000
-status: current
+status: past
 size_class: Small
 params_b: null
 is_reasoning: true
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mi:dm K 2.5 Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Mi:dm K 2.5 Pro
 
-Korea Telecom · Proprietary · Small · 컨텍스트 128k · 종합지능 **None**
+Korea Telecom · Proprietary · Small · 컨텍스트 128k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 에이전트

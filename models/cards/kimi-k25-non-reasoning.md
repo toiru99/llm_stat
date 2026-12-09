@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.84
-output_speed_tps: 121.816974037239
+output_speed_tps: 133.810074336319
 context_window: 256000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K2.5 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Kimi K2.5 (non-reasoning)
@@ -37,7 +37,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 지시 따르기, 코딩
 
 ## 실용 지표
-`입력 $0.6 · 출력 $3.0 · 혼합 $0.84/1M · 121.816974037239 t/s · TTFT 3.01854926762776s · 256k ctx`
+`입력 $0.6 · 출력 $3.0 · 혼합 $0.84/1M · 133.810074336319 t/s · TTFT 3.0748182507305s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

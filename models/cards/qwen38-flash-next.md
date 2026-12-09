@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: 28.4739925645252
 price_blended_usd_1m: 0.0882
-output_speed_tps: 96.2815161696019
+output_speed_tps: 98.0112218326465
 context_window: 256000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8-Flash-Next
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Qwen3.8-Flash-Next
@@ -37,7 +37,7 @@ Alibaba · Open · Large(176B) · 컨텍스트 256k · 종합지능 **28.4739925
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 96.2815161696019 t/s · TTFT 2.86243636419328s · 256k ctx` · 가성비 322.8
+`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 98.0112218326465 t/s · TTFT 2.78151523068068s · 256k ctx` · 가성비 322.8
 
 ## 레이더 8축 (평균=50 기준선)
 

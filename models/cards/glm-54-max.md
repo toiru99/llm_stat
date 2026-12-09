@@ -5,7 +5,7 @@ creator: Z AI
 license: Proprietary
 intelligence_index: 41.6819477980116
 price_blended_usd_1m: 0.902
-output_speed_tps: 95.6426293207537
+output_speed_tps: 97.4624763207029
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.4 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # GLM-5.4 (max)
@@ -37,7 +37,7 @@ Z AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **41.681947798
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 95.6426293207537 t/s · TTFT 2.50841674181003s · 1M ctx` · 가성비 46.2
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 97.4624763207029 t/s · TTFT 2.75638904905726s · 1M ctx` · 가성비 46.2
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: Apodex
 license: Proprietary
 intelligence_index: 13.7217935132339
 price_blended_usd_1m: 0.381
-output_speed_tps: 140.738557577861
+output_speed_tps: 139.871343434166
 context_window: 256000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Apodex 1.1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-08
-timestamp: 2026-12-08T00:00:00Z
+updated: 2026-12-09
+timestamp: 2026-12-09T00:00:00Z
 ---
 
 # Apodex 1.1
@@ -37,7 +37,7 @@ Apodex · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **13.72179
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 140.738557577861 t/s · TTFT 1.96720560864313s · 256k ctx` · 가성비 36.0
+`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 139.871343434166 t/s · TTFT 1.99530974332675s · 256k ctx` · 가성비 36.0
 
 ## 레이더 8축 (평균=50 기준선)
 
