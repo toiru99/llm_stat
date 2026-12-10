@@ -5,7 +5,7 @@ creator: Microsoft
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.104
-output_speed_tps: 19.8690435999287
+output_speed_tps: 19.1845820004422
 context_window: 128000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Phi-4 Multimodal
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-09
-timestamp: 2026-12-09T00:00:00Z
+updated: 2026-12-10
+timestamp: 2026-12-10T00:00:00Z
 ---
 
 # Phi-4 Multimodal
@@ -37,7 +37,7 @@ Microsoft · Open · Small(5.6B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.08 · 출력 $0.32 · 혼합 $0.104/1M · 19.8690435999287 t/s · TTFT 0.406838910805586s · 128k ctx`
+`입력 $0.08 · 출력 $0.32 · 혼합 $0.104/1M · 19.1845820004422 t/s · TTFT 0.506727578916709s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

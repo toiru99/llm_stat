@@ -5,7 +5,7 @@ creator: Meta
 license: Open
 intelligence_index: 6.31022664307401
 price_blended_usd_1m: 0.208
-output_speed_tps: 87.4755808541142
+output_speed_tps: 86.2131299611896
 context_window: 131072
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Glimmer (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-09
-timestamp: 2026-12-09T00:00:00Z
+updated: 2026-12-10
+timestamp: 2026-12-10T00:00:00Z
 ---
 
 # Muse Glimmer (high)
@@ -37,7 +37,7 @@ Meta · Open · Small(30B) · 컨텍스트 131k · 종합지능 **6.310226643074
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 87.4755808541142 t/s · TTFT 2.89195342000898s · 131k ctx` · 가성비 30.3
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 86.2131299611896 t/s · TTFT 2.63383151432444s · 131k ctx` · 가성비 30.3
 
 ## 레이더 8축 (평균=50 기준선)
 

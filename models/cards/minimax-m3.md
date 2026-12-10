@@ -5,7 +5,7 @@ creator: MiniMax
 license: Open
 intelligence_index: 19.0483629313801
 price_blended_usd_1m: 0.222
-output_speed_tps: 106.161746130756
+output_speed_tps: 100.037093403865
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-09
-timestamp: 2026-12-09T00:00:00Z
+updated: 2026-12-10
+timestamp: 2026-12-10T00:00:00Z
 ---
 
 # MiniMax-M3
@@ -37,7 +37,7 @@ MiniMax · Open · Large(428B) · 컨텍스트 1M · 종합지능 **19.048362931
 - **약점**: 멀티모달, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.222/1M · 106.161746130756 t/s · TTFT 1.64757517052777s · 1M ctx` · 가성비 85.8
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.222/1M · 100.037093403865 t/s · TTFT 1.76382459005693s · 1M ctx` · 가성비 85.8
 
 ## 레이더 8축 (평균=50 기준선)
 

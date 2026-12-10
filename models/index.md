@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-09 · 제작사 61곳 · current 290 + past 493 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-10 · 제작사 61곳 · current 296 + past 493 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 783개)
+## 모델 목록 (종합지능 내림차순, 789개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [Claude Fable 5.2 (xhigh)](cards/claude-fable-52-xhigh.md) - 종합지능 62.2167392403357
@@ -61,12 +61,16 @@
 * [Qwen4 Max](cards/qwen4-max.md) - 종합지능 42.7904442277464
 * [GPT-6.1 Terra (high)](cards/gpt-61-terra-high.md) - 종합지능 42.5354609722664
 * [GLM-5.4 (max)](cards/glm-54-max.md) - 종합지능 41.6819477980116
+* [MiniMax-M4 (xhigh)](cards/minimax-m4-xhigh.md) - 종합지능 41.6475681310416
 * [Claude Sonnet 5.5 (high)](cards/claude-sonnet-55-high.md) - 종합지능 41.4835446931087
+* [MiniMax-M4 (medium)](cards/minimax-m4-medium.md) - 종합지능 41.2743806255318
 * [Gemini 4 Hydrogen (medium)](cards/gemini-4-hydrogen-medium.md) - 종합지능 41.1319465982478
 * [Muse Ember 1.1 (max)](cards/muse-ember-11-max.md) - 종합지능 40.76129367865
 * [GPT-6.2 Sol (low)](cards/gpt-62-sol-low.md) - 종합지능 40.552508943285
 * [Muse Wonder (high)](cards/muse-wonder-high.md) - 종합지능 40.5266079185604
 * [Step 5](cards/step-5.md) - 종합지능 40.3986490634184
+* [MiniMax-M4 (high)](cards/minimax-m4-high.md) - 종합지능 40.2338552765444
+* [MiniMax-M4 (low)](cards/minimax-m4-low.md) - 종합지능 40.1593847055452
 * [Claude Fable 5.1 (low)](cards/claude-fable-51-low.md) - 종합지능 38.683648810734 · past
 * [GPT-6.1 Terra (medium)](cards/gpt-61-terra-medium.md) - 종합지능 38.1147026172924
 * [Amazon Ergo](cards/amazon-ergo.md) - 종합지능 38.0205690673569
@@ -239,6 +243,7 @@
 * [Qwen3.5 27B](cards/qwen35-27b.md) - 종합지능 None · past
 * [o3](cards/o3.md) - 종합지능 None
 * [Gemini 1.5 Pro (May)](cards/gemini-15-pro-may.md) - 종합지능 None · past
+* [MAI Code 2](cards/mai-code-2.md) - 종합지능 None
 * [Qwen3 4B](cards/qwen3-4b.md) - 종합지능 None · past
 * [DeepSeek V3.1](cards/deepseek-v31.md) - 종합지능 None · past
 * [Llama 3.3 Nemotron Super 49B](cards/llama-33-nemotron-super-49b.md) - 종합지능 None · past
@@ -529,6 +534,7 @@
 * [Claude 4 Opus](cards/claude-4-opus.md) - 종합지능 None · past
 * [GPT-5.6 Sol (high)](cards/gpt-56-sol-high.md) - 종합지능 None · past
 * [GPT-3.5 Turbo (0613)](cards/gpt-35-turbo-0613.md) - 종합지능 None · past
+* [MAI Code 2.1](cards/mai-code-21.md) - 종합지능 None
 * [GPT-4o (Aug)](cards/gpt-4o-aug.md) - 종합지능 None · past
 * [Qwen3.6 27B](cards/qwen36-27b.md) - 종합지능 None · past
 * [Nemotron 3 Nano Omni 30B A3B](cards/nemotron-3-nano-omni-30b-a3b.md) - 종합지능 None
