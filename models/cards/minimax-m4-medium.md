@@ -5,7 +5,7 @@ creator: MiniMax
 license: Proprietary
 intelligence_index: 41.2743806255318
 price_blended_usd_1m: 0.505
-output_speed_tps: 85.2409743378515
+output_speed_tps: 83.6828047365
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M4 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
 # MiniMax-M4 (medium)
@@ -37,7 +37,7 @@ MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **41.27438062
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 85.2409743378515 t/s · TTFT 1.46548172567501s · 1M ctx` · 가성비 81.7
+`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 83.6828047365 t/s · TTFT 1.52854780268729s · 1M ctx` · 가성비 81.7
 
 ## 레이더 8축 (평균=50 기준선)
 

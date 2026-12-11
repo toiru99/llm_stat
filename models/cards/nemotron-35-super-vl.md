@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: 13.6203422723141
 price_blended_usd_1m: 0.108
-output_speed_tps: 338.203645389203
+output_speed_tps: 339.58532305786
 context_window: 1000000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3.5 Super VL
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
 # Nemotron 3.5 Super VL
@@ -37,7 +37,7 @@ NVIDIA · Open · Medium(120B) · 컨텍스트 1M · 종합지능 **13.620342272
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.5 · 혼합 $0.108/1M · 338.203645389203 t/s · TTFT 0.8621002936003s · 1M ctx` · 가성비 126.1
+`입력 $0.15 · 출력 $0.5 · 혼합 $0.108/1M · 339.58532305786 t/s · TTFT 0.862949546966946s · 1M ctx` · 가성비 126.1
 
 ## 레이더 8축 (평균=50 기준선)
 

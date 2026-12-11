@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 9.66610812336462
 price_blended_usd_1m: 0.077
-output_speed_tps: 121.784690265419
+output_speed_tps: 117.983416663178
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Luna (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
 # GPT-6 Luna (low)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **9.66610812
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 121.784690265419 t/s · TTFT 1.83539358443201s · 1M ctx` · 가성비 125.5
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 117.983416663178 t/s · TTFT 1.91574357931322s · 1M ctx` · 가성비 125.5
 
 ## 레이더 8축 (평균=50 기준선)
 

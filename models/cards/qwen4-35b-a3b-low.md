@@ -1,15 +1,15 @@
 ---
 type: Model
-title: MAI Code 2.1
-creator: Microsoft
-license: Proprietary
-intelligence_index: None
-price_blended_usd_1m: None
-output_speed_tps: None
-context_window: 922000
+title: Qwen4 35B A3B (low)
+creator: Alibaba
+license: Open
+intelligence_index: 22.8259662233738
+price_blended_usd_1m: 0.0501
+output_speed_tps: 118.906301700731
+context_window: 983616
 status: current
-size_class: Unknown
-params_b: null
+size_class: Small
+params_b: 35
 is_reasoning: true
 radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
@@ -22,22 +22,22 @@ radar:
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
-    title: Artificial Analysis — MAI Code 2.1
+    title: Artificial Analysis — Qwen4 35B A3B (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
-# MAI Code 2.1
+# Qwen4 35B A3B (low)
 
-Microsoft · Proprietary · Unknown · 컨텍스트 922k · 종합지능 **None**
+Alibaba · Open · Small(35B) · 컨텍스트 983k · 종합지능 **22.8259662233738**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 922k ctx`
+`입력 $0.06 · 출력 $0.36 · 혼합 $0.0501/1M · 118.906301700731 t/s · TTFT 1.52992728236676s · 983k ctx` · 가성비 455.6
 
 ## 레이더 8축 (평균=50 기준선)
 

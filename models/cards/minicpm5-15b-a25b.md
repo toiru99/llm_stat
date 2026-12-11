@@ -5,7 +5,7 @@ creator: OpenBMB
 license: Open
 intelligence_index: 10.8546812447609
 price_blended_usd_1m: 0
-output_speed_tps: 111.434456402966
+output_speed_tps: 111.796260479735
 context_window: 524288
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniCPM5-15B-A2.5B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
 # MiniCPM5-15B-A2.5B
@@ -37,7 +37,7 @@ OpenBMB · Open · Small(15B) · 컨텍스트 524k · 종합지능 **10.85468124
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 111.434456402966 t/s · TTFT 4.37768557969183s · 524k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 111.796260479735 t/s · TTFT 4.35855643574049s · 524k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

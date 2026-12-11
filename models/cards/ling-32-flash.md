@@ -5,7 +5,7 @@ creator: InclusionAI
 license: Open
 intelligence_index: 32.6594496648168
 price_blended_usd_1m: 0.0475
-output_speed_tps: 109.382930438098
+output_speed_tps: 111.228147113785
 context_window: 1048576
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.2 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-10
-timestamp: 2026-12-10T00:00:00Z
+updated: 2026-12-11
+timestamp: 2026-12-11T00:00:00Z
 ---
 
 # Ling 3.2 Flash
@@ -37,7 +37,7 @@ InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **32.65944
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.075 · 출력 $0.22 · 혼합 $0.0475/1M · 109.382930438098 t/s · TTFT 3.8516657178625s · 1M ctx` · 가성비 687.6
+`입력 $0.075 · 출력 $0.22 · 혼합 $0.0475/1M · 111.228147113785 t/s · TTFT 3.77850806907262s · 1M ctx` · 가성비 687.6
 
 ## 레이더 8축 (평균=50 기준선)
 
