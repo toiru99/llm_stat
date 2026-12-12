@@ -5,7 +5,7 @@ creator: Z AI
 license: Proprietary
 intelligence_index: 35.8564967801431
 price_blended_usd_1m: 0.902
-output_speed_tps: 87.9769912352481
+output_speed_tps: 91.7936130908375
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 81.6, z: 0.52, r: 57.7, estimated: false }  # 멀티모달
+  multimodal: { s: 81.6, z: 0.49, r: 57.4, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.4 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # GLM-5.4 (high)
@@ -37,7 +37,7 @@ Z AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **35.856496780
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 87.9769912352481 t/s · TTFT 3.03280341431392s · 1M ctx` · 가성비 39.8
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 91.7936130908375 t/s · TTFT 2.74884449081325s · 1M ctx` · 가성비 39.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Z AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **35.856496780
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 57.7 | +0.52 | 실측 | [[mmmu-pro]] 75.7225%×1.0 |
+| 멀티모달 | 57.4 | +0.49 | 실측 | [[mmmu-pro]] 75.7225%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

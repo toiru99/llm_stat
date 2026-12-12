@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: 6.24120025576958
 price_blended_usd_1m: 0
-output_speed_tps: 156.603883152002
+output_speed_tps: 156.652350903956
 context_window: 192000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 47.3, z: 0.21, r: 53.2, estimated: false }  # 코딩
   agentic: { s: 42.9, z: -0.16, r: 47.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 65.0, z: -0.34, r: 44.9, estimated: false }  # 멀티모달
+  multimodal: { s: 65.0, z: -0.36, r: 44.6, estimated: false }  # 멀티모달
   long_context: { s: 59.4, z: 0.05, r: 50.8, estimated: false }  # 긴문맥
   instruction: { s: 86.8, z: 1.51, r: 72.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Command A+
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Command A+
@@ -37,7 +37,7 @@ Cohere · Open · Large(218B) · 컨텍스트 192k · 종합지능 **6.241200255
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 156.603883152002 t/s · TTFT 1.04184679042888s · 192k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 156.652350903956 t/s · TTFT 0.963065232324323s · 192k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Cohere · Open · Large(218B) · 컨텍스트 192k · 종합지능 **6.241200255
 | 코딩 | 53.2 | +0.21 | 실측 | [[scicode]] 38.5417%×1.0, [[terminal-bench]] 25%×0.5 |
 | 에이전트 | 47.6 | -0.16 | 실측 | [[gdpval]] 524.57 Elo×1.0, [[tau2-bench]] 80.7018%×1.0, [[tau3-banking]] 5.97938%×1.0, [[terminal-bench]] 25%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 44.9 | -0.34 | 실측 | [[mmmu-pro]] 63.237%×1.0 |
+| 멀티모달 | 44.6 | -0.36 | 실측 | [[mmmu-pro]] 63.237%×1.0 |
 | 긴문맥 | 50.8 | +0.05 | 실측 | [[aa-lcr]] 52.6667%×1.0 |
 | 지시 따르기 | 72.7 | +1.51 | 실측 | [[ifbench]] 73.9456%×1.0 |
 

@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.0465
-output_speed_tps: 147.626311996027
+output_speed_tps: 122.131933585291
 context_window: 300000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
   agentic: { s: 9.4, z: -1.33, r: 30.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 31.1, z: -2.08, r: 18.8, estimated: false }  # 멀티모달
+  multimodal: { s: 31.1, z: -2.1, r: 18.6, estimated: false }  # 멀티모달
   long_context: { s: 21.4, z: -1.11, r: 33.3, estimated: false }  # 긴문맥
   instruction: { s: 30.9, z: -0.81, r: 37.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Nova Lite
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Nova Lite
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 300k · 종합지능 **None** �
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.24 · 혼합 $0.0465/1M · 147.626311996027 t/s · TTFT 1.63865428317639s · 300k ctx`
+`입력 $0.06 · 출력 $0.24 · 혼합 $0.0465/1M · 122.131933585291 t/s · TTFT 1.63405041191111s · 300k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 300k · 종합지능 **None** �
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
 | 에이전트 | 30.0 | -1.33 | 실측 | [[tau2-bench]] 17.5439%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 18.8 | -2.08 | 실측 | [[mmmu-pro]] 37.8035%×1.0 |
+| 멀티모달 | 18.6 | -2.1 | 실측 | [[mmmu-pro]] 37.8035%×1.0 |
 | 긴문맥 | 33.3 | -1.11 | 실측 | [[aa-lcr]] 19%×1.0 |
 | 지시 따르기 | 37.8 | -0.81 | 실측 | [[ifbench]] 34.1497%×1.0 |
 

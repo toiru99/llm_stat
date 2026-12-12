@@ -5,7 +5,7 @@ creator: Mistral
 license: Proprietary
 intelligence_index: 25.2354413871549
 price_blended_usd_1m: 0.399
-output_speed_tps: 96.1947134521158
+output_speed_tps: 90.1170679906326
 context_window: 524288
 status: past
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 77.7, z: 1.24, r: 68.5, estimated: false }  # 코딩
   agentic: { s: 80.9, z: 1.18, r: 67.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 82.6, z: 0.56, r: 58.4, estimated: false }  # 멀티모달
+  multimodal: { s: 82.6, z: 0.54, r: 58.1, estimated: false }  # 멀티모달
   long_context: { s: 91.7, z: 1.04, r: 65.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 4 Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Mistral Large 4 Preview
@@ -37,7 +37,7 @@ Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **25.235441
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 96.1947134521158 t/s · TTFT 3.43806509696104s · 524k ctx` · 가성비 63.2
+`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 90.1170679906326 t/s · TTFT 3.32505489864445s · 524k ctx` · 가성비 63.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **25.235441
 | 전문 지식 | 49.7 | -0.02 | 실측 | [[humanitys-last-exam]] 35.0324%×0.3 |
 | 추론 | 52.1 | +0.14 | 실측 | [[critpt]] 10.5714%×1.0, [[humanitys-last-exam]] 35.0324%×1.0 |
 | 코딩 | 68.5 | +1.24 | 실측 | [[scicode]] 54.1667%×1.0 |
-| 에이전트 | 67.7 | +1.18 | 실측 | [[gdpval]] 1434.34 Elo×1.0 |
+| 에이전트 | 67.7 | +1.18 | 실측 | [[gdpval]] 1434.02 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 58.4 | +0.56 | 실측 | [[mmmu-pro]] 76.4162%×1.0 |
+| 멀티모달 | 58.1 | +0.54 | 실측 | [[mmmu-pro]] 76.4162%×1.0 |
 | 긴문맥 | 65.6 | +1.04 | 실측 | [[aa-lcr]] 81.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

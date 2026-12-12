@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 23.7902433286348
 price_blended_usd_1m: 0.174
-output_speed_tps: 105.52120127958
+output_speed_tps: 101.734122317166
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 76.8, z: 1.2, r: 68.1, estimated: false }  # 코딩
   agentic: { s: 71.5, z: 0.85, r: 62.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 85.4, z: 0.71, r: 60.6, estimated: false }  # 멀티모달
+  multimodal: { s: 85.4, z: 0.69, r: 60.3, estimated: false }  # 멀티모달
   long_context: { s: 94.4, z: 1.12, r: 66.8, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Luna (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # GPT-5.6 Luna (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **23.7902433
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $1.2 · 혼합 $0.174/1M · 105.52120127958 t/s · TTFT 55.6533898152786s · 1M ctx` · 가성비 136.7
+`입력 $0.2 · 출력 $1.2 · 혼합 $0.174/1M · 101.734122317166 t/s · TTFT 58.1707728528916s · 1M ctx` · 가성비 136.7
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **23.7902433
 | 코딩 | 68.1 | +1.2 | 실측 | [[scicode]] 53.588%×1.0 |
 | 에이전트 | 62.8 | +0.85 | 실측 | [[gdpval]] 1472.23 Elo×1.0, [[tau3-banking]] 31.134%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 60.6 | +0.71 | 실측 | [[mmmu-pro]] 78.5549%×1.0 |
+| 멀티모달 | 60.3 | +0.69 | 실측 | [[mmmu-pro]] 78.5549%×1.0 |
 | 긴문맥 | 66.8 | +1.12 | 실측 | [[aa-lcr]] 83.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

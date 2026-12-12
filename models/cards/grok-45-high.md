@@ -5,7 +5,7 @@ creator: SpaceXAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.21
-output_speed_tps: 65.7014354021176
+output_speed_tps: 79.9555262022313
 context_window: 500000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 79.0, z: 1.28, r: 69.2, estimated: false }  # 코딩
   agentic: { s: 80.4, z: 1.16, r: 67.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 87.9, z: 0.84, r: 62.5, estimated: false }  # 멀티모달
+  multimodal: { s: 87.9, z: 0.81, r: 62.2, estimated: false }  # 멀티모달
   long_context: { s: 89.5, z: 0.97, r: 64.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.5 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Grok 4.5 (high)
@@ -37,7 +37,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **None**
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.21/1M · 65.7014354021176 t/s · TTFT 8.00430462724998s · 500k ctx`
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.21/1M · 79.9555262022313 t/s · TTFT 7.24071800126938s · 500k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **None**
 | 전문 지식 | 73.8 | +1.59 | 실측 | [[gpqa-diamond]] 93.1313%×0.4, [[humanitys-last-exam]] 42.6784%×0.3 |
 | 추론 | 72.6 | +1.51 | 실측 | [[critpt]] 15.4286%×1.0, [[gpqa-diamond]] 93.1313%×1.0, [[humanitys-last-exam]] 42.6784%×1.0 |
 | 코딩 | 69.2 | +1.28 | 실측 | [[scicode]] 54.9769%×1.0 |
-| 에이전트 | 67.5 | +1.16 | 실측 | [[gdpval]] 1391.1 Elo×1.0, [[tau3-banking]] 42.0619%×1.0 |
+| 에이전트 | 67.5 | +1.16 | 실측 | [[gdpval]] 1391.23 Elo×1.0, [[tau3-banking]] 42.0619%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 62.5 | +0.84 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
+| 멀티모달 | 62.2 | +0.81 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
 | 긴문맥 | 64.6 | +0.97 | 실측 | [[aa-lcr]] 79.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

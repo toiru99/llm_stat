@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.84
-output_speed_tps: 75.6494696792894
+output_speed_tps: 77.4542393395579
 context_window: 256000
 status: current
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 32.2, z: -0.3, r: 45.5, estimated: false }  # 코딩
   agentic: { s: 60.6, z: 0.47, r: 57.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 74.7, z: 0.16, r: 52.4, estimated: false }  # 멀티모달
+  multimodal: { s: 74.7, z: 0.14, r: 52.1, estimated: false }  # 멀티모달
   long_context: { s: 71.8, z: 0.43, r: 56.5, estimated: false }  # 긴문맥
   instruction: { s: 54.8, z: 0.18, r: 52.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 Omni Plus
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Qwen3.5 Omni Plus
@@ -37,7 +37,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.4 · 출력 $4.8 · 혼합 $0.84/1M · 75.6494696792894 t/s · TTFT 2.62872596478468s · 256k ctx`
+`입력 $0.4 · 출력 $4.8 · 혼합 $0.84/1M · 77.4542393395579 t/s · TTFT 2.63656993521755s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
 | 에이전트 | 57.0 | +0.47 | 실측 | [[tau2-bench]] 88.3041%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 52.4 | +0.16 | 실측 | [[mmmu-pro]] 70.5202%×1.0 |
+| 멀티모달 | 52.1 | +0.14 | 실측 | [[mmmu-pro]] 70.5202%×1.0 |
 | 긴문맥 | 56.5 | +0.43 | 실측 | [[aa-lcr]] 63.6667%×1.0 |
 | 지시 따르기 | 52.7 | +0.18 | 실측 | [[ifbench]] 51.1565%×1.0 |
 

@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.78
-output_speed_tps: 177.266364814127
+output_speed_tps: 183.38712713145
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 86.9, z: 1.54, r: 73.2, estimated: false }  # 코딩
   agentic: { s: 90.8, z: 1.53, r: 72.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 90.1, z: 0.95, r: 64.2, estimated: false }  # 멀티모달
+  multimodal: { s: 90.1, z: 0.92, r: 63.9, estimated: false }  # 멀티모달
   long_context: { s: 93.6, z: 1.1, r: 66.5, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark 1.3 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Muse Spark 1.3 (xhigh)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · �
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 177.266364814127 t/s · TTFT 13.4464748763777s · 1M ctx`
+`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 183.38712713145 t/s · TTFT 11.5357808081528s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · �
 | 코딩 | 73.2 | +1.54 | 실측 | [[scicode]] 59.7222%×1.0 |
 | 에이전트 | 72.9 | +1.53 | 실측 | [[gdpval]] 1633.1 Elo×1.0, [[tau3-banking]] 47.2165%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 64.2 | +0.95 | 실측 | [[mmmu-pro]] 82.0231%×1.0 |
+| 멀티모달 | 63.9 | +0.92 | 실측 | [[mmmu-pro]] 82.0231%×1.0 |
 | 긴문맥 | 66.5 | +1.1 | 실측 | [[aa-lcr]] 83%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

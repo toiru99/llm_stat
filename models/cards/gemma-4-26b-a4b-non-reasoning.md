@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.102
-output_speed_tps: 89.88450517244115
+output_speed_tps: 91.68939548885605
 context_window: 256000
 status: current
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 37.9, z: -0.11, r: 48.4, estimated: false }  # 코딩
   agentic: { s: 39.3, z: -0.28, r: 45.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 69.6, z: -0.1, r: 48.5, estimated: false }  # 멀티모달
+  multimodal: { s: 69.6, z: -0.12, r: 48.2, estimated: false }  # 멀티모달
   long_context: { s: 47.7, z: -0.3, r: 45.4, estimated: false }  # 긴문맥
   instruction: { s: 46.8, z: -0.15, r: 47.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 26B A4B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Gemma 4 26B A4B (non-reasoning)
@@ -33,11 +33,11 @@ timestamp: 2026-12-11T00:00:00Z
 Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 전문 지식, 멀티모달
+- **강점**: 전문 지식, 코딩
 - **약점**: 긴문맥, 추론
 
 ## 실용 지표
-`입력 $0.115 · 출력 $0.37 · 혼합 $0.102/1M · 89.88450517244115 t/s · TTFT 1.541456018324895s · 256k ctx`
+`입력 $0.115 · 출력 $0.37 · 혼합 $0.102/1M · 91.68939548885605 t/s · TTFT 1.54198707482281s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **None**
 | 코딩 | 48.4 | -0.11 | 실측 | [[terminal-bench]] 25%×0.5 |
 | 에이전트 | 45.8 | -0.28 | 실측 | [[tau2-bench]] 40.3509%×1.0, [[terminal-bench]] 25%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 48.5 | -0.1 | 실측 | [[mmmu-pro]] 66.7052%×1.0 |
+| 멀티모달 | 48.2 | -0.12 | 실측 | [[mmmu-pro]] 66.7052%×1.0 |
 | 긴문맥 | 45.4 | -0.3 | 실측 | [[aa-lcr]] 42.3333%×1.0 |
 | 지시 따르기 | 47.7 | -0.15 | 실측 | [[ifbench]] 45.4422%×1.0 |
 

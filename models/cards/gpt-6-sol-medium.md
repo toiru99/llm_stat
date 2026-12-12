@@ -17,15 +17,15 @@ radar:
   coding: { s: 77.1, z: 1.22, r: 68.3, estimated: false }  # 코딩
   agentic: { s: 77.3, z: 1.05, r: 65.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 87.9, z: 0.84, r: 62.5, estimated: false }  # 멀티모달
+  multimodal: { s: 87.9, z: 0.81, r: 62.2, estimated: false }  # 멀티모달
   long_context: { s: 92.9, z: 1.08, r: 66.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # GPT-6 Sol (medium)
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 코딩 | 68.3 | +1.22 | 실측 | [[scicode]] 53.8194%×1.0 |
 | 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1352.13 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 62.5 | +0.84 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
+| 멀티모달 | 62.2 | +0.81 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
 | 긴문맥 | 66.1 | +1.08 | 실측 | [[aa-lcr]] 82.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

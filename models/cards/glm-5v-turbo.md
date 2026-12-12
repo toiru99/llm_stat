@@ -17,15 +17,15 @@ radar:
   coding: { s: 49.4, z: 0.28, r: 54.2, estimated: false }  # 코딩
   agentic: { s: 74.4, z: 0.95, r: 64.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 77.7, z: 0.31, r: 54.7, estimated: false }  # 멀티모달
+  multimodal: { s: 77.7, z: 0.29, r: 54.4, estimated: false }  # 멀티모달
   long_context: { s: 79.3, z: 0.66, r: 59.9, estimated: false }  # 긴문맥
   instruction: { s: 68.8, z: 0.76, r: 61.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GLM 5V Turbo
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # GLM 5V Turbo
@@ -48,7 +48,7 @@ Z AI · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None** · 
 | 코딩 | 54.2 | +0.28 | 실측 | [[terminal-bench]] 32.5758%×0.5 |
 | 에이전트 | 64.3 | +0.95 | 실측 | [[tau2-bench]] 98.538%×1.0, [[terminal-bench]] 32.5758%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 54.7 | +0.31 | 실측 | [[mmmu-pro]] 72.7746%×1.0 |
+| 멀티모달 | 54.4 | +0.29 | 실측 | [[mmmu-pro]] 72.7746%×1.0 |
 | 긴문맥 | 59.9 | +0.66 | 실측 | [[aa-lcr]] 70.3333%×1.0 |
 | 지시 따르기 | 61.4 | +0.76 | 실측 | [[ifbench]] 61.0884%×1.0 |
 

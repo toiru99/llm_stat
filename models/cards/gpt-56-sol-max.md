@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 4.35
-output_speed_tps: 102.918721171877
+output_speed_tps: 109.608008108991
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 88.3, z: 1.59, r: 73.9, estimated: false }  # 코딩
   agentic: { s: 90.3, z: 1.51, r: 72.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 91.9, z: 1.04, r: 65.6, estimated: false }  # 멀티모달
+  multimodal: { s: 91.9, z: 1.02, r: 65.3, estimated: false }  # 멀티모달
   long_context: { s: 94.7, z: 1.13, r: 67.0, estimated: false }  # 긴문맥
   instruction: { s: 85.0, z: 1.44, r: 71.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Sol (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # GPT-5.6 Sol (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $5.0 · 출력 $30.0 · 혼합 $4.35/1M · 102.918721171877 t/s · TTFT 40.8960745029666s · 1M ctx`
+`입력 $5.0 · 출력 $30.0 · 혼합 $4.35/1M · 109.608008108991 t/s · TTFT 40.0223344518611s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 77.2 | +1.81 | 실측 | [[gpqa-diamond]] 94.1414%×0.4, [[humanitys-last-exam]] 49.4903%×0.3 |
 | 추론 | 86.9 | +2.46 | 실측 | [[critpt]] 32.2857%×1.0, [[gpqa-diamond]] 94.1414%×1.0, [[humanitys-last-exam]] 49.4903%×1.0 |
 | 코딩 | 73.9 | +1.59 | 실측 | [[scicode]] 57.0602%×1.0, [[terminal-bench]] 65.9091%×0.5 |
-| 에이전트 | 72.7 | +1.51 | 실측 | [[gdpval]] 1622.9 Elo×1.0, [[tau2-bench]] 85.0877%×1.0, [[tau3-banking]] 44.3299%×1.0, [[terminal-bench]] 65.9091%×1.0 |
+| 에이전트 | 72.7 | +1.51 | 실측 | [[gdpval]] 1622.19 Elo×1.0, [[tau2-bench]] 85.0877%×1.0, [[tau3-banking]] 44.3299%×1.0, [[terminal-bench]] 65.9091%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 65.6 | +1.04 | 실측 | [[mmmu-pro]] 83.4104%×1.0 |
+| 멀티모달 | 65.3 | +1.02 | 실측 | [[mmmu-pro]] 83.4104%×1.0 |
 | 긴문맥 | 67.0 | +1.13 | 실측 | [[aa-lcr]] 84%×1.0 |
 | 지시 따르기 | 71.6 | +1.44 | 실측 | [[ifbench]] 72.6531%×1.0 |
 

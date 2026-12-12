@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.6195
-output_speed_tps: 47.61212294551935
+output_speed_tps: 48.1370526480258
 context_window: 256000
 status: past
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 52.9, z: 0.4, r: 56.0, estimated: false }  # 코딩
   agentic: { s: 58.0, z: 0.38, r: 55.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 81.2, z: 0.49, r: 57.4, estimated: false }  # 멀티모달
+  multimodal: { s: 81.2, z: 0.47, r: 57.0, estimated: false }  # 멀티모달
   long_context: { s: 88.0, z: 0.93, r: 63.9, estimated: false }  # 긴문맥
   instruction: { s: 81.6, z: 1.29, r: 69.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K2.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Kimi K2.5
@@ -37,7 +37,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.55 · 출력 $2.75 · 혼합 $0.6195/1M · 47.61212294551935 t/s · TTFT 2.597686955363875s · 256k ctx`
+`입력 $0.55 · 출력 $2.75 · 혼합 $0.6195/1M · 48.1370526480258 t/s · TTFT 2.640293785516625s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 | 코딩 | 56.0 | +0.4 | 실측 | [[terminal-bench]] 34.8485%×0.5 |
 | 에이전트 | 55.7 | +0.38 | 실측 | [[gdpval]] 849.23 Elo×1.0, [[tau2-bench]] 95.9064%×1.0, [[tau3-banking]] 14.2268%×1.0, [[terminal-bench]] 34.8485%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 57.4 | +0.49 | 실측 | [[mmmu-pro]] 75.3757%×1.0 |
+| 멀티모달 | 57.0 | +0.47 | 실측 | [[mmmu-pro]] 75.3757%×1.0 |
 | 긴문맥 | 63.9 | +0.93 | 실측 | [[aa-lcr]] 78%×1.0 |
 | 지시 따르기 | 69.4 | +1.29 | 실측 | [[ifbench]] 70.2041%×1.0 |
 

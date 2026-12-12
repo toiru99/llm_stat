@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: 22.8259662233738
 price_blended_usd_1m: 0.0501
-output_speed_tps: 118.906301700731
+output_speed_tps: 108.846482158223
 context_window: 983616
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen4 35B A3B (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Qwen4 35B A3B (low)
@@ -37,7 +37,7 @@ Alibaba · Open · Small(35B) · 컨텍스트 983k · 종합지능 **22.82596622
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.36 · 혼합 $0.0501/1M · 118.906301700731 t/s · TTFT 1.52992728236676s · 983k ctx` · 가성비 455.6
+`입력 $0.06 · 출력 $0.36 · 혼합 $0.0501/1M · 108.846482158223 t/s · TTFT 2.54471991647507s · 983k ctx` · 가성비 455.6
 
 ## 레이더 8축 (평균=50 기준선)
 

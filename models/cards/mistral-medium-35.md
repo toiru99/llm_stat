@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: 4.64508756526957
 price_blended_usd_1m: 1.155
-output_speed_tps: 141.351331281944
+output_speed_tps: 141.056745738625
 context_window: 256000
 status: current
 size_class: Medium
@@ -17,15 +17,15 @@ radar:
   coding: { s: 53.3, z: 0.41, r: 56.2, estimated: false }  # 코딩
   agentic: { s: 56.6, z: 0.33, r: 54.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 67.2, z: -0.23, r: 46.6, estimated: false }  # 멀티모달
+  multimodal: { s: 67.2, z: -0.25, r: 46.3, estimated: false }  # 멀티모달
   long_context: { s: 78.2, z: 0.63, r: 59.4, estimated: false }  # 긴문맥
   instruction: { s: 79.6, z: 1.21, r: 68.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Medium 3.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-11
-timestamp: 2026-12-11T00:00:00Z
+updated: 2026-12-12
+timestamp: 2026-12-12T00:00:00Z
 ---
 
 # Mistral Medium 3.5
@@ -37,7 +37,7 @@ Mistral · Open · Medium(128B) · 컨텍스트 256k · 종합지능 **4.6450875
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $1.5 · 출력 $7.5 · 혼합 $1.155/1M · 141.351331281944 t/s · TTFT 7.54169572242687s · 256k ctx` · 가성비 4.0
+`입력 $1.5 · 출력 $7.5 · 혼합 $1.155/1M · 141.056745738625 t/s · TTFT 7.63240724673075s · 256k ctx` · 가성비 4.0
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Mistral · Open · Medium(128B) · 컨텍스트 256k · 종합지능 **4.6450875
 | 코딩 | 56.2 | +0.41 | 실측 | [[scicode]] 40.162%×1.0, [[terminal-bench]] 33.3333%×0.5 |
 | 에이전트 | 54.9 | +0.33 | 실측 | [[gdpval]] 771.67 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 15.0515%×1.0, [[terminal-bench]] 33.3333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 46.6 | -0.23 | 실측 | [[mmmu-pro]] 64.8555%×1.0 |
+| 멀티모달 | 46.3 | -0.25 | 실측 | [[mmmu-pro]] 64.8555%×1.0 |
 | 긴문맥 | 59.4 | +0.63 | 실측 | [[aa-lcr]] 69.3333%×1.0 |
 | 지시 따르기 | 68.2 | +1.21 | 실측 | [[ifbench]] 68.7755%×1.0 |
 
