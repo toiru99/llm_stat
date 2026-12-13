@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — EXAONE 4.0 32B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-12
-timestamp: 2026-12-12T00:00:00Z
+updated: 2026-12-13
+timestamp: 2026-12-13T00:00:00Z
 ---
 
 # EXAONE 4.0 32B (non-reasoning)

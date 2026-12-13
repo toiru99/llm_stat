@@ -1,7 +1,7 @@
 ---
 type: Model
 title: Nex N3-Flash-Preview (max)
-creator: MOSS AI
+creator: Shanghai Innovation Institute
 license: Proprietary
 intelligence_index: 30.3212922123245
 price_blended_usd_1m: None
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nex N3-Flash-Preview (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-12
-timestamp: 2026-12-12T00:00:00Z
+updated: 2026-12-13
+timestamp: 2026-12-13T00:00:00Z
 ---
 
 # Nex N3-Flash-Preview (max)
 
-MOSS AI · Proprietary · Large · 컨텍스트 1M · 종합지능 **30.3212922123245**
+Shanghai Innovation Institute · Proprietary · Large · 컨텍스트 1M · 종합지능 **30.3212922123245**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —

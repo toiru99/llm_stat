@@ -1,7 +1,7 @@
 ---
 type: Model
 title: Nex-N2-Pro
-creator: Nex AGI
+creator: Shanghai Innovation Institute
 license: Open
 intelligence_index: None
 price_blended_usd_1m: None
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nex-N2-Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-12
-timestamp: 2026-12-12T00:00:00Z
+updated: 2026-12-13
+timestamp: 2026-12-13T00:00:00Z
 ---
 
 # Nex-N2-Pro
 
-Nex AGI · Open · Large(397B) · 컨텍스트 262k · 종합지능 **None**
+Shanghai Innovation Institute · Open · Large(397B) · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 지시 따르기

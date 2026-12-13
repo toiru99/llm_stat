@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: 36.0920058571983
 price_blended_usd_1m: 0.0728
-output_speed_tps: 263.538164651826
+output_speed_tps: 328.677060252469
 context_window: 1048576
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Ember (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-12
-timestamp: 2026-12-12T00:00:00Z
+updated: 2026-12-13
+timestamp: 2026-12-13T00:00:00Z
 ---
 
 # Muse Ember (max)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **36.092005857
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.0728/1M · 263.538164651826 t/s · TTFT 11.7613458780888s · 1M ctx` · 가성비 495.8
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.0728/1M · 328.677060252469 t/s · TTFT 7.03616028523048s · 1M ctx` · 가성비 495.8
 
 ## 레이더 8축 (평균=50 기준선)
 

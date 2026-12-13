@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Astra for Law 6.2 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-12
-timestamp: 2026-12-12T00:00:00Z
+updated: 2026-12-13
+timestamp: 2026-12-13T00:00:00Z
 ---
 
 # Astra for Law 6.2 (max)
