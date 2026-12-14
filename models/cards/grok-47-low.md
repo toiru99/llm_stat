@@ -5,7 +5,7 @@ creator: SpaceXAI
 license: Proprietary
 intelligence_index: 31.132077602567
 price_blended_usd_1m: 1.35
-output_speed_tps: 96.6180843008796
+output_speed_tps: 99.8038412137952
 context_window: 500000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.7 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # Grok 4.7 (low)
@@ -37,7 +37,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **31.132
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 96.6180843008796 t/s · TTFT 8.3729421256688s · 500k ctx` · 가성비 23.1
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 99.8038412137952 t/s · TTFT 7.77631874951649s · 500k ctx` · 가성비 23.1
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **31.132
 | 전문 지식 | 53.8 | +0.25 | 실측 | [[humanitys-last-exam]] 39.1566%×0.3 |
 | 추론 | 57.2 | +0.48 | 실측 | [[critpt]] 13.4286%×1.0, [[humanitys-last-exam]] 39.1566%×1.0 |
 | 코딩 | 69.1 | +1.27 | 실측 | [[scicode]] 54.8611%×1.0 |
-| 에이전트 | 71.3 | +1.42 | 실측 | [[gdpval]] 1589.21 Elo×1.0 |
+| 에이전트 | 71.3 | +1.42 | 실측 | [[gdpval]] 1590.03 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 59.9 | +0.66 | 실측 | [[mmmu-pro]] 78.1503%×1.0 |
 | 긴문맥 | 64.9 | +1.0 | 실측 | [[aa-lcr]] 80%×1.0 |

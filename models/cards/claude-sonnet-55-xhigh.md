@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 49.8735277282191
 price_blended_usd_1m: 1.47
-output_speed_tps: 142.746764002987
+output_speed_tps: 146.54046759065
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # Claude Sonnet 5.5 (xhigh)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **49.8735
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 142.746764002987 t/s · TTFT 28.1627717026381s · 1M ctx` · 가성비 33.9
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 146.54046759065 t/s · TTFT 38.961252518689s · 1M ctx` · 가성비 33.9
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **49.8735
 | 전문 지식 | 64.6 | +0.98 | 실측 | [[humanitys-last-exam]] 50%×0.3 |
 | 추론 | 81.2 | +2.08 | 실측 | [[critpt]] 31.1429%×1.0, [[humanitys-last-exam]] 50%×1.0 |
 | 코딩 | 71.1 | +1.41 | 실측 | [[scicode]] 57.2917%×1.0 |
-| 에이전트 | 74.9 | +1.66 | 실측 | [[gdpval]] 1744.75 Elo×1.0 |
+| 에이전트 | 74.9 | +1.66 | 실측 | [[gdpval]] 1744.8 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 64.8 | +0.98 | 실측 | [[aa-lcr]] 79.6667%×1.0 |

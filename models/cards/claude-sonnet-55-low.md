@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 25.599199499284
 price_blended_usd_1m: 1.47
-output_speed_tps: 135.368661729741
+output_speed_tps: 138.962276974143
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 48.0, z: 0.06, r: 50.9, estimated: false }  # 전문 지식
   reasoning: { s: 40.0, z: 0.24, r: 53.6, estimated: false }  # 추론
   coding: { s: 69.3, z: 0.95, r: 64.3, estimated: false }  # 코딩
-  agentic: { s: 69.9, z: 0.8, r: 61.9, estimated: false }  # 에이전트
+  agentic: { s: 70.0, z: 0.8, r: 61.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 85.7, z: 0.86, r: 62.9, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5.5 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # Claude Sonnet 5.5 (low)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **25.5991
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 135.368661729741 t/s · TTFT 3.2724755099484s · 1M ctx` · 가성비 17.4
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 138.962276974143 t/s · TTFT 3.36836290260517s · 1M ctx` · 가성비 17.4
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **25.5991
 | 전문 지식 | 50.9 | +0.06 | 실측 | [[humanitys-last-exam]] 36.2373%×0.3 |
 | 추론 | 53.6 | +0.24 | 실측 | [[critpt]] 11.4286%×1.0, [[humanitys-last-exam]] 36.2373%×1.0 |
 | 코딩 | 64.3 | +0.95 | 실측 | [[scicode]] 49.0741%×1.0 |
-| 에이전트 | 61.9 | +0.8 | 실측 | [[gdpval]] 1185.26 Elo×1.0 |
+| 에이전트 | 61.9 | +0.8 | 실측 | [[gdpval]] 1185.49 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 62.9 | +0.86 | 실측 | [[aa-lcr]] 76%×1.0 |

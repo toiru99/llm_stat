@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 34.5882708981578
 price_blended_usd_1m: 0.077
-output_speed_tps: 237.589272388624
+output_speed_tps: 240.399395237121
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Haiku 5.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # Claude Haiku 5.5 (xhigh)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **34.5882
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 237.589272388624 t/s · TTFT 46.0300852165836s · 1M ctx` · 가성비 449.2
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 240.399395237121 t/s · TTFT 52.5569211207082s · 1M ctx` · 가성비 449.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **34.5882
 | 전문 지식 | 57.3 | +0.49 | 실측 | [[humanitys-last-exam]] 42.6784%×0.3 |
 | 추론 | 68.5 | +1.23 | 실측 | [[critpt]] 22.5714%×1.0, [[humanitys-last-exam]] 42.6784%×1.0 |
 | 코딩 | 66.5 | +1.1 | 실측 | [[scicode]] 51.7361%×1.0 |
-| 에이전트 | 69.8 | +1.32 | 실측 | [[gdpval]] 1523.21 Elo×1.0 |
+| 에이전트 | 69.8 | +1.32 | 실측 | [[gdpval]] 1523.93 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |

@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 32.242346264636
 price_blended_usd_1m: 1.74
-output_speed_tps: 92.52300461353
+output_speed_tps: 94.4401147767841
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Terra (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # GPT-5.6 Terra (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **32.2423462
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 92.52300461353 t/s · TTFT 65.3963312099879s · 1M ctx` · 가성비 18.5
+`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 94.4401147767841 t/s · TTFT 97.2221074361952s · 1M ctx` · 가성비 18.5
 
 ## 레이더 8축 (평균=50 기준선)
 

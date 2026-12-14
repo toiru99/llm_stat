@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.4075
-output_speed_tps: 85.71683144880424
+output_speed_tps: 91.01678016923856
 context_window: 262144
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Coder 480B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # Qwen3 Coder 480B
@@ -37,7 +37,7 @@ Alibaba · Open · Large(480B) · 컨텍스트 262k · 종합지능 **None** · 
 - **약점**: 전문 지식, 추론
 
 ## 실용 지표
-`입력 $0.375 · 출력 $1.4 · 혼합 $0.4075/1M · 85.71683144880424 t/s · TTFT 1.8581179062893134s · 262k ctx`
+`입력 $0.375 · 출력 $1.4 · 혼합 $0.4075/1M · 91.01678016923856 t/s · TTFT 2.15162092245059s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

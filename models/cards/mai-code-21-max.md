@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MAI Code 2.1 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-13
-timestamp: 2026-12-13T00:00:00Z
+updated: 2026-12-14
+timestamp: 2026-12-14T00:00:00Z
 ---
 
 # MAI Code 2.1 (max)
