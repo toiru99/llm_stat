@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.0875
-output_speed_tps: 42.5039649375237
+output_speed_tps: 43.3364270193697
 context_window: 128000
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Small 3.2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Mistral Small 3.2
@@ -37,7 +37,7 @@ Mistral · Open · Small(24B) · 컨텍스트 128k · 종합지능 **None** · �
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.075 · 출력 $0.2 · 혼합 $0.0875/1M · 42.5039649375237 t/s · TTFT 1.92172406646228s · 128k ctx`
+`입력 $0.075 · 출력 $0.2 · 혼합 $0.0875/1M · 43.3364270193697 t/s · TTFT 1.92956406153128s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Mistral · Open · Small(24B) · 컨텍스트 128k · 종합지능 **None** · �
 | 전문 지식 | 36.9 | -0.87 | 실측 | [[gpqa-diamond]] 50.5051%×0.4, [[humanitys-last-exam]] 4.30955%×0.3 |
 | 추론 | 36.6 | -0.9 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 50.5051%×1.0, [[humanitys-last-exam]] 4.30955%×1.0 |
 | 코딩 | 43.0 | -0.47 | 실측 | [[scicode]] 28.588%×1.0, [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 33.1 | -1.12 | 실측 | [[gdpval]] -185.11 Elo×1.0, [[tau2-bench]] 29.5322%×1.0, [[tau3-banking]] 6.18557%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 33.1 | -1.12 | 실측 | [[gdpval]] -185.35 Elo×1.0, [[tau2-bench]] 29.5322%×1.0, [[tau3-banking]] 6.18557%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 29.0 | -1.4 | 실측 | [[mmmu-pro]] 47.9769%×1.0 |
 | 긴문맥 | 34.0 | -1.06 | 실측 | [[aa-lcr]] 20.3333%×1.0 |

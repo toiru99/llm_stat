@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.702
-output_speed_tps: 52.0277537177076
+output_speed_tps: 59.0883894954564
 context_window: 256000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K2.6
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Kimi K2.6
@@ -37,7 +37,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 멀티모달, 에이전트
 
 ## 실용 지표
-`입력 $0.95 · 출력 $4.0 · 혼합 $0.702/1M · 52.0277537177076 t/s · TTFT 7.68384920454167s · 256k ctx`
+`입력 $0.95 · 출력 $4.0 · 혼합 $0.702/1M · 59.0883894954564 t/s · TTFT 7.52938249411944s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Kimi · Open · Large(1000B) · 컨텍스트 256k · 종합지능 **None** · �
 | 전문 지식 | 70.6 | +1.38 | 실측 | [[gpqa-diamond]] 91.1111%×0.4, [[humanitys-last-exam]] 37.4884%×0.3 |
 | 추론 | 65.1 | +1.0 | 실측 | [[critpt]] 8%×1.0, [[gpqa-diamond]] 91.1111%×1.0, [[humanitys-last-exam]] 37.4884%×1.0 |
 | 코딩 | 65.2 | +1.01 | 실측 | [[scicode]] 51.5046%×1.0, [[terminal-bench]] 43.9394%×0.5 |
-| 에이전트 | 61.0 | +0.73 | 실측 | [[gdpval]] 1049.98 Elo×1.0, [[tau2-bench]] 95.9064%×1.0, [[tau3-banking]] 23.299%×1.0, [[terminal-bench]] 43.9394%×1.0 |
+| 에이전트 | 61.0 | +0.73 | 실측 | [[gdpval]] 1049.84 Elo×1.0, [[tau2-bench]] 95.9064%×1.0, [[tau3-banking]] 23.299%×1.0, [[terminal-bench]] 43.9394%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 61.1 | +0.74 | 실측 | [[mmmu-pro]] 79.3642%×1.0 |
 | 긴문맥 | 65.5 | +1.03 | 실측 | [[aa-lcr]] 81%×1.0 |

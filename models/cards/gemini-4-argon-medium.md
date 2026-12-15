@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 47.7050699299147
 price_blended_usd_1m: 2.94
-output_speed_tps: 63.2666293571421
+output_speed_tps: 65.5685778926393
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Argon (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemini 4 Argon (medium)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **47.7050699
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 63.2666293571421 t/s · TTFT 10.0039524542532s · 1M ctx` · 가성비 16.2
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 65.5685778926393 t/s · TTFT 9.68073384013251s · 1M ctx` · 가성비 16.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **47.7050699
 | 전문 지식 | 64.5 | +0.97 | 실측 | [[humanitys-last-exam]] 49.9073%×0.3 |
 | 추론 | 72.8 | +1.52 | 실측 | [[critpt]] 23.1429%×1.0, [[humanitys-last-exam]] 49.9073%×1.0 |
 | 코딩 | 72.5 | +1.5 | 실측 | [[scicode]] 58.912%×1.0 |
-| 에이전트 | 71.1 | +1.41 | 실측 | [[gdpval]] 1581.18 Elo×1.0 |
+| 에이전트 | 71.1 | +1.41 | 실측 | [[gdpval]] 1580.14 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 70.3 | +1.35 | 실측 | [[mmmu-pro]] 88.3237%×1.0 |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |

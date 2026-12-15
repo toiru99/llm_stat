@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.407
-output_speed_tps: 52.80171969666825
+output_speed_tps: 63.156302293868706
 context_window: 200000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GLM-4.6
@@ -37,7 +37,7 @@ Z AI · Open · Large(357B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 - **약점**: 코딩, 지시 따르기
 
 ## 실용 지표
-`입력 $0.55 · 출력 $2.2 · 혼합 $0.407/1M · 52.80171969666825 t/s · TTFT 2.0839323747124s · 200k ctx`
+`입력 $0.55 · 출력 $2.2 · 혼합 $0.407/1M · 63.156302293868706 t/s · TTFT 2.1951117798033497s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Z AI · Open · Large(357B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 | 전문 지식 | 54.5 | +0.3 | 실측 | [[gpqa-diamond]] 77.9798%×0.4, [[humanitys-last-exam]] 14.4578%×0.3 |
 | 추론 | 48.7 | -0.09 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 77.9798%×1.0, [[humanitys-last-exam]] 14.4578%×1.0 |
 | 코딩 | 48.4 | -0.11 | 실측 | [[terminal-bench]] 25%×0.5 |
-| 에이전트 | 49.6 | -0.03 | 실측 | [[gdpval]] 766.98 Elo×1.0, [[tau2-bench]] 70.4678%×1.0, [[tau3-banking]] 13.4021%×1.0, [[terminal-bench]] 25%×1.0 |
+| 에이전트 | 49.6 | -0.03 | 실측 | [[gdpval]] 766.78 Elo×1.0, [[tau2-bench]] 70.4678%×1.0, [[tau3-banking]] 13.4021%×1.0, [[terminal-bench]] 25%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 51.5 | +0.1 | 실측 | [[aa-lcr]] 54%×1.0 |

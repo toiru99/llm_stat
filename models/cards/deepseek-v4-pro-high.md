@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # DeepSeek V4 Pro (high)
@@ -46,7 +46,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 69.4 | +1.29 | 실측 | [[gpqa-diamond]] 90.5051%×0.4, [[humanitys-last-exam]] 35.2178%×0.3 |
 | 추론 | 65.5 | +1.03 | 실측 | [[critpt]] 10%×1.0, [[gpqa-diamond]] 90.5051%×1.0, [[humanitys-last-exam]] 35.2178%×1.0 |
 | 코딩 | 61.2 | +0.75 | 실측 | [[terminal-bench]] 41.6667%×0.5 |
-| 에이전트 | 61.7 | +0.78 | 실측 | [[gdpval]] 1162.48 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 26.1856%×1.0, [[terminal-bench]] 41.6667%×1.0 |
+| 에이전트 | 61.7 | +0.78 | 실측 | [[gdpval]] 1162.1 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 26.1856%×1.0, [[terminal-bench]] 41.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 59.9 | +0.66 | 실측 | [[aa-lcr]] 70.3333%×1.0 |

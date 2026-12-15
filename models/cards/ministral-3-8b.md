@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.0555
-output_speed_tps: 98.9743776754086
+output_speed_tps: 101.673105937564
 context_window: 256000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ministral 3 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Ministral 3 8B
@@ -37,7 +37,7 @@ Mistral · Open · Small(8B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 지시 따르기, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.15 · 혼합 $0.0555/1M · 98.9743776754086 t/s · TTFT 4.17679472676322s · 256k ctx`
+`입력 $0.15 · 출력 $0.15 · 혼합 $0.0555/1M · 101.673105937564 t/s · TTFT 1.79313803026833s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Mistral · Open · Small(8B) · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 35.2 | -0.99 | 실측 | [[gpqa-diamond]] 47.0707%×0.4, [[humanitys-last-exam]] 4.26321%×0.3 |
 | 추론 | 35.6 | -0.96 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 47.0707%×1.0, [[humanitys-last-exam]] 4.26321%×1.0 |
 | 코딩 | 38.0 | -0.8 | 실측 | [[scicode]] 20.7176%×1.0, [[terminal-bench]] 4.54545%×0.5 |
-| 에이전트 | 34.0 | -1.06 | 실측 | [[gdpval]] 223.81 Elo×1.0, [[tau2-bench]] 26.6082%×1.0, [[tau3-banking]] 3.71134%×1.0, [[terminal-bench]] 4.54545%×1.0 |
+| 에이전트 | 34.0 | -1.06 | 실측 | [[gdpval]] 223.57 Elo×1.0, [[tau2-bench]] 26.6082%×1.0, [[tau3-banking]] 3.71134%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 26.9 | -1.54 | 실측 | [[mmmu-pro]] 45.9538%×1.0 |
 | 긴문맥 | 36.8 | -0.88 | 실측 | [[aa-lcr]] 25.6667%×1.0 |

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron Cascade 2 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Nemotron Cascade 2 30B A3B
@@ -46,7 +46,7 @@ NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 | 전문 지식 | 52.3 | +0.16 | 실측 | [[gpqa-diamond]] 75.7576%×0.4, [[humanitys-last-exam]] 12.0019%×0.3 |
 | 추론 | 46.8 | -0.21 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 75.7576%×1.0, [[humanitys-last-exam]] 12.0019%×1.0 |
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
-| 에이전트 | 45.4 | -0.31 | 실측 | [[gdpval]] 275 Elo×1.0, [[tau2-bench]] 53.2164%×1.0, [[terminal-bench]] 21.2121%×1.0 |
+| 에이전트 | 45.4 | -0.31 | 실측 | [[gdpval]] 274.76 Elo×1.0, [[tau2-bench]] 53.2164%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 43.9 | -0.41 | 실측 | [[aa-lcr]] 39.3333%×1.0 |

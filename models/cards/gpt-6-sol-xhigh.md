@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.54
-output_speed_tps: 126.33603536997
+output_speed_tps: 131.395077856526
 context_window: 1050000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GPT-6 Sol (xhigh)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 126.33603536997 t/s · TTFT 21.7899203228881s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 131.395077856526 t/s · TTFT 20.7786775799778s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 60.9 | +0.73 | 실측 | [[humanitys-last-exam]] 46.2929%×0.3 |
 | 추론 | 76.0 | +1.73 | 실측 | [[critpt]] 28%×1.0, [[humanitys-last-exam]] 46.2929%×1.0 |
 | 코딩 | 69.3 | +1.29 | 실측 | [[scicode]] 55.0926%×1.0 |
-| 에이전트 | 68.5 | +1.24 | 실측 | [[gdpval]] 1468.94 Elo×1.0 |
+| 에이전트 | 68.5 | +1.24 | 실측 | [[gdpval]] 1468.82 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 64.4 | +0.96 | 실측 | [[mmmu-pro]] 82.5434%×1.0 |
 | 긴문맥 | 65.6 | +1.04 | 실측 | [[aa-lcr]] 81.3333%×1.0 |

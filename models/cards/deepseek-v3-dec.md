@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.3135
-output_speed_tps: 29.5683397528137
+output_speed_tps: 30.9403894249139
 context_window: 128000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V3 (Dec)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # DeepSeek V3 (Dec)
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(671B) · 컨텍스트 128k · 종합지능 **None** ·
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.28500000000000003 · 출력 $0.5700000000000001 · 혼합 $0.3135/1M · 29.5683397528137 t/s · TTFT 5.03897683695499s · 128k ctx`
+`입력 $0.28500000000000003 · 출력 $0.5700000000000001 · 혼합 $0.3135/1M · 30.9403894249139 t/s · TTFT 7.98467680793669s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ DeepSeek · Open · Large(671B) · 컨텍스트 128k · 종합지능 **None** ·
 | 전문 지식 | 38.8 | -0.75 | 실측 | [[gpqa-diamond]] 55.6566%×0.4, [[humanitys-last-exam]] 2.9%×0.3 |
 | 추론 | 37.6 | -0.83 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 55.6566%×1.0, [[humanitys-last-exam]] 2.9%×1.0 |
 | 코딩 | 47.0 | -0.2 | 실측 | [[scicode]] 35.7639%×1.0, [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 32.8 | -1.14 | 실측 | [[gdpval]] -18.59 Elo×1.0, [[tau2-bench]] 22.807%×1.0, [[tau3-banking]] 4.74227%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 32.8 | -1.14 | 실측 | [[gdpval]] -18.83 Elo×1.0, [[tau2-bench]] 22.807%×1.0, [[tau3-banking]] 4.74227%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 38.7 | -0.75 | 실측 | [[aa-lcr]] 29.3333%×1.0 |

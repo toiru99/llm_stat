@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.7 Flash (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemini 3.7 Flash (low)
@@ -46,7 +46,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 69.1 | +1.28 | 실측 | [[gpqa-diamond]] 90.101%×0.4, [[humanitys-last-exam]] 35.1251%×0.3 |
 | 추론 | 62.4 | +0.83 | 실측 | [[critpt]] 5.71429%×1.0, [[gpqa-diamond]] 90.101%×1.0, [[humanitys-last-exam]] 35.1251%×1.0 |
 | 코딩 | 69.8 | +1.32 | 실측 | [[scicode]] 55.6713%×1.0 |
-| 에이전트 | 60.3 | +0.69 | 실측 | [[gdpval]] 1330.97 Elo×1.0, [[tau3-banking]] 29.4845%×1.0 |
+| 에이전트 | 60.3 | +0.69 | 실측 | [[gdpval]] 1332.13 Elo×1.0, [[tau3-banking]] 29.4845%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 66.8 | +1.12 | 실측 | [[mmmu-pro]] 84.8555%×1.0 |
 | 긴문맥 | 64.2 | +0.95 | 실측 | [[aa-lcr]] 78.6667%×1.0 |

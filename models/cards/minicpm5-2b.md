@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniCPM5-2B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # MiniCPM5-2B
@@ -46,7 +46,7 @@ OpenBMB · Open · Tiny(2.6B) · 컨텍스트 131k · 종합지능 **None**
 | 전문 지식 | 48.4 | -0.11 | 실측 | [[gpqa-diamond]] 70.202%×0.4, [[humanitys-last-exam]] 8.94347%×0.3 |
 | 추론 | 44.0 | -0.4 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 70.202%×1.0, [[humanitys-last-exam]] 8.94347%×1.0 |
 | 코딩 | 45.3 | -0.31 | 실측 | [[scicode]] 26.2731%×1.0 |
-| 에이전트 | 48.7 | -0.09 | 실측 | [[gdpval]] 717.45 Elo×1.0, [[tau3-banking]] 20.8247%×1.0 |
+| 에이전트 | 48.7 | -0.09 | 실측 | [[gdpval]] 717.21 Elo×1.0, [[tau3-banking]] 20.8247%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 54.2 | +0.28 | 실측 | [[aa-lcr]] 59.3333%×1.0 |

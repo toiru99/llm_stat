@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K-EXAONE 2.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # K-EXAONE 2.0
@@ -46,7 +46,7 @@ LG AI Research · Open · Large(750B) · 컨텍스트 262k · 종합지능 **7.5
 | 전문 지식 | 58.6 | +0.57 | 실측 | [[gpqa-diamond]] 82.9293%×0.4, [[humanitys-last-exam]] 18.582%×0.3 |
 | 추론 | 51.3 | +0.09 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 82.9293%×1.0, [[humanitys-last-exam]] 18.582%×1.0 |
 | 코딩 | 58.4 | +0.56 | 실측 | [[scicode]] 42.0139%×1.0 |
-| 에이전트 | 45.1 | -0.33 | 실측 | [[gdpval]] 819.05 Elo×1.0, [[tau3-banking]] 11.5464%×1.0 |
+| 에이전트 | 45.1 | -0.33 | 실측 | [[gdpval]] 818.8 Elo×1.0, [[tau3-banking]] 11.5464%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 54.6 | +0.31 | 실측 | [[aa-lcr]] 60%×1.0 |

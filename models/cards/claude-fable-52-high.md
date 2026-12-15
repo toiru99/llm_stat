@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 61.8723835945334
 price_blended_usd_1m: 5.74
-output_speed_tps: 106.439014994607
+output_speed_tps: 105.399553383881
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5.2 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Claude Fable 5.2 (high)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.8723
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 106.439014994607 t/s · TTFT 32.7423775576156s · 1M ctx` · 가성비 10.8
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 105.399553383881 t/s · TTFT 34.3831373158537s · 1M ctx` · 가성비 10.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.8723
 | 전문 지식 | 80.7 | +2.05 | 실측 | [[humanitys-last-exam]] 66.1724%×0.3 |
 | 추론 | 91.2 | +2.75 | 실측 | [[critpt]] 32.8571%×1.0, [[humanitys-last-exam]] 66.1724%×1.0 |
 | 코딩 | 73.0 | +1.53 | 실측 | [[scicode]] 59.4907%×1.0 |
-| 에이전트 | 74.3 | +1.62 | 실측 | [[gdpval]] 1719.15 Elo×1.0 |
+| 에이전트 | 74.3 | +1.62 | 실측 | [[gdpval]] 1718.8 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 66.7 | +1.11 | 실측 | [[aa-lcr]] 83.3333%×1.0 |

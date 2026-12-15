@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.125
-output_speed_tps: 109.640628591711
+output_speed_tps: 111.362982448655
 context_window: 256000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova 2.0 Pro Preview (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Nova 2.0 Pro Preview (non-reasoning)
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 긴문맥
 
 ## 실용 지표
-`입력 $1.25 · 출력 $10.0 · 혼합 $2.125/1M · 109.640628591711 t/s · TTFT 1.70818000481212s · 256k ctx`
+`입력 $1.25 · 출력 $10.0 · 혼합 $2.125/1M · 111.362982448655 t/s · TTFT 1.6543438887988s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 43.1 | -0.46 | 실측 | [[gpqa-diamond]] 63.6364%×0.4, [[humanitys-last-exam]] 3.93883%×0.3 |
 | 추론 | 40.2 | -0.65 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 63.6364%×1.0, [[humanitys-last-exam]] 3.93883%×1.0 |
 | 코딩 | 42.0 | -0.53 | 실측 | [[terminal-bench]] 16.6667%×0.5 |
-| 에이전트 | 47.9 | -0.14 | 실측 | [[gdpval]] 341.49 Elo×1.0, [[tau2-bench]] 71.6374%×1.0, [[terminal-bench]] 16.6667%×1.0 |
+| 에이전트 | 47.9 | -0.14 | 실측 | [[gdpval]] 341.25 Elo×1.0, [[tau2-bench]] 71.6374%×1.0, [[terminal-bench]] 16.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 39.0 | -0.73 | 실측 | [[aa-lcr]] 30%×1.0 |

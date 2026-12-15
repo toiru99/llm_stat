@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M2.7
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # MiniMax-M2.7
@@ -46,7 +46,7 @@ MiniMax · Open · Large(230B) · 컨텍스트 204k · 종합지능 **None** · 
 | 전문 지식 | 65.5 | +1.03 | 실측 | [[gpqa-diamond]] 87.3737%×0.4, [[humanitys-last-exam]] 29.6108%×0.3 |
 | 추론 | 56.2 | +0.41 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 87.3737%×1.0, [[humanitys-last-exam]] 29.6108%×1.0 |
 | 코딩 | 63.3 | +0.88 | 실측 | [[scicode]] 50.1157%×1.0, [[terminal-bench]] 39.3939%×0.5 |
-| 에이전트 | 55.0 | +0.33 | 실측 | [[gdpval]] 1018.56 Elo×1.0, [[tau2-bench]] 84.7953%×1.0, [[tau3-banking]] 9.89691%×1.0, [[terminal-bench]] 39.3939%×1.0 |
+| 에이전트 | 55.0 | +0.33 | 실측 | [[gdpval]] 1018.26 Elo×1.0, [[tau2-bench]] 84.7953%×1.0, [[tau3-banking]] 9.89691%×1.0, [[terminal-bench]] 39.3939%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |

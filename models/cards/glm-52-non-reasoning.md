@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.8845
-output_speed_tps: 157.71912428440402
+output_speed_tps: 167.970705327103
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.2 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GLM-5.2 (non-reasoning)
@@ -37,7 +37,7 @@ Z AI · Open · Large(753B) · 컨텍스트 1M · 종합지능 **None** · ⚠�
 - **약점**: 추론, 긴문맥
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.8845/1M · 157.71912428440402 t/s · TTFT 1.55151218170775s · 1M ctx`
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.8845/1M · 167.970705327103 t/s · TTFT 1.540209580358165s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Z AI · Open · Large(753B) · 컨텍스트 1M · 종합지능 **None** · ⚠�
 | 전문 지식 | 47.9 | -0.14 | 실측 | [[gpqa-diamond]] 68.5859%×0.4, [[humanitys-last-exam]] 9.77757%×0.3 |
 | 추론 | 45.8 | -0.28 | 실측 | [[critpt]] 3.14286%×1.0, [[gpqa-diamond]] 68.5859%×1.0, [[humanitys-last-exam]] 9.77757%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 52.8 | +0.18 | 실측 | [[gdpval]] 1252.27 Elo×1.0, [[tau3-banking]] 16.701%×1.0 |
+| 에이전트 | 52.8 | +0.18 | 실측 | [[gdpval]] 1251.96 Elo×1.0, [[tau3-banking]] 16.701%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 45.4 | -0.3 | 실측 | [[aa-lcr]] 42.3333%×1.0 |

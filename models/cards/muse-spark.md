@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Muse Spark
@@ -46,7 +46,7 @@ Meta · Proprietary · Unknown · 컨텍스트 262k · 종합지능 **None** · 
 | 전문 지식 | 70.7 | +1.38 | 실측 | [[gpqa-diamond]] 88.3838%×0.4, [[humanitys-last-exam]] 40.6858%×0.3 |
 | 추론 | 67.7 | +1.18 | 실측 | [[critpt]] 11.3306%×1.0, [[gpqa-diamond]] 88.3838%×1.0, [[humanitys-last-exam]] 40.6858%×1.0 |
 | 코딩 | 64.1 | +0.94 | 실측 | [[terminal-bench]] 45.4545%×0.5 |
-| 에이전트 | 64.3 | +0.95 | 실측 | [[gdpval]] 1008.72 Elo×1.0, [[tau2-bench]] 91.5205%×1.0, [[terminal-bench]] 45.4545%×1.0 |
+| 에이전트 | 64.3 | +0.95 | 실측 | [[gdpval]] 1008.56 Elo×1.0, [[tau2-bench]] 91.5205%×1.0, [[terminal-bench]] 45.4545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 62.3 | +0.82 | 실측 | [[mmmu-pro]] 80.5202%×1.0 |
 | 긴문맥 | 63.9 | +0.93 | 실측 | [[aa-lcr]] 78%×1.0 |

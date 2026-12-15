@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.2298
-output_speed_tps: 206.138276754212
+output_speed_tps: 210.191518466736
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Flash Vision (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # DeepSeek V4 Flash Vision (max)
@@ -37,7 +37,7 @@ DeepSeek · Proprietary · Large · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.44 · 출력 $1.32 · 혼합 $0.2298/1M · 206.138276754212 t/s · TTFT 1.9865546391849s · 1M ctx`
+`입력 $0.44 · 출력 $1.32 · 혼합 $0.2298/1M · 210.191518466736 t/s · TTFT 1.94369534710921s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ DeepSeek · Proprietary · Large · 컨텍스트 1M · 종합지능 **None**
 | 전문 지식 | 69.4 | +1.3 | 실측 | [[gpqa-diamond]] 91.3131%×0.4, [[humanitys-last-exam]] 34.4764%×0.3 |
 | 추론 | 66.1 | +1.07 | 실측 | [[critpt]] 10.8571%×1.0, [[gpqa-diamond]] 91.3131%×1.0, [[humanitys-last-exam]] 34.4764%×1.0 |
 | 코딩 | 64.8 | +0.99 | 실측 | [[scicode]] 49.6528%×1.0 |
-| 에이전트 | 68.9 | +1.26 | 실측 | [[gdpval]] 1557.64 Elo×1.0, [[tau3-banking]] 41.0309%×1.0 |
+| 에이전트 | 68.9 | +1.26 | 실측 | [[gdpval]] 1558.76 Elo×1.0, [[tau3-banking]] 41.0309%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 56.5 | +0.43 | 실측 | [[mmmu-pro]] 74.7977%×1.0 |
 | 긴문맥 | 65.6 | +1.04 | 실측 | [[aa-lcr]] 81.3333%×1.0 |

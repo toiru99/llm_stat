@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — KAT-Coder-Pro V1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # KAT-Coder-Pro V1
@@ -46,7 +46,7 @@ KwaiKAT · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None** 
 | 전문 지식 | 61.9 | +0.79 | 실측 | [[gpqa-diamond]] 76.3636%×0.4, [[humanitys-last-exam]] 33.6423%×0.3 |
 | 추론 | 54.0 | +0.26 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.3636%×1.0, [[humanitys-last-exam]] 33.6423%×1.0 |
 | 코딩 | 36.2 | -0.92 | 실측 | [[terminal-bench]] 9.09091%×0.5 |
-| 에이전트 | 52.0 | +0.14 | 실측 | [[gdpval]] 741.26 Elo×1.0, [[tau2-bench]] 88.5965%×1.0, [[terminal-bench]] 9.09091%×1.0 |
+| 에이전트 | 52.0 | +0.14 | 실측 | [[gdpval]] 741.05 Elo×1.0, [[tau2-bench]] 88.5965%×1.0, [[terminal-bench]] 9.09091%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 43.5 | -0.43 | 실측 | [[aa-lcr]] 38.6667%×1.0 |

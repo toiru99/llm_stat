@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.173
-output_speed_tps: 72.96534213438345
+output_speed_tps: 74.51228950828761
 context_window: 256000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 31B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemma 4 31B (non-reasoning)
@@ -37,7 +37,7 @@ Google · Open · Small(30.7B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 긴문맥, 추론
 
 ## 실용 지표
-`입력 $0.175 · 출력 $0.4 · 혼합 $0.173/1M · 72.96534213438345 t/s · TTFT 3.4986851609359046s · 256k ctx`
+`입력 $0.175 · 출력 $0.4 · 혼합 $0.173/1M · 74.51228950828761 t/s · TTFT 3.48288571097907s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Open · Small(30.7B) · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 52.5 | +0.17 | 실측 | [[gpqa-diamond]] 76.2626%×0.4, [[humanitys-last-exam]] 11.8165%×0.3 |
 | 추론 | 46.5 | -0.23 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.2626%×1.0, [[humanitys-last-exam]] 11.8165%×1.0 |
 | 코딩 | 52.5 | +0.17 | 실측 | [[terminal-bench]] 30.303%×0.5 |
-| 에이전트 | 47.6 | -0.16 | 실측 | [[gdpval]] 557.72 Elo×1.0, [[tau2-bench]] 65.4971%×1.0, [[tau3-banking]] 8.86598%×1.0, [[terminal-bench]] 30.303%×1.0 |
+| 에이전트 | 47.6 | -0.16 | 실측 | [[gdpval]] 557.41 Elo×1.0, [[tau2-bench]] 65.4971%×1.0, [[tau3-banking]] 8.86598%×1.0, [[terminal-bench]] 30.303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 51.9 | +0.13 | 실측 | [[mmmu-pro]] 70.3468%×1.0 |
 | 긴문맥 | 47.7 | -0.16 | 실측 | [[aa-lcr]] 46.6667%×1.0 |

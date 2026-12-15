@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 4.35
-output_speed_tps: 77.2536170989467
+output_speed_tps: 79.8933431732853
 context_window: 922000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.5 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GPT-5.5 (non-reasoning)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 922k · 종합지능 **None** �
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $5.0 · 출력 $30.0 · 혼합 $4.35/1M · 77.2536170989467 t/s · TTFT 1.44048352428651s · 922k ctx`
+`입력 $5.0 · 출력 $30.0 · 혼합 $4.35/1M · 79.8933431732853 t/s · TTFT 1.45554898115912s · 922k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 922k · 종합지능 **None** �
 | 전문 지식 | 53.6 | +0.24 | 실측 | [[gpqa-diamond]] 76.7677%×0.4, [[humanitys-last-exam]] 13.7164%×0.3 |
 | 추론 | 48.3 | -0.11 | 실측 | [[critpt]] 1.42857%×1.0, [[gpqa-diamond]] 76.7677%×1.0, [[humanitys-last-exam]] 13.7164%×1.0 |
 | 코딩 | 67.0 | +1.13 | 실측 | [[terminal-bench]] 49.2424%×0.5 |
-| 에이전트 | 55.9 | +0.39 | 실측 | [[gdpval]] 980.24 Elo×1.0, [[tau2-bench]] 69.2982%×1.0, [[tau3-banking]] 14.8454%×1.0, [[terminal-bench]] 49.2424%×1.0 |
+| 에이전트 | 55.9 | +0.39 | 실측 | [[gdpval]] 979.93 Elo×1.0, [[tau2-bench]] 69.2982%×1.0, [[tau3-banking]] 14.8454%×1.0, [[terminal-bench]] 49.2424%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 53.0 | +0.2 | 실측 | [[mmmu-pro]] 71.3873%×1.0 |
 | 긴문맥 | 56.7 | +0.44 | 실측 | [[aa-lcr]] 64%×1.0 |

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Open2 250B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Solar Open2 250B
@@ -46,7 +46,7 @@ Upstage · Open · Large(250B) · 컨텍스트 1M · 종합지능 **None**
 | 전문 지식 | 64.2 | +0.95 | 실측 | [[gpqa-diamond]] 85.6566%×0.4, [[humanitys-last-exam]] 28.5449%×0.3 |
 | 추론 | 58.9 | +0.59 | 실측 | [[critpt]] 5.71429%×1.0, [[gpqa-diamond]] 85.6566%×1.0, [[humanitys-last-exam]] 28.5449%×1.0 |
 | 코딩 | 63.4 | +0.9 | 실측 | [[scicode]] 48.0324%×1.0 |
-| 에이전트 | 52.2 | +0.14 | 실측 | [[gdpval]] 981.19 Elo×1.0, [[tau3-banking]] 21.6495%×1.0 |
+| 에이전트 | 52.2 | +0.14 | 실측 | [[gdpval]] 980.93 Elo×1.0, [[tau3-banking]] 21.6495%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 60.6 | +0.71 | 실측 | [[aa-lcr]] 71.6667%×1.0 |

@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.051
-output_speed_tps: 181.672419997869
+output_speed_tps: 182.887401088002
 context_window: 1000000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Nano (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Nemotron 3 Nano (non-reasoning)
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $0.05 · 출력 $0.2 · 혼합 $0.051/1M · 181.672419997869 t/s · TTFT 0.7432130182816s · 1M ctx`
+`입력 $0.05 · 출력 $0.2 · 혼합 $0.051/1M · 182.887401088002 t/s · TTFT 0.760431176763771s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 | 전문 지식 | 31.9 | -1.21 | 실측 | [[gpqa-diamond]] 39.899%×0.4, [[humanitys-last-exam]] 4.58758%×0.3 |
 | 추론 | 33.6 | -1.09 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 39.899%×1.0, [[humanitys-last-exam]] 4.58758%×1.0 |
 | 코딩 | 38.5 | -0.76 | 실측 | [[terminal-bench]] 12.1212%×0.5 |
-| 에이전트 | 33.2 | -1.12 | 실측 | [[gdpval]] -346.69 Elo×1.0, [[tau2-bench]] 25.4386%×1.0, [[terminal-bench]] 12.1212%×1.0 |
+| 에이전트 | 33.2 | -1.12 | 실측 | [[gdpval]] -346.93 Elo×1.0, [[tau2-bench]] 25.4386%×1.0, [[terminal-bench]] 12.1212%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 29.0 | -1.4 | 실측 | [[aa-lcr]] 10.6667%×1.0 |

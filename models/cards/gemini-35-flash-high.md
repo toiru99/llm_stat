@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.305
-output_speed_tps: 178.364384264586
+output_speed_tps: 179.215456818263
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.5 Flash (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemini 3.5 Flash (high)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $1.5 · 출력 $9.0 · 혼합 $1.305/1M · 178.364384264586 t/s · TTFT 13.651851883413s · 1M ctx`
+`입력 $1.5 · 출력 $9.0 · 혼합 $1.305/1M · 179.215456818263 t/s · TTFT 13.507761656286s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 73.4 | +1.56 | 실측 | [[gpqa-diamond]] 92.2222%×0.4, [[humanitys-last-exam]] 42.6784%×0.3 |
 | 추론 | 70.7 | +1.38 | 실측 | [[critpt]] 13.1429%×1.0, [[gpqa-diamond]] 92.2222%×1.0, [[humanitys-last-exam]] 42.6784%×1.0 |
 | 코딩 | 65.8 | +1.05 | 실측 | [[scicode]] 53.9352%×1.0, [[terminal-bench]] 40.9091%×0.5 |
-| 에이전트 | 63.5 | +0.9 | 실측 | [[gdpval]] 1214.1 Elo×1.0, [[tau2-bench]] 95.3216%×1.0, [[tau3-banking]] 32.1649%×1.0, [[terminal-bench]] 40.9091%×1.0 |
+| 에이전트 | 63.5 | +0.9 | 실측 | [[gdpval]] 1213.56 Elo×1.0, [[tau2-bench]] 95.3216%×1.0, [[tau3-banking]] 32.1649%×1.0, [[terminal-bench]] 40.9091%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 66.2 | +1.08 | 실측 | [[mmmu-pro]] 84.2775%×1.0 |
 | 긴문맥 | 61.5 | +0.77 | 실측 | [[aa-lcr]] 73.3333%×1.0 |

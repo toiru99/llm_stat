@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 3.85
-output_speed_tps: 81.9539130073952
+output_speed_tps: 83.7528666623997
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Opus 5 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Claude Opus 5 (medium)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 81.9539130073952 t/s · TTFT 8.22363912921784s · 1M ctx`
+`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 83.7528666623997 t/s · TTFT 7.63159742925553s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 76.9 | +1.79 | 실측 | [[gpqa-diamond]] 91.9192%×0.4, [[humanitys-last-exam]] 51.2975%×0.3 |
 | 추론 | 83.1 | +2.21 | 실측 | [[critpt]] 26.8571%×1.0, [[gpqa-diamond]] 91.9192%×1.0, [[humanitys-last-exam]] 51.2975%×1.0 |
 | 코딩 | 66.3 | +1.09 | 실측 | [[scicode]] 51.5046%×1.0 |
-| 에이전트 | 66.9 | +1.13 | 실측 | [[gdpval]] 1500.72 Elo×1.0, [[tau3-banking]] 38.5567%×1.0 |
+| 에이전트 | 66.9 | +1.13 | 실측 | [[gdpval]] 1500.59 Elo×1.0, [[tau3-banking]] 38.5567%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 63.4 | +0.9 | 실측 | [[mmmu-pro]] 81.6185%×1.0 |
 | 긴문맥 | 66.0 | +1.07 | 실측 | [[aa-lcr]] 82%×1.0 |

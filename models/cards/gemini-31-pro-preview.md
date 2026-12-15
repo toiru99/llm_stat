@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.74
-output_speed_tps: 130.158690687238
+output_speed_tps: 124.226128308605
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 82.6, z: 1.74, r: 76.2, estimated: false }  # 전문 지식
   reasoning: { s: 70.0, z: 1.73, r: 75.9, estimated: false }  # 추론
   coding: { s: 84.0, z: 1.45, r: 71.7, estimated: false }  # 코딩
-  agentic: { s: 68.1, z: 0.73, r: 61.0, estimated: false }  # 에이전트
+  agentic: { s: 68.2, z: 0.73, r: 61.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 90.6, z: 0.95, r: 64.3, estimated: false }  # 멀티모달
   long_context: { s: 92.5, z: 1.07, r: 66.0, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3.1 Pro Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemini 3.1 Pro Preview
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 멀티모달, 에이전트
 
 ## 실용 지표
-`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 130.158690687238 t/s · TTFT 15.7446019367473s · 1M ctx`
+`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 124.226128308605 t/s · TTFT 15.5852775713059s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

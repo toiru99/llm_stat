@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K2 Horizon 3.7B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # K2 Horizon 3.7B
@@ -46,7 +46,7 @@ Institute of Foundation Models · Open · Tiny(3.7B) · 컨텍스트 524k · 종
 | 전문 지식 | 50.0 | +-0.0 | 실측 | [[gpqa-diamond]] 69.1919%×0.4, [[humanitys-last-exam]] 13.8554%×0.3 |
 | 추론 | 45.2 | -0.32 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 69.1919%×1.0, [[humanitys-last-exam]] 13.8554%×1.0 |
 | 코딩 | 41.8 | -0.55 | 실측 | [[scicode]] 21.9907%×1.0 |
-| 에이전트 | 50.1 | +0.0 | 실측 | [[gdpval]] 892.18 Elo×1.0, [[tau3-banking]] 19.5876%×1.0 |
+| 에이전트 | 50.1 | +0.0 | 실측 | [[gdpval]] 891.94 Elo×1.0, [[tau3-banking]] 19.5876%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 55.8 | +0.39 | 실측 | [[aa-lcr]] 62.3333%×1.0 |

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Pro 3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Solar Pro 3
@@ -46,7 +46,7 @@ Upstage · Proprietary · Medium · 컨텍스트 128k · 종합지능 **None** �
 | 전문 지식 | 50.0 | +-0.0 | 실측 | [[gpqa-diamond]] 72.4242%×0.4, [[humanitys-last-exam]] 10.2873%×0.3 |
 | 추론 | 44.9 | -0.34 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 72.4242%×1.0, [[humanitys-last-exam]] 10.2873%×1.0 |
 | 코딩 | 41.4 | -0.57 | 실측 | [[scicode]] 25.463%×1.0, [[terminal-bench]] 7.57576%×0.5 |
-| 에이전트 | 44.1 | -0.39 | 실측 | [[gdpval]] 274.77 Elo×1.0, [[tau2-bench]] 86.2573%×1.0, [[tau3-banking]] 8.65979%×1.0, [[terminal-bench]] 7.57576%×1.0 |
+| 에이전트 | 44.1 | -0.39 | 실측 | [[gdpval]] 274.53 Elo×1.0, [[tau2-bench]] 86.2573%×1.0, [[tau3-banking]] 8.65979%×1.0, [[terminal-bench]] 7.57576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 40.2 | -0.65 | 실측 | [[aa-lcr]] 32.3333%×1.0 |

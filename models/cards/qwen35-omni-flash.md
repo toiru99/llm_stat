@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.17
-output_speed_tps: 24.5989173199528
+output_speed_tps: 24.6947552452208
 context_window: 256000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 Omni Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Qwen3.5 Omni Flash
@@ -37,7 +37,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 지시 따르기, 코딩
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.8 · 혼합 $0.17/1M · 24.5989173199528 t/s · TTFT 2.88738419826888s · 256k ctx`
+`입력 $0.1 · 출력 $0.8 · 혼합 $0.17/1M · 24.6947552452208 t/s · TTFT 2.95837446311108s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

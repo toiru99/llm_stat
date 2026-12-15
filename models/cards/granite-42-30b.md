@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Granite 4.2 30B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Granite 4.2 30B
@@ -46,7 +46,7 @@ IBM · Open · Small(30B) · 컨텍스트 131k · 종합지능 **None**
 | 전문 지식 | 46.5 | -0.23 | 실측 | [[gpqa-diamond]] 64.4444%×0.4, [[humanitys-last-exam]] 11.1677%×0.3 |
 | 추론 | 43.1 | -0.46 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 64.4444%×1.0, [[humanitys-last-exam]] 11.1677%×1.0 |
 | 코딩 | 55.0 | +0.33 | 실측 | [[scicode]] 37.8472%×1.0 |
-| 에이전트 | 43.9 | -0.41 | 실측 | [[gdpval]] 585.96 Elo×1.0, [[tau3-banking]] 14.433%×1.0 |
+| 에이전트 | 43.9 | -0.41 | 실측 | [[gdpval]] 585.72 Elo×1.0, [[tau3-banking]] 14.433%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 48.9 | -0.07 | 실측 | [[aa-lcr]] 49%×1.0 |

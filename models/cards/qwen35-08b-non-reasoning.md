@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 0.8B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Qwen3.5 0.8B (non-reasoning)
@@ -46,7 +46,7 @@ Alibaba · Open · Tiny(0.9B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 24.3 | -1.72 | 실측 | [[gpqa-diamond]] 23.6364%×0.4, [[humanitys-last-exam]] 5.09731%×0.3 |
 | 추론 | 29.1 | -1.39 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 23.6364%×1.0, [[humanitys-last-exam]] 5.09731%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 36.9 | -0.87 | 실측 | [[gdpval]] -359.92 Elo×1.0, [[tau2-bench]] 65.2047%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 36.9 | -0.87 | 실측 | [[gdpval]] -360.16 Elo×1.0, [[tau2-bench]] 65.2047%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 6.1 | -2.92 | 실측 | [[mmmu-pro]] 25.6647%×1.0 |
 | 긴문맥 | 27.6 | -1.49 | 실측 | [[aa-lcr]] 8%×1.0 |

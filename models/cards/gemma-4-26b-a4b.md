@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: 3.97138310569178
 price_blended_usd_1m: 0.083
-output_speed_tps: 118.49086826849
+output_speed_tps: 119.980587171662
 context_window: 256000
 status: current
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 56.5, z: 0.47, r: 57.1, estimated: false }  # 전문 지식
   reasoning: { s: 35.1, z: -0.01, r: 49.9, estimated: false }  # 추론
   coding: { s: 43.2, z: 0.07, r: 51.1, estimated: false }  # 코딩
-  agentic: { s: 32.7, z: -0.52, r: 42.3, estimated: false }  # 에이전트
+  agentic: { s: 32.7, z: -0.51, r: 42.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 73.0, z: 0.05, r: 50.8, estimated: false }  # 멀티모달
   long_context: { s: 74.1, z: 0.5, r: 57.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 26B A4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemma 4 26B A4B
@@ -37,7 +37,7 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **3.97138310
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.09 · 출력 $0.3 · 혼합 $0.083/1M · 118.49086826849 t/s · TTFT 1.06948725560798s · 256k ctx` · 가성비 47.8
+`입력 $0.09 · 출력 $0.3 · 혼합 $0.083/1M · 119.980587171662 t/s · TTFT 1.16840246650639s · 256k ctx` · 가성비 47.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **3.97138310
 | 전문 지식 | 57.1 | +0.47 | 실측 | [[gpqa-diamond]] 79.1919%×0.4, [[humanitys-last-exam]] 19.3234%×0.3 |
 | 추론 | 49.9 | -0.01 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 79.1919%×1.0, [[humanitys-last-exam]] 19.3234%×1.0 |
 | 코딩 | 51.1 | +0.07 | 실측 | [[scicode]] 40.0463%×1.0, [[terminal-bench]] 13.64%×0.5 |
-| 에이전트 | 42.3 | -0.52 | 실측 | [[gdpval]] 575.35 Elo×1.0, [[tau2-bench]] 43.5673%×1.0, [[tau3-banking]] 11.9588%×1.0, [[terminal-bench]] 13.64%×1.0 |
+| 에이전트 | 42.3 | -0.51 | 실측 | [[gdpval]] 575.35 Elo×1.0, [[tau2-bench]] 43.5673%×1.0, [[tau3-banking]] 11.9588%×1.0, [[terminal-bench]] 13.64%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 50.8 | +0.05 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
 | 긴문맥 | 57.5 | +0.5 | 실측 | [[aa-lcr]] 65.6667%×1.0 |

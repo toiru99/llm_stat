@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GPT-6 Sol (medium)
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 55.6 | +0.37 | 실측 | [[humanitys-last-exam]] 40.9639%×0.3 |
 | 추론 | 69.7 | +1.32 | 실측 | [[critpt]] 24.5714%×1.0, [[humanitys-last-exam]] 40.9639%×1.0 |
 | 코딩 | 68.3 | +1.22 | 실측 | [[scicode]] 53.8194%×1.0 |
-| 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1352.13 Elo×1.0 |
+| 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1352.42 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 62.2 | +0.81 | 실측 | [[mmmu-pro]] 80.4046%×1.0 |
 | 긴문맥 | 66.1 | +1.08 | 실측 | [[aa-lcr]] 82.3333%×1.0 |

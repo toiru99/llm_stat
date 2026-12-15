@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nex-N2-Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Nex-N2-Pro
@@ -46,7 +46,7 @@ Shanghai Innovation Institute · Open · Large(397B) · 컨텍스트 262k · 종
 | 전문 지식 | 68.1 | +1.21 | 실측 | [[gpqa-diamond]] 89.1919%×0.4, [[humanitys-last-exam]] 33.7349%×0.3 |
 | 추론 | 63.6 | +0.91 | 실측 | [[critpt]] 8.57143%×1.0, [[gpqa-diamond]] 89.1919%×1.0, [[humanitys-last-exam]] 33.7349%×1.0 |
 | 코딩 | 59.5 | +0.63 | 실측 | [[scicode]] 43.287%×1.0 |
-| 에이전트 | 57.2 | +0.48 | 실측 | [[gdpval]] 1112.68 Elo×1.0, [[tau2-bench]] 81.5789%×1.0, [[tau3-banking]] 17.5258%×1.0 |
+| 에이전트 | 57.2 | +0.48 | 실측 | [[gdpval]] 1112.6 Elo×1.0, [[tau2-bench]] 81.5789%×1.0, [[tau3-banking]] 17.5258%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 65.8 | +1.05 | 실측 | [[aa-lcr]] 81.6667%×1.0 |

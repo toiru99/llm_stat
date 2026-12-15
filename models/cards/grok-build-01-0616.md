@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok Build 0.1 0616
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Grok Build 0.1 0616
@@ -46,7 +46,7 @@ SpaceXAI · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 70.2 | +1.35 | 실측 | [[gpqa-diamond]] 89.4949%×0.4, [[humanitys-last-exam]] 38.2762%×0.3 |
 | 추론 | 65.7 | +1.04 | 실측 | [[critpt]] 9.14286%×1.0, [[gpqa-diamond]] 89.4949%×1.0, [[humanitys-last-exam]] 38.2762%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 49.0 | -0.07 | 실측 | [[gdpval]] 1075.12 Elo×1.0, [[tau3-banking]] 13.4021%×1.0 |
+| 에이전트 | 49.0 | -0.07 | 실측 | [[gdpval]] 1075.01 Elo×1.0, [[tau3-banking]] 13.4021%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 58.2 | +0.55 | 실측 | [[mmmu-pro]] 76.5318%×1.0 |
 | 긴문맥 | 62.2 | +0.81 | 실측 | [[aa-lcr]] 74.6667%×1.0 |

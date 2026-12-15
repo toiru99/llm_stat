@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Medium 3.1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Mistral Medium 3.1
@@ -46,7 +46,7 @@ Mistral · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** 
 | 전문 지식 | 41.0 | -0.6 | 실측 | [[gpqa-diamond]] 58.7879%×0.4, [[humanitys-last-exam]] 4.68026%×0.3 |
 | 추론 | 39.1 | -0.73 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 58.7879%×1.0, [[humanitys-last-exam]] 4.68026%×1.0 |
 | 코딩 | 46.1 | -0.26 | 실측 | [[scicode]] 32.4074%×1.0, [[terminal-bench]] 10.6061%×0.5 |
-| 에이전트 | 39.3 | -0.71 | 실측 | [[gdpval]] 395.38 Elo×1.0, [[tau2-bench]] 40.6433%×1.0, [[tau3-banking]] 8.24742%×1.0, [[terminal-bench]] 10.6061%×1.0 |
+| 에이전트 | 39.3 | -0.71 | 실측 | [[gdpval]] 395.14 Elo×1.0, [[tau2-bench]] 40.6433%×1.0, [[tau3-banking]] 8.24742%×1.0, [[terminal-bench]] 10.6061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 35.3 | -0.98 | 실측 | [[mmmu-pro]] 54.1618%×1.0 |
 | 긴문맥 | 45.6 | -0.29 | 실측 | [[aa-lcr]] 42.6667%×1.0 |

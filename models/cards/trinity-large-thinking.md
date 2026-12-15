@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Trinity Large Thinking
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Trinity Large Thinking
@@ -46,7 +46,7 @@ Arcee AI · Open · Large(399B) · 컨텍스트 512k · 종합지능 **None**
 | 전문 지식 | 53.7 | +0.25 | 실측 | [[gpqa-diamond]] 75.1515%×0.4, [[humanitys-last-exam]] 15.848%×0.3 |
 | 추론 | 48.2 | -0.12 | 실측 | [[critpt]] 0.857143%×1.0, [[gpqa-diamond]] 75.1515%×1.0, [[humanitys-last-exam]] 15.848%×1.0 |
 | 코딩 | 53.7 | +0.25 | 실측 | [[scicode]] 40.625%×1.0, [[terminal-bench]] 22.7273%×0.5 |
-| 에이전트 | 47.3 | -0.18 | 실측 | [[gdpval]] 346.42 Elo×1.0, [[tau2-bench]] 90.0585%×1.0, [[tau3-banking]] 5.7732%×1.0, [[terminal-bench]] 22.7273%×1.0 |
+| 에이전트 | 47.3 | -0.18 | 실측 | [[gdpval]] 346.18 Elo×1.0, [[tau2-bench]] 90.0585%×1.0, [[tau3-banking]] 5.7732%×1.0, [[terminal-bench]] 22.7273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 43.2 | -0.45 | 실측 | [[aa-lcr]] 38%×1.0 |

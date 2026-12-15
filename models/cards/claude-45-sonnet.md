@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.31
-output_speed_tps: 94.2040020117695
+output_speed_tps: 102.646035209537
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 4.5 Sonnet
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Claude 4.5 Sonnet
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 94.2040020117695 t/s · TTFT 9.23881627082972s · 1M ctx`
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.31/1M · 102.646035209537 t/s · TTFT 9.24862411420909s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 58.5 | +0.57 | 실측 | [[gpqa-diamond]] 83.4343%×0.4, [[humanitys-last-exam]] 17.7943%×0.3 |
 | 추론 | 51.4 | +0.09 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 83.4343%×1.0, [[humanitys-last-exam]] 17.7943%×1.0 |
 | 코딩 | 59.9 | +0.66 | 실측 | [[scicode]] 45.7176%×1.0, [[terminal-bench]] 35.6061%×0.5 |
-| 에이전트 | 56.5 | +0.43 | 실측 | [[gdpval]] 918.42 Elo×1.0, [[tau2-bench]] 78.0702%×1.0, [[tau3-banking]] 24.5361%×1.0, [[terminal-bench]] 35.6061%×1.0 |
+| 에이전트 | 56.5 | +0.43 | 실측 | [[gdpval]] 918.25 Elo×1.0, [[tau2-bench]] 78.0702%×1.0, [[tau3-banking]] 24.5361%×1.0, [[terminal-bench]] 35.6061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 50.2 | +0.02 | 실측 | [[mmmu-pro]] 68.7283%×1.0 |
 | 긴문맥 | 61.0 | +0.73 | 실측 | [[aa-lcr]] 72.3333%×1.0 |

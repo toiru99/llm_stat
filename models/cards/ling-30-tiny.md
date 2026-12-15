@@ -5,7 +5,7 @@ creator: InclusionAI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 210.026571408526
+output_speed_tps: 205.264186805163
 context_window: 262144
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.0 Tiny
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Ling 3.0 Tiny
@@ -37,7 +37,7 @@ InclusionAI · Open · Small(7.9B) · 컨텍스트 262k · 종합지능 **None**
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 210.026571408526 t/s · TTFT 3.13055227888039s · 262k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 205.264186805163 t/s · TTFT 3.13395795399393s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ InclusionAI · Open · Small(7.9B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 50.1 | +0.0 | 실측 | [[gpqa-diamond]] 73.4343%×0.4, [[humanitys-last-exam]] 9.31418%×0.3 |
 | 추론 | 44.9 | -0.34 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 73.4343%×1.0, [[humanitys-last-exam]] 9.31418%×1.0 |
 | 코딩 | 43.6 | -0.43 | 실측 | [[scicode]] 24.1898%×1.0 |
-| 에이전트 | 47.0 | -0.2 | 실측 | [[gdpval]] 570.87 Elo×1.0, [[tau3-banking]] 20.8247%×1.0 |
+| 에이전트 | 47.0 | -0.2 | 실측 | [[gdpval]] 570.64 Elo×1.0, [[tau3-banking]] 20.8247%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 54.8 | +0.32 | 실측 | [[aa-lcr]] 60.3333%×1.0 |

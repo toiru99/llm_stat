@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: 12.5675939779921
 price_blended_usd_1m: 0.6908
-output_speed_tps: 91.837596528337
+output_speed_tps: 93.5511555924136
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro 0813 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # DeepSeek V4 Pro 0813 (non-reasoning)
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **12.5675939
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 91.837596528337 t/s · TTFT 2.20152976563168s · 1M ctx` · 가성비 18.2
+`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 93.5511555924136 t/s · TTFT 2.11287670880894s · 1M ctx` · 가성비 18.2
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **12.5675939
 | 전문 지식 | 25.3 | -1.64 | 실측 | [[humanitys-last-exam]] 10.5653%×0.3 |
 | 추론 | 28.6 | -1.43 | 실측 | [[critpt]] 0%×1.0, [[humanitys-last-exam]] 10.5653%×1.0 |
 | 코딩 | 56.7 | +0.45 | 실측 | [[scicode]] 39.9306%×1.0 |
-| 에이전트 | 59.2 | +0.61 | 실측 | [[gdpval]] 1068.46 Elo×1.0 |
+| 에이전트 | 59.2 | +0.61 | 실측 | [[gdpval]] 1068.22 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 49.7 | -0.02 | 실측 | [[aa-lcr]] 50.6667%×1.0 |

@@ -3,7 +3,7 @@ type: Model
 title: Gemma 4 12B
 creator: Google
 license: Open
-intelligence_index: None
+intelligence_index: 3.43327730055662
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262144
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 12B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Gemma 4 12B
 
-Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **None**
+Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **3.43327730055662**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 긴문맥
@@ -46,7 +46,7 @@ Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **None**
 | 전문 지식 | 53.7 | +0.24 | 실측 | [[gpqa-diamond]] 75.2525%×0.4, [[humanitys-last-exam]] 15.6627%×0.3 |
 | 추론 | 47.5 | -0.16 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 75.2525%×1.0, [[humanitys-last-exam]] 15.6627%×1.0 |
 | 코딩 | 43.2 | -0.45 | 실측 | [[terminal-bench]] 18.1818%×0.5 |
-| 에이전트 | 42.8 | -0.48 | 실측 | [[gdpval]] 437.65 Elo×1.0, [[tau2-bench]] 36.2573%×1.0, [[terminal-bench]] 18.1818%×1.0 |
+| 에이전트 | 42.8 | -0.48 | 실측 | [[gdpval]] 437.41 Elo×1.0, [[tau2-bench]] 36.2573%×1.0, [[terminal-bench]] 18.1818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 51.2 | +0.08 | 실측 | [[mmmu-pro]] 69.6532%×1.0 |
 | 긴문맥 | 56.5 | +0.43 | 실측 | [[aa-lcr]] 63.6667%×1.0 |

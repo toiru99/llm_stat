@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.78
-output_speed_tps: 254.222047709304
+output_speed_tps: 257.754492516104
 context_window: 1048576
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark 1.2 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Muse Spark 1.2 (xhigh)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · �
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 254.222047709304 t/s · TTFT 7.1765526191203s · 1M ctx`
+`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 257.754492516104 t/s · TTFT 6.95953826163614s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · �
 | 전문 지식 | 73.7 | +1.58 | 실측 | [[gpqa-diamond]] 90.404%×0.4, [[humanitys-last-exam]] 45.4588%×0.3 |
 | 추론 | 74.3 | +1.62 | 실측 | [[critpt]] 17.7143%×1.0, [[gpqa-diamond]] 90.404%×1.0, [[humanitys-last-exam]] 45.4588%×1.0 |
 | 코딩 | 71.2 | +1.42 | 실측 | [[scicode]] 57.4074%×1.0 |
-| 에이전트 | 64.8 | +0.99 | 실측 | [[gdpval]] 1480.74 Elo×1.0, [[tau3-banking]] 34.8454%×1.0 |
+| 에이전트 | 64.8 | +0.99 | 실측 | [[gdpval]] 1481.77 Elo×1.0, [[tau3-banking]] 34.8454%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 64.4 | +0.96 | 실측 | [[aa-lcr]] 79%×1.0 |

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — EXAONE 4.5 33B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # EXAONE 4.5 33B
@@ -46,7 +46,7 @@ LG AI Research · Open · Small(34.4B) · 컨텍스트 262k · 종합지능 **No
 | 전문 지식 | 54.5 | +0.3 | 실측 | [[gpqa-diamond]] 79.3939%×0.4, [[humanitys-last-exam]] 12.8823%×0.3 |
 | 추론 | 48.0 | -0.13 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 79.3939%×1.0, [[humanitys-last-exam]] 12.8823%×1.0 |
 | 코딩 | 44.9 | -0.34 | 실측 | [[terminal-bench]] 20.4545%×0.5 |
-| 에이전트 | 51.1 | +0.08 | 실측 | [[gdpval]] 477.18 Elo×1.0, [[tau2-bench]] 78.0702%×1.0, [[terminal-bench]] 20.4545%×1.0 |
+| 에이전트 | 51.1 | +0.08 | 실측 | [[gdpval]] 476.94 Elo×1.0, [[tau2-bench]] 78.0702%×1.0, [[terminal-bench]] 20.4545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 48.8 | -0.08 | 실측 | [[mmmu-pro]] 67.341%×1.0 |
 | 긴문맥 | 51.8 | +0.12 | 실측 | [[aa-lcr]] 54.6667%×1.0 |

@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 4 Sonnet
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Claude 4 Sonnet
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 52.7 | +0.18 | 실측 | [[gpqa-diamond]] 77.6768%×0.4, [[humanitys-last-exam]] 10.7044%×0.3 |
 | 추론 | 46.7 | -0.22 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 77.6768%×1.0, [[humanitys-last-exam]] 10.7044%×1.0 |
 | 코딩 | 53.1 | +0.2 | 실측 | [[terminal-bench]] 31.0606%×0.5 |
-| 에이전트 | 50.5 | +0.03 | 실측 | [[gdpval]] 701.02 Elo×1.0, [[tau2-bench]] 64.6199%×1.0, [[tau3-banking]] 16.701%×1.0, [[terminal-bench]] 31.0606%×1.0 |
+| 에이전트 | 50.5 | +0.03 | 실측 | [[gdpval]] 700.81 Elo×1.0, [[tau2-bench]] 64.6199%×1.0, [[tau3-banking]] 16.701%×1.0, [[terminal-bench]] 31.0606%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 43.1 | -0.46 | 실측 | [[mmmu-pro]] 61.7919%×1.0 |
 | 긴문맥 | 59.9 | +0.66 | 실측 | [[aa-lcr]] 70.3333%×1.0 |

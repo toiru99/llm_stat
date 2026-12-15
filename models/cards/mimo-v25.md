@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # MiMo-V2.5
@@ -46,7 +46,7 @@ Xiaomi · Open · Large(310B) · 컨텍스트 1M · 종합지능 **None** · ⚠
 | 전문 지식 | 63.3 | +0.88 | 실측 | [[gpqa-diamond]] 84.9495%×0.4, [[humanitys-last-exam]] 27.2011%×0.3 |
 | 추론 | 56.8 | +0.45 | 실측 | [[critpt]] 3.71429%×1.0, [[gpqa-diamond]] 84.9495%×1.0, [[humanitys-last-exam]] 27.2011%×1.0 |
 | 코딩 | 60.4 | +0.69 | 실측 | [[scicode]] 43.8657%×1.0, [[terminal-bench]] 41.6667%×0.5 |
-| 에이전트 | 55.8 | +0.39 | 실측 | [[gdpval]] 1007.31 Elo×1.0, [[tau2-bench]] 90.6433%×1.0, [[tau3-banking]] 8.65979%×1.0, [[terminal-bench]] 41.6667%×1.0 |
+| 에이전트 | 55.8 | +0.39 | 실측 | [[gdpval]] 1006.66 Elo×1.0, [[tau2-bench]] 90.6433%×1.0, [[tau3-banking]] 8.65979%×1.0, [[terminal-bench]] 41.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 57.1 | +0.47 | 실측 | [[mmmu-pro]] 75.4335%×1.0 |
 | 긴문맥 | 61.3 | +0.75 | 실측 | [[aa-lcr]] 73%×1.0 |

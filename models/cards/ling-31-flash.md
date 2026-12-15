@@ -5,7 +5,7 @@ creator: InclusionAI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.192
-output_speed_tps: 52.6345054059613
+output_speed_tps: 53.7800884535887
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.1 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Ling 3.1 Flash
@@ -37,7 +37,7 @@ InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **None** �
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $0.9 · 혼합 $0.192/1M · 52.6345054059613 t/s · TTFT 4.80572200149168s · 1M ctx`
+`입력 $0.3 · 출력 $0.9 · 혼합 $0.192/1M · 53.7800884535887 t/s · TTFT 4.80782529168892s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **None** �
 | 전문 지식 | 54.1 | +0.27 | 실측 | [[humanitys-last-exam]] 39.4347%×0.3 |
 | 추론 | 62.1 | +0.81 | 실측 | [[critpt]] 18%×1.0, [[humanitys-last-exam]] 39.4347%×1.0 |
 | 코딩 | 68.4 | +1.23 | 실측 | [[scicode]] 54.0509%×1.0 |
-| 에이전트 | 72.2 | +1.48 | 실측 | [[gdpval]] 1628.91 Elo×1.0 |
+| 에이전트 | 72.2 | +1.48 | 실측 | [[gdpval]] 1628.39 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 66.5 | +1.1 | 실측 | [[aa-lcr]] 83%×1.0 |

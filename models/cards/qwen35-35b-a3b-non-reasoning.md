@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.425
-output_speed_tps: 122.050197919829
+output_speed_tps: 124.425976828834
 context_window: 262144
 status: past
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 35B A3B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Qwen3.5 35B A3B (non-reasoning)
@@ -37,7 +37,7 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.25 · 출력 $2.0 · 혼합 $0.425/1M · 122.050197919829 t/s · TTFT 3.6746370190537s · 262k ctx`
+`입력 $0.25 · 출력 $2.0 · 혼합 $0.425/1M · 124.425976828834 t/s · TTFT 3.72802371089455s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 | 전문 지식 | 55.9 | +0.39 | 실측 | [[gpqa-diamond]] 81.9192%×0.4, [[humanitys-last-exam]] 13.4384%×0.3 |
 | 추론 | 49.1 | -0.06 | 실측 | [[critpt]] 0.571429%×1.0, [[gpqa-diamond]] 81.9192%×1.0, [[humanitys-last-exam]] 13.4384%×1.0 |
 | 코딩 | 37.4 | -0.84 | 실측 | [[terminal-bench]] 10.6061%×0.5 |
-| 에이전트 | 45.8 | -0.28 | 실측 | [[gdpval]] 619.04 Elo×1.0, [[tau2-bench]] 86.2573%×1.0, [[tau3-banking]] 4.94845%×1.0, [[terminal-bench]] 10.6061%×1.0 |
+| 에이전트 | 45.8 | -0.28 | 실측 | [[gdpval]] 618.66 Elo×1.0, [[tau2-bench]] 86.2573%×1.0, [[tau3-banking]] 4.94845%×1.0, [[terminal-bench]] 10.6061%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 50.7 | +0.05 | 실측 | [[mmmu-pro]] 69.1908%×1.0 |
 | 긴문맥 | 56.1 | +0.41 | 실측 | [[aa-lcr]] 63%×1.0 |

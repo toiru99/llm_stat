@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Motif 3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Motif 3
@@ -46,7 +46,7 @@ Motif Technologies · Open · Large(314B) · 컨텍스트 262k · 종합지능 *
 | 전문 지식 | 66.7 | +1.11 | 실측 | [[gpqa-diamond]] 83.4343%×0.4, [[humanitys-last-exam]] 36.9787%×0.3 |
 | 추론 | 61.7 | +0.78 | 실측 | [[critpt]] 6.57143%×1.0, [[gpqa-diamond]] 83.4343%×1.0, [[humanitys-last-exam]] 36.9787%×1.0 |
 | 코딩 | 58.6 | +0.57 | 실측 | [[scicode]] 42.2454%×1.0 |
-| 에이전트 | 60.9 | +0.73 | 실측 | [[gdpval]] 1129.65 Elo×1.0, [[tau3-banking]] 35.2577%×1.0 |
+| 에이전트 | 60.9 | +0.73 | 실측 | [[gdpval]] 1129.39 Elo×1.0, [[tau3-banking]] 35.2577%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 62.9 | +0.86 | 실측 | [[aa-lcr]] 76%×1.0 |

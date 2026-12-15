@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.174
-output_speed_tps: 97.6814117792638
+output_speed_tps: 97.270551741192
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Luna (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # GPT-5.6 Luna (non-reasoning)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $1.2 · 혼합 $0.174/1M · 97.6814117792638 t/s · TTFT 1.2581800509715s · 1M ctx`
+`입력 $0.2 · 출력 $1.2 · 혼합 $0.174/1M · 97.270551741192 t/s · TTFT 1.33380104342236s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 44.9 | -0.34 | 실측 | [[gpqa-diamond]] 64.5455%×0.4, [[humanitys-last-exam]] 7.22892%×0.3 |
 | 추론 | 41.8 | -0.55 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 64.5455%×1.0, [[humanitys-last-exam]] 7.22892%×1.0 |
 | 코딩 | 57.1 | +0.47 | 실측 | [[scicode]] 40.3935%×1.0 |
-| 에이전트 | 45.4 | -0.31 | 실측 | [[gdpval]] 930.96 Elo×1.0, [[tau3-banking]] 9.69072%×1.0 |
+| 에이전트 | 45.4 | -0.31 | 실측 | [[gdpval]] 930.59 Elo×1.0, [[tau3-banking]] 9.69072%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 41.7 | -0.56 | 실측 | [[mmmu-pro]] 60.3468%×1.0 |
 | 긴문맥 | 45.6 | -0.29 | 실측 | [[aa-lcr]] 42.6667%×1.0 |

@@ -5,7 +5,7 @@ creator: Apodex
 license: Proprietary
 intelligence_index: 13.7217935132339
 price_blended_usd_1m: 0.381
-output_speed_tps: 130.479881158268
+output_speed_tps: 138.606489882943
 context_window: 256000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Apodex 1.1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-14
-timestamp: 2026-12-14T00:00:00Z
+updated: 2026-12-15
+timestamp: 2026-12-15T00:00:00Z
 ---
 
 # Apodex 1.1
@@ -37,7 +37,7 @@ Apodex · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **13.72179
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 130.479881158268 t/s · TTFT 2.06731482622426s · 256k ctx` · 가성비 36.0
+`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 138.606489882943 t/s · TTFT 2.08422181137471s · 256k ctx` · 가성비 36.0
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Apodex · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **13.72179
 | 전문 지식 | 66.9 | +1.13 | 실측 | [[gpqa-diamond]] 86.3636%×0.4, [[humanitys-last-exam]] 34.0593%×0.3 |
 | 추론 | 60.2 | +0.68 | 실측 | [[critpt]] 4.57143%×1.0, [[gpqa-diamond]] 86.3636%×1.0, [[humanitys-last-exam]] 34.0593%×1.0 |
 | 코딩 | 61.3 | +0.75 | 실측 | [[scicode]] 45.4861%×1.0 |
-| 에이전트 | 56.5 | +0.43 | 실측 | [[gdpval]] 1197.09 Elo×1.0, [[tau3-banking]] 25.1546%×1.0 |
+| 에이전트 | 56.5 | +0.43 | 실측 | [[gdpval]] 1196.62 Elo×1.0, [[tau3-banking]] 25.1546%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 61.0 | +0.73 | 실측 | [[mmmu-pro]] 79.1908%×1.0 |
 | 긴문맥 | 64.6 | +0.97 | 실측 | [[aa-lcr]] 79.3333%×1.0 |
