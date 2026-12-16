@@ -5,7 +5,7 @@ creator: Thinking Machines
 license: Open
 intelligence_index: 11.0316478809701
 price_blended_usd_1m: 0.724
-output_speed_tps: 61.4903479159126
+output_speed_tps: 57.2291684891172
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Inkling (high)
@@ -37,7 +37,7 @@ Thinking Machines · Open · Large(975B) · 컨텍스트 1M · 종합지능 **11
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.0 · 출력 $4.05 · 혼합 $0.724/1M · 61.4903479159126 t/s · TTFT 2.86592539778801s · 1M ctx` · 가성비 15.2
+`입력 $1.0 · 출력 $4.05 · 혼합 $0.724/1M · 57.2291684891172 t/s · TTFT 3.09357871886857s · 1M ctx` · 가성비 15.2
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.074
-output_speed_tps: 82.5731974537084
+output_speed_tps: 83.109641332159
 context_window: 256000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ministral 3 14B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Ministral 3 14B
@@ -37,7 +37,7 @@ Mistral · Open · Small(14B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.2 · 출력 $0.2 · 혼합 $0.074/1M · 82.5731974537084 t/s · TTFT 2.4298160758041s · 256k ctx`
+`입력 $0.2 · 출력 $0.2 · 혼합 $0.074/1M · 83.109641332159 t/s · TTFT 2.46870351912675s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

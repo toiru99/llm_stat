@@ -5,7 +5,7 @@ creator: Z AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.5835
-output_speed_tps: 51.544901667204
+output_speed_tps: 47.9148278653137
 context_window: 200000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # GLM-4.6 (non-reasoning)
@@ -37,7 +37,7 @@ Z AI · Open · Large(357B) · 컨텍스트 200k · 종합지능 **None** · ⚠
 - **약점**: 지시 따르기, 긴문맥
 
 ## 실용 지표
-`입력 $0.575 · 출력 $2.2 · 혼합 $0.5835/1M · 51.544901667204 t/s · TTFT 1.21708602735833s · 200k ctx`
+`입력 $0.575 · 출력 $2.2 · 혼합 $0.5835/1M · 47.9148278653137 t/s · TTFT 1.37543621422916s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

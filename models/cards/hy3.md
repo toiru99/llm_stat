@@ -5,7 +5,7 @@ creator: Tencent
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1105
-output_speed_tps: 77.15543495826745
+output_speed_tps: 73.92736864336645
 context_window: 256000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Hy3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Hy3
@@ -37,7 +37,7 @@ Tencent · Open · Large(299B) · 컨텍스트 256k · 종합지능 **None** · 
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.14 · 출력 $0.58 · 혼합 $0.1105/1M · 77.15543495826745 t/s · TTFT 4.689955250711595s · 256k ctx`
+`입력 $0.14 · 출력 $0.58 · 혼합 $0.1105/1M · 73.92736864336645 t/s · TTFT 3.420165344870895s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

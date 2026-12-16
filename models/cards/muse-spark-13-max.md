@@ -5,7 +5,7 @@ creator: Meta
 license: Proprietary
 intelligence_index: 36.6172039139368
 price_blended_usd_1m: 0.78
-output_speed_tps: 131.369252829641
+output_speed_tps: 135.347717937275
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark 1.3 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Muse Spark 1.3 (max)
@@ -37,7 +37,7 @@ Meta · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **36.617203913
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 131.369252829641 t/s · TTFT 21.0569630040083s · 1M ctx` · 가성비 46.9
+`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 135.347717937275 t/s · TTFT 20.8269899601166s · 1M ctx` · 가성비 46.9
 
 ## 레이더 8축 (평균=50 기준선)
 

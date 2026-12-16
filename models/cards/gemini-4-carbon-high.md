@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 60.1267489305361
 price_blended_usd_1m: 2.94
-output_speed_tps: 76.6000858757378
+output_speed_tps: 78.2359094149167
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Carbon (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-15
-timestamp: 2026-12-15T00:00:00Z
+updated: 2026-12-16
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Gemini 4 Carbon (high)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **60.1267489
 - **약점**: —
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 76.6000858757378 t/s · TTFT 64.922110329801s · 1M ctx` · 가성비 20.5
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 78.2359094149167 t/s · TTFT 64.8990028033406s · 1M ctx` · 가성비 20.5
 
 ## 레이더 8축 (평균=50 기준선)
 
