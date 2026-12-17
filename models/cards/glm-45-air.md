@@ -1,11 +1,11 @@
 ---
 type: Model
 title: GLM-4.5-Air
-creator: Z AI
+creator: Z.ai
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.251
-output_speed_tps: 66.6108271667441
+output_speed_tps: 62.351248830169
 context_window: 128000
 status: past
 size_class: Medium
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.5-Air
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # GLM-4.5-Air
 
-Z AI · Open · Medium(106B) · 컨텍스트 128k · 종합지능 **None** · ⚠️ past(구세대)
+Z.ai · Open · Medium(106B) · 컨텍스트 128k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 긴문맥
 - **약점**: 추론, 지시 따르기
 
 ## 실용 지표
-`입력 $0.17 · 출력 $0.98 · 혼합 $0.251/1M · 66.6108271667441 t/s · TTFT 0.933991943006714s · 128k ctx`
+`입력 $0.17 · 출력 $0.98 · 혼합 $0.251/1M · 62.351248830169 t/s · TTFT 0.93375170353009s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

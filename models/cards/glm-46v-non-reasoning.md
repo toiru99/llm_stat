@@ -1,7 +1,7 @@
 ---
 type: Model
 title: GLM-4.6V (non-reasoning)
-creator: Z AI
+creator: Z.ai
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.36
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6V (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # GLM-4.6V (non-reasoning)
 
-Z AI · Open · Medium(108B) · 컨텍스트 128k · 종합지능 **None** · ⚠️ past(구세대)
+Z.ai · Open · Medium(108B) · 컨텍스트 128k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 추론

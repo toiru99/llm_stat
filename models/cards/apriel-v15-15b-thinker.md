@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Apriel-v1.5-15B-Thinker
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # Apriel-v1.5-15B-Thinker

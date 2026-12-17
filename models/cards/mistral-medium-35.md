@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: 4.64508756526957
 price_blended_usd_1m: 1.155
-output_speed_tps: 132.124535134916
+output_speed_tps: 132.723158125186
 context_window: 256000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Medium 3.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # Mistral Medium 3.5
@@ -37,7 +37,7 @@ Mistral · Open · Medium(128B) · 컨텍스트 256k · 종합지능 **4.6450875
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $1.5 · 출력 $7.5 · 혼합 $1.155/1M · 132.124535134916 t/s · TTFT 7.60974628663827s · 256k ctx` · 가성비 4.0
+`입력 $1.5 · 출력 $7.5 · 혼합 $1.155/1M · 132.723158125186 t/s · TTFT 7.65083491821154s · 256k ctx` · 가성비 4.0
 
 ## 레이더 8축 (평균=50 기준선)
 

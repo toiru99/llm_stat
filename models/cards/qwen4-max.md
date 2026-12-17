@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: 42.7904442277464
 price_blended_usd_1m: 0.8025
-output_speed_tps: 91.8094610165198
+output_speed_tps: 88.5747152342567
 context_window: 983616
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen4 Max
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # Qwen4 Max
@@ -37,7 +37,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **42.7904
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.5 · 출력 $4.5 · 혼합 $0.8025/1M · 91.8094610165198 t/s · TTFT 2.91167888849307s · 983k ctx` · 가성비 53.3
+`입력 $1.5 · 출력 $4.5 · 혼합 $0.8025/1M · 88.5747152342567 t/s · TTFT 4.82643011032258s · 983k ctx` · 가성비 53.3
 
 ## 레이더 8축 (평균=50 기준선)
 

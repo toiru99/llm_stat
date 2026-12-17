@@ -1,11 +1,11 @@
 ---
 type: Model
 title: GLM-5.4 (high)
-creator: Z AI
+creator: Z.ai
 license: Proprietary
 intelligence_index: 35.8564967801431
 price_blended_usd_1m: 0.902
-output_speed_tps: 90.2153431632842
+output_speed_tps: 88.9064058707628
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.4 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # GLM-5.4 (high)
 
-Z AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **35.8564967801431**
+Z.ai · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **35.8564967801431**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 90.2153431632842 t/s · TTFT 2.4024830132465s · 1M ctx` · 가성비 39.8
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 88.9064058707628 t/s · TTFT 2.51535546124219s · 1M ctx` · 가성비 39.8
 
 ## 레이더 8축 (평균=50 기준선)
 

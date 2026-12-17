@@ -1,11 +1,11 @@
 ---
 type: Model
 title: GLM-4.6
-creator: Z AI
+creator: Z.ai
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.407
-output_speed_tps: 66.00523516669895
+output_speed_tps: 70.3467185298076
 context_window: 200000
 status: past
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.6
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-16
-timestamp: 2026-12-16T00:00:00Z
+updated: 2026-12-17
+timestamp: 2026-12-17T00:00:00Z
 ---
 
 # GLM-4.6
 
-Z AI · Open · Large(357B) · 컨텍스트 200k · 종합지능 **None** · ⚠️ past(구세대)
+Z.ai · Open · Large(357B) · 컨텍스트 200k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 긴문맥
 - **약점**: 코딩, 지시 따르기
 
 ## 실용 지표
-`입력 $0.55 · 출력 $2.2 · 혼합 $0.407/1M · 66.00523516669895 t/s · TTFT 1.94678759695223s · 200k ctx`
+`입력 $0.55 · 출력 $2.2 · 혼합 $0.407/1M · 70.3467185298076 t/s · TTFT 1.92458583217919s · 200k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
