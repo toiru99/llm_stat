@@ -5,7 +5,7 @@ creator: Nous Research
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 1.2
-output_speed_tps: 35.5586946873745
+output_speed_tps: 34.117529230768
 context_window: 128000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Hermes 4 405B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Hermes 4 405B
@@ -37,7 +37,7 @@ Nous Research · Open · Large(406B) · 컨텍스트 128k · 종합지능 **None
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $1.0 · 출력 $3.0 · 혼합 $1.2/1M · 35.5586946873745 t/s · TTFT 5.13118606729912s · 128k ctx`
+`입력 $1.0 · 출력 $3.0 · 혼합 $1.2/1M · 34.117529230768 t/s · TTFT 5.1683560905077s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

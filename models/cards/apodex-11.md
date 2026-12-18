@@ -5,7 +5,7 @@ creator: Apodex
 license: Proprietary
 intelligence_index: 13.7217935132339
 price_blended_usd_1m: 0.381
-output_speed_tps: 140.024751685964
+output_speed_tps: 135.96386143676
 context_window: 256000
 status: current
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 63.4, z: 0.75, r: 61.3, estimated: false }  # 코딩
   agentic: { s: 59.6, z: 0.43, r: 56.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 86.3, z: 0.73, r: 61.0, estimated: false }  # 멀티모달
+  multimodal: { s: 86.3, z: 0.73, r: 60.9, estimated: false }  # 멀티모달
   long_context: { s: 89.5, z: 0.97, r: 64.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Apodex 1.1
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Apodex 1.1
@@ -37,7 +37,7 @@ Apodex · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **13.72179
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 140.024751685964 t/s · TTFT 2.04299302119677s · 256k ctx` · 가성비 36.0
+`입력 $0.3 · 출력 $3.0 · 혼합 $0.381/1M · 135.96386143676 t/s · TTFT 2.09520214381912s · 256k ctx` · 가성비 36.0
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Apodex · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **13.72179
 | 코딩 | 61.3 | +0.75 | 실측 | [[scicode]] 45.4861%×1.0 |
 | 에이전트 | 56.5 | +0.43 | 실측 | [[gdpval]] 1196.62 Elo×1.0, [[tau3-banking]] 25.1546%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 61.0 | +0.73 | 실측 | [[mmmu-pro]] 79.1908%×1.0 |
+| 멀티모달 | 60.9 | +0.73 | 실측 | [[mmmu-pro]] 79.1908%×1.0 |
 | 긴문맥 | 64.6 | +0.97 | 실측 | [[aa-lcr]] 79.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

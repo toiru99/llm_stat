@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 57.2576209885477
 price_blended_usd_1m: 1.47
-output_speed_tps: 66.7293666981729
+output_speed_tps: 63.0449262790781
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.2 Sol (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # GPT-6.2 Sol (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **57.2576209
 - **약점**: —
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 66.7293666981729 t/s · TTFT 122.146556420339s · 1M ctx` · 가성비 39.0
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 63.0449262790781 t/s · TTFT 122.297855179649s · 1M ctx` · 가성비 39.0
 
 ## 레이더 8축 (평균=50 기준선)
 

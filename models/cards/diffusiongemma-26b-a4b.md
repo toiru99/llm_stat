@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: 32.2, z: -0.53, r: 42.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 69.4, z: -0.13, r: 48.0, estimated: false }  # 멀티모달
+  multimodal: { s: 69.4, z: -0.14, r: 47.9, estimated: false }  # 멀티모달
   long_context: { s: 22.2, z: -1.09, r: 33.7, estimated: false }  # 긴문맥
   instruction: { s: 66.5, z: 0.67, r: 60.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — DiffusionGemma 26B A4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # DiffusionGemma 26B A4B
@@ -48,7 +48,7 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **None**
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | 42.1 | -0.53 | 실측 | [[gdpval]] 331.08 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 48.0 | -0.13 | 실측 | [[mmmu-pro]] 66.5318%×1.0 |
+| 멀티모달 | 47.9 | -0.14 | 실측 | [[mmmu-pro]] 66.5318%×1.0 |
 | 긴문맥 | 33.7 | -1.09 | 실측 | [[aa-lcr]] 19.6667%×1.0 |
 | 지시 따르기 | 60.0 | +0.67 | 실측 | [[ifbench]] 59.4558%×1.0 |
 

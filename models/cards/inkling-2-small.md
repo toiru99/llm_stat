@@ -5,7 +5,7 @@ creator: Thinking Machines
 license: Open
 intelligence_index: 30.6791832004009
 price_blended_usd_1m: 0.181
-output_speed_tps: 134.918101446194
+output_speed_tps: 137.533973278987
 context_window: 1024000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 74.7, z: 1.13, r: 67.0, estimated: false }  # 코딩
   agentic: { s: 84.1, z: 1.29, r: 69.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 89.4, z: 0.89, r: 63.4, estimated: false }  # 멀티모달
+  multimodal: { s: 89.4, z: 0.89, r: 63.3, estimated: false }  # 멀티모달
   long_context: { s: 94.0, z: 1.11, r: 66.7, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling 2 Small
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Inkling 2 Small
@@ -37,7 +37,7 @@ Thinking Machines · Open · Large(594B) · 컨텍스트 1M · 종합지능 **30
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.0 · 혼합 $0.181/1M · 134.918101446194 t/s · TTFT 0.897823030978905s · 1M ctx` · 가성비 169.5
+`입력 $0.3 · 출력 $1.0 · 혼합 $0.181/1M · 137.533973278987 t/s · TTFT 0.862091948790938s · 1M ctx` · 가성비 169.5
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Thinking Machines · Open · Large(594B) · 컨텍스트 1M · 종합지능 **30
 | 코딩 | 67.0 | +1.13 | 실측 | [[scicode]] 52.3148%×1.0 |
 | 에이전트 | 69.4 | +1.29 | 실측 | [[gdpval]] 1630.23 Elo×1.0, [[tau3-banking]] 40.4124%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 63.4 | +0.89 | 실측 | [[mmmu-pro]] 81.5607%×1.0 |
+| 멀티모달 | 63.3 | +0.89 | 실측 | [[mmmu-pro]] 81.5607%×1.0 |
 | 긴문맥 | 66.7 | +1.11 | 실측 | [[aa-lcr]] 83.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -17,15 +17,15 @@ radar:
   coding: { s: 57.5, z: 0.55, r: 58.3, estimated: false }  # 코딩
   agentic: { s: 72.4, z: 0.88, r: 63.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 79.8, z: 0.4, r: 56.0, estimated: false }  # 멀티모달
+  multimodal: { s: 79.8, z: 0.39, r: 55.9, estimated: false }  # 멀티모달
   long_context: { s: 85.7, z: 0.86, r: 62.9, estimated: false }  # 긴문맥
   instruction: { s: 82.1, z: 1.32, r: 69.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # GPT-5 (medium)
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 | 코딩 | 58.3 | +0.55 | 실측 | [[terminal-bench]] 37.8788%×0.5 |
 | 에이전트 | 63.2 | +0.88 | 실측 | [[tau2-bench]] 86.5497%×1.0, [[terminal-bench]] 37.8788%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 56.0 | +0.4 | 실측 | [[mmmu-pro]] 74.3353%×1.0 |
+| 멀티모달 | 55.9 | +0.39 | 실측 | [[mmmu-pro]] 74.3353%×1.0 |
 | 긴문맥 | 62.9 | +0.86 | 실측 | [[aa-lcr]] 76%×1.0 |
 | 지시 따르기 | 69.8 | +1.32 | 실측 | [[ifbench]] 70.6122%×1.0 |
 

@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 56.8538559596797
 price_blended_usd_1m: 7.7
-output_speed_tps: 57.7388400449642
+output_speed_tps: 55.0063263132765
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 81.5, z: 1.36, r: 70.5, estimated: false }  # 코딩
   agentic: { s: 84.3, z: 1.3, r: 69.5, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 96.5, z: 1.26, r: 68.8, estimated: false }  # 멀티모달
+  multimodal: { s: 96.5, z: 1.25, r: 68.8, estimated: false }  # 멀티모달
   long_context: { s: 91.0, z: 1.02, r: 65.3, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Astra (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # GPT-6 Astra (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **56.8538559
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 57.7388400449642 t/s · TTFT 201.7851137609s · 1M ctx` · 가성비 7.4
+`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 55.0063263132765 t/s · TTFT 170.811034490617s · 1M ctx` · 가성비 7.4
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **56.8538559
 | 코딩 | 70.5 | +1.36 | 실측 | [[scicode]] 56.4815%×1.0 |
 | 에이전트 | 69.5 | +1.3 | 실측 | [[gdpval]] 1592.29 Elo×1.0, [[tau3-banking]] 41.4433%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 68.8 | +1.26 | 실측 | [[mmmu-pro]] 86.8786%×1.0 |
+| 멀티모달 | 68.8 | +1.25 | 실측 | [[mmmu-pro]] 86.8786%×1.0 |
 | 긴문맥 | 65.3 | +1.02 | 실측 | [[aa-lcr]] 80.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

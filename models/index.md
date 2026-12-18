@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-17 · 제작사 61곳 · current 299 + past 502 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-18 · 제작사 61곳 · current 304 + past 502 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 801개)
+## 모델 목록 (종합지능 내림차순, 806개)
 
 * [Claude Fable 5.2 (max)](cards/claude-fable-52-max.md) - 종합지능 64.7656159586463
 * [GPT-6.3 Astra (max)](cards/gpt-63-astra-max.md) - 종합지능 64.0301395661311
@@ -76,8 +76,10 @@
 * [GPT-6.2 Sol (low)](cards/gpt-62-sol-low.md) - 종합지능 40.552508943285
 * [Muse Wonder (high)](cards/muse-wonder-high.md) - 종합지능 40.5266079185604
 * [Step 5](cards/step-5.md) - 종합지능 40.3986490634184
+* [Mistral 5 Flash (max)](cards/mistral-5-flash-max.md) - 종합지능 40.3759719427351
 * [MiniMax-M4 (high)](cards/minimax-m4-high.md) - 종합지능 40.2338552765444
 * [MiniMax-M4 (low)](cards/minimax-m4-low.md) - 종합지능 40.1593847055452
+* [DeepSeek V4.1 Flash 1214 (high)](cards/deepseek-v41-flash-1214-high.md) - 종합지능 38.9441755333686
 * [Claude Fable 5.1 (low)](cards/claude-fable-51-low.md) - 종합지능 38.683648810734 · past
 * [GPT-6.1 Terra (medium)](cards/gpt-61-terra-medium.md) - 종합지능 38.1147026172924
 * [Amazon Ergo](cards/amazon-ergo.md) - 종합지능 38.0205690673569
@@ -85,6 +87,7 @@
 * [Claude Haiku 5.5 (max)](cards/claude-haiku-55-max.md) - 종합지능 36.5350486385192
 * [Muse Ember (max)](cards/muse-ember-max.md) - 종합지능 36.0920058571983 · past
 * [GLM-5.4 (high)](cards/glm-54-high.md) - 종합지능 35.8564967801431
+* [Mistral 5 Nano (max)](cards/mistral-5-nano-max.md) - 종합지능 35.6428770910356
 * [Grok 4.7 (xhigh)](cards/grok-47-xhigh.md) - 종합지능 35.3663261006589
 * [Grok 4.7 (high)](cards/grok-47-high.md) - 종합지능 35.1761675080915
 * [GPT-6.1 Sol (low)](cards/gpt-61-sol-low.md) - 종합지능 34.8029244314559 · past
@@ -300,6 +303,7 @@
 * [Qwen3 4B 2507](cards/qwen3-4b-2507.md) - 종합지능 None · past
 * [Gemini 1.5 Pro (Sep)](cards/gemini-15-pro-sep.md) - 종합지능 None · past
 * [Gemini 1.0 Ultra](cards/gemini-10-ultra.md) - 종합지능 None · past
+* [Kimi K3.1 Pro (high)](cards/kimi-k31-pro-high.md) - 종합지능 None
 * [Qwen3 1.7B (non-reasoning)](cards/qwen3-17b-non-reasoning.md) - 종합지능 None · past
 * [Gemma 3 27B](cards/gemma-3-27b.md) - 종합지능 None · past
 * [GLM-4.7-Flash](cards/glm-47-flash.md) - 종합지능 None · past
@@ -534,6 +538,7 @@
 * [Gemini 2.5 Flash-Lite (Sep)](cards/gemini-25-flash-lite-sep.md) - 종합지능 None · past
 * [o4-mini (high)](cards/o4-mini-high.md) - 종합지능 None · past
 * [GPT-5.2 (medium)](cards/gpt-52-medium.md) - 종합지능 None · past
+* [Inkling Interaction](cards/inkling-interaction.md) - 종합지능 None
 * [Magistral Medium 1.2](cards/magistral-medium-12.md) - 종합지능 None
 * [Qwen3.6 35B A3B](cards/qwen36-35b-a3b.md) - 종합지능 None · past
 * [GPT-5.6 Luna (xhigh)](cards/gpt-56-luna-xhigh.md) - 종합지능 None · past

@@ -5,7 +5,7 @@ creator: StepFun
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.064
-output_speed_tps: 114.244519463585
+output_speed_tps: 98.1671272319959
 context_window: 256000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Step 3.5 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Step 3.5 Flash
@@ -37,7 +37,7 @@ StepFun · Open · Large(196B) · 컨텍스트 256k · 종합지능 **None** · 
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.3 · 혼합 $0.064/1M · 114.244519463585 t/s · TTFT 3.84388214786942s · 256k ctx`
+`입력 $0.1 · 출력 $0.3 · 혼합 $0.064/1M · 98.1671272319959 t/s · TTFT 3.81302288783329s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

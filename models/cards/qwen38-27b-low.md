@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: 15.6850612405479
 price_blended_usd_1m: 0.47
-output_speed_tps: 74.1806767748575
+output_speed_tps: 69.2721766985618
 context_window: 256000
 status: past
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 54.5, z: 0.45, r: 56.8, estimated: false }  # 코딩
   agentic: { s: 70.3, z: 0.81, r: 62.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 79.0, z: 0.36, r: 55.4, estimated: false }  # 멀티모달
+  multimodal: { s: 79.0, z: 0.35, r: 55.3, estimated: false }  # 멀티모달
   long_context: { s: 87.2, z: 0.9, r: 63.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 27B (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Qwen3.8 27B (low)
@@ -37,7 +37,7 @@ Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **15.68506124
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 74.1806767748575 t/s · TTFT 6.14595757849169s · 256k ctx` · 가성비 33.4
+`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 69.2721766985618 t/s · TTFT 6.72691759280004s · 256k ctx` · 가성비 33.4
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **15.68506124
 | 코딩 | 56.8 | +0.45 | 실측 | [[scicode]] 40.0463%×1.0 |
 | 에이전트 | 62.1 | +0.81 | 실측 | [[gdpval]] 1369.31 Elo×1.0, [[tau3-banking]] 32.1649%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 55.4 | +0.36 | 실측 | [[mmmu-pro]] 73.7572%×1.0 |
+| 멀티모달 | 55.3 | +0.35 | 실측 | [[mmmu-pro]] 73.7572%×1.0 |
 | 긴문맥 | 63.6 | +0.9 | 실측 | [[aa-lcr]] 77.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

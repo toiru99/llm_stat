@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.435
-output_speed_tps: 213.541169289988
+output_speed_tps: 203.351785374721
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 48.3, z: 0.24, r: 53.6, estimated: false }  # 코딩
   agentic: { s: 46.0, z: -0.05, r: 49.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 85.4, z: 0.69, r: 60.3, estimated: false }  # 멀티모달
+  multimodal: { s: 85.4, z: 0.68, r: 60.2, estimated: false }  # 멀티모달
   long_context: { s: 62.4, z: 0.14, r: 52.2, estimated: false }  # 긴문맥
   instruction: { s: 60.4, z: 0.41, r: 56.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 3 Flash (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Gemini 3 Flash (non-reasoning)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.5 · 출력 $3.0 · 혼합 $0.435/1M · 213.541169289988 t/s · TTFT 1.41531753053599s · 1M ctx`
+`입력 $0.5 · 출력 $3.0 · 혼합 $0.435/1M · 203.351785374721 t/s · TTFT 1.45473364526659s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 코딩 | 53.6 | +0.24 | 실측 | [[terminal-bench]] 31.8182%×0.5 |
 | 에이전트 | 49.3 | -0.05 | 실측 | [[tau2-bench]] 43.2749%×1.0, [[terminal-bench]] 31.8182%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 60.3 | +0.69 | 실측 | [[mmmu-pro]] 78.5549%×1.0 |
+| 멀티모달 | 60.2 | +0.68 | 실측 | [[mmmu-pro]] 78.5549%×1.0 |
 | 긴문맥 | 52.2 | +0.14 | 실측 | [[aa-lcr]] 55.3333%×1.0 |
 | 지시 따르기 | 56.2 | +0.41 | 실측 | [[ifbench]] 55.102%×1.0 |
 

@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.077
-output_speed_tps: 147.987111060502
+output_speed_tps: 148.676758131876
 context_window: 131072
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — NVIDIA Nemotron Nano 9B V2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # NVIDIA Nemotron Nano 9B V2
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(9B) · 컨텍스트 131k · 종합지능 **None**
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.23 · 혼합 $0.077/1M · 147.987111060502 t/s · TTFT 1.46867294247973s · 131k ctx`
+`입력 $0.06 · 출력 $0.23 · 혼합 $0.077/1M · 148.676758131876 t/s · TTFT 1.64984094113676s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

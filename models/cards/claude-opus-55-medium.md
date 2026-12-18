@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 48.2586075465741
 price_blended_usd_1m: 2.94
-output_speed_tps: 109.417801996081
+output_speed_tps: 108.674149625484
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,15 +17,15 @@ radar:
   coding: { s: 86.1, z: 1.52, r: 72.8, estimated: false }  # 코딩
   agentic: { s: 87.9, z: 1.43, r: 71.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 95.0, z: 1.18, r: 67.6, estimated: false }  # 멀티모달
+  multimodal: { s: 95.0, z: 1.17, r: 67.6, estimated: false }  # 멀티모달
   long_context: { s: 95.1, z: 1.15, r: 67.2, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Opus 5.5 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Claude Opus 5.5 (medium)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **48.2586
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 109.417801996081 t/s · TTFT 17.9087269846673s · 1M ctx` · 가성비 16.4
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 108.674149625484 t/s · TTFT 15.1844369385586s · 1M ctx` · 가성비 16.4
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **48.2586
 | 코딩 | 72.8 | +1.52 | 실측 | [[scicode]] 59.2593%×1.0 |
 | 에이전트 | 71.4 | +1.43 | 실측 | [[gdpval]] 1592.73 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 67.6 | +1.18 | 실측 | [[mmmu-pro]] 85.7225%×1.0 |
+| 멀티모달 | 67.6 | +1.17 | 실측 | [[mmmu-pro]] 85.7225%×1.0 |
 | 긴문맥 | 67.2 | +1.15 | 실측 | [[aa-lcr]] 84.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

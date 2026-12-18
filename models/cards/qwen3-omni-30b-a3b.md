@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.322
-output_speed_tps: 75.3469736869014
+output_speed_tps: 76.9801278429138
 context_window: 65536
 status: current
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 2.3, z: -1.31, r: 30.4, estimated: false }  # 코딩
   agentic: { s: 9.4, z: -1.33, r: 30.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 54.7, z: -0.89, r: 36.7, estimated: false }  # 멀티모달
+  multimodal: { s: 54.7, z: -0.89, r: 36.6, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 26.7, z: -0.99, r: 35.2, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Omni 30B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # Qwen3 Omni 30B A3B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(35.3B) · 컨텍스트 65k · 종합지능 **None**
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.25 · 출력 $0.97 · 혼합 $0.322/1M · 75.3469736869014 t/s · TTFT 1.29536170982056s · 65k ctx`
+`입력 $0.25 · 출력 $0.97 · 혼합 $0.322/1M · 76.9801278429138 t/s · TTFT 1.31644122150113s · 65k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Small(35.3B) · 컨텍스트 65k · 종합지능 **None**
 | 코딩 | 30.4 | -1.31 | 실측 | [[terminal-bench]] 1.51515%×0.5 |
 | 에이전트 | 30.0 | -1.33 | 실측 | [[tau2-bench]] 16.3743%×1.0, [[terminal-bench]] 1.51515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 36.7 | -0.89 | 실측 | [[mmmu-pro]] 55.4913%×1.0 |
+| 멀티모달 | 36.6 | -0.89 | 실측 | [[mmmu-pro]] 55.4913%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 35.2 | -0.99 | 실측 | [[ifbench]] 31.1565%×1.0 |
 

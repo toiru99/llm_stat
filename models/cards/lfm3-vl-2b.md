@@ -5,7 +5,7 @@ creator: Liquid AI
 license: Open
 intelligence_index: 1.70629313092144
 price_blended_usd_1m: 0.084
-output_speed_tps: 317.538674884517
+output_speed_tps: 316.65572917562
 context_window: 128000
 status: current
 size_class: Tiny
@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 43.9, z: -1.44, r: 28.5, estimated: false }  # 멀티모달
+  multimodal: { s: 43.9, z: -1.44, r: 28.4, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — LFM3-VL-2B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # LFM3-VL-2B
@@ -37,7 +37,7 @@ Liquid AI · Open · Tiny(1.9B) · 컨텍스트 128k · 종합지능 **1.7062931
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.084/1M · 317.538674884517 t/s · TTFT 0.394233851544694s · 128k ctx` · 가성비 20.3
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.084/1M · 316.65572917562 t/s · TTFT 0.414112322271025s · 128k ctx` · 가성비 20.3
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Liquid AI · Open · Tiny(1.9B) · 컨텍스트 128k · 종합지능 **1.7062931
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 28.5 | -1.44 | 실측 | [[mmmu-pro]] 47.4566%×1.0 |
+| 멀티모달 | 28.4 | -1.44 | 실측 | [[mmmu-pro]] 47.4566%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

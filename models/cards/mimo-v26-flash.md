@@ -5,7 +5,7 @@ creator: Xiaomi
 license: Open
 intelligence_index: 26.8287082454669
 price_blended_usd_1m: 0.058
-output_speed_tps: 39.9093573154934
+output_speed_tps: 39.5564381427504
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 73.0, z: 1.08, r: 66.1, estimated: false }  # 코딩
   agentic: { s: 89.2, z: 1.47, r: 72.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 78.1, z: 0.31, r: 54.7, estimated: false }  # 멀티모달
+  multimodal: { s: 78.1, z: 0.31, r: 54.6, estimated: false }  # 멀티모달
   long_context: { s: 83.8, z: 0.8, r: 62.0, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2.6-Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-17
-timestamp: 2026-12-17T00:00:00Z
+updated: 2026-12-18
+timestamp: 2026-12-18T00:00:00Z
 ---
 
 # MiMo-V2.6-Flash
@@ -37,7 +37,7 @@ Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **26.8287082454
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 39.9093573154934 t/s · TTFT 3.47076731877836s · 1M ctx` · 가성비 462.6
+`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 39.5564381427504 t/s · TTFT 3.60600307778369s · 1M ctx` · 가성비 462.6
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **26.8287082454
 | 코딩 | 66.1 | +1.08 | 실측 | [[scicode]] 51.2731%×1.0 |
 | 에이전트 | 72.1 | +1.47 | 실측 | [[gdpval]] 1620.98 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 54.7 | +0.31 | 실측 | [[mmmu-pro]] 73.0636%×1.0 |
+| 멀티모달 | 54.6 | +0.31 | 실측 | [[mmmu-pro]] 73.0636%×1.0 |
 | 긴문맥 | 62.0 | +0.8 | 실측 | [[aa-lcr]] 74.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 
