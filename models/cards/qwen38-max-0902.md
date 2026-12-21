@@ -3,9 +3,9 @@ type: Model
 title: Qwen3.8 Max (0902)
 creator: Alibaba
 license: Proprietary
-intelligence_index: 33.6861915246676
+intelligence_index: None
 price_blended_usd_1m: 1.175
-output_speed_tps: 66.8533659386745
+output_speed_tps: 63.6786394419828
 context_window: 983616
 status: past
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: 74.3, z: 1.12, r: 66.8, estimated: false }  # 코딩
   agentic: { s: 92.4, z: 1.59, r: 73.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 91.1, z: 0.97, r: 64.6, estimated: false }  # 멀티모달
+  multimodal: { s: 91.1, z: 0.97, r: 64.5, estimated: false }  # 멀티모달
   long_context: { s: 90.6, z: 1.01, r: 65.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 Max (0902)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Qwen3.8 Max (0902)
 
-Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **33.6861915246676** · ⚠️ past(구세대)
+Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 전문 지식
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 66.8533659386745 t/s · TTFT 7.03921691200003s · 983k ctx` · 가성비 28.7
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 63.6786394419828 t/s · TTFT 7.14883834003331s · 983k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **33.6861
 | 코딩 | 66.8 | +1.12 | 실측 | [[scicode]] 52.0833%×1.0 |
 | 에이전트 | 73.8 | +1.59 | 실측 | [[gdpval]] 1677.99 Elo×1.0, [[tau3-banking]] 47.8351%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 64.6 | +0.97 | 실측 | [[mmmu-pro]] 82.7746%×1.0 |
+| 멀티모달 | 64.5 | +0.97 | 실측 | [[mmmu-pro]] 82.7746%×1.0 |
 | 긴문맥 | 65.1 | +1.01 | 실측 | [[aa-lcr]] 80.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

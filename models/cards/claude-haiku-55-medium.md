@@ -3,9 +3,9 @@ type: Model
 title: Claude Haiku 5.5 (medium)
 creator: Anthropic
 license: Proprietary
-intelligence_index: 24.6013254343023
+intelligence_index: 22.1049688065803
 price_blended_usd_1m: 0.077
-output_speed_tps: 231.809221372762
+output_speed_tps: 229.728739840257
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Haiku 5.5 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Claude Haiku 5.5 (medium)
 
-Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **24.6013254343023**
+Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **22.1049688065803**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 231.809221372762 t/s · TTFT 9.91764632127898s · 1M ctx` · 가성비 319.5
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 229.728739840257 t/s · TTFT 9.6088388232206s · 1M ctx` · 가성비 287.1
 
 ## 레이더 8축 (평균=50 기준선)
 

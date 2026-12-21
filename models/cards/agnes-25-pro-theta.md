@@ -3,9 +3,9 @@ type: Model
 title: Agnes 2.5 Pro Theta
 creator: Sapiens AI
 license: Proprietary
-intelligence_index: 24.0795175738641
+intelligence_index: None
 price_blended_usd_1m: 0.057
-output_speed_tps: 136.196362156645
+output_speed_tps: 151.412369345531
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: 80.8, z: 1.34, r: 70.1, estimated: false }  # 코딩
   agentic: { s: 84.1, z: 1.29, r: 69.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 85.3, z: 0.68, r: 60.1, estimated: false }  # 멀티모달
+  multimodal: { s: 85.3, z: 0.67, r: 60.1, estimated: false }  # 멀티모달
   long_context: { s: 95.5, z: 1.16, r: 67.4, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Agnes 2.5 Pro Theta
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Agnes 2.5 Pro Theta
 
-Sapiens AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **24.0795175738641**
+Sapiens AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.3 · 혼합 $0.057/1M · 136.196362156645 t/s · TTFT 5.16719973508389s · 1M ctx` · 가성비 422.4
+`입력 $0.1 · 출력 $0.3 · 혼합 $0.057/1M · 151.412369345531 t/s · TTFT 2.68950643413146s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Sapiens AI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **24.079
 | 코딩 | 70.1 | +1.34 | 실측 | [[scicode]] 56.0185%×1.0 |
 | 에이전트 | 69.4 | +1.29 | 실측 | [[gdpval]] 1507 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 60.1 | +0.68 | 실측 | [[mmmu-pro]] 78.4393%×1.0 |
+| 멀티모달 | 60.1 | +0.67 | 실측 | [[mmmu-pro]] 78.4393%×1.0 |
 | 긴문맥 | 67.4 | +1.16 | 실측 | [[aa-lcr]] 84.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

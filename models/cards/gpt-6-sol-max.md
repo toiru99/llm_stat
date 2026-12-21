@@ -3,9 +3,9 @@ type: Model
 title: GPT-6 Sol (max)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 44.1049959799214
+intelligence_index: None
 price_blended_usd_1m: 1.54
-output_speed_tps: 120.470209284819
+output_speed_tps: 129.384082328606
 context_window: 1050000
 status: past
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Sol (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6 Sol (max)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **44.1049959799214** · ⚠️ past(구세대)
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 120.470209284819 t/s · TTFT 42.6885631900167s · 1M ctx` · 가성비 28.6
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 129.384082328606 t/s · TTFT 28.4734861355167s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

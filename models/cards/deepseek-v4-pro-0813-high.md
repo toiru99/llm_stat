@@ -3,9 +3,9 @@ type: Model
 title: DeepSeek V4 Pro 0813 (high)
 creator: DeepSeek
 license: Open
-intelligence_index: 20.799409628237
+intelligence_index: None
 price_blended_usd_1m: 0.6908
-output_speed_tps: 87.7679602385365
+output_speed_tps: 95.4767925326004
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro 0813 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # DeepSeek V4 Pro 0813 (high)
 
-DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **20.799409628237**
+DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 87.7679602385365 t/s · TTFT 2.49308840197504s · 1M ctx` · 가성비 30.1
+`입력 $1.32 · 출력 $3.96 · 혼합 $0.6908/1M · 95.4767925326004 t/s · TTFT 2.61274878887159s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

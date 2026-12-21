@@ -3,9 +3,9 @@ type: Model
 title: MiniMax-M3.1-Flash
 creator: MiniMax
 license: Open
-intelligence_index: 29.0595214290458
+intelligence_index: None
 price_blended_usd_1m: 0.1005
-output_speed_tps: 134.063152356754
+output_speed_tps: 153.038651634848
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M3.1-Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # MiniMax-M3.1-Flash
 
-MiniMax · Open · Large(428B) · 컨텍스트 1M · 종합지능 **29.0595214290458**
+MiniMax · Open · Large(428B) · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 에이전트
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.6 · 혼합 $0.1005/1M · 134.063152356754 t/s · TTFT 1.59033724594983s · 1M ctx` · 가성비 289.1
+`입력 $0.15 · 출력 $0.6 · 혼합 $0.1005/1M · 153.038651634848 t/s · TTFT 1.56194216828725s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

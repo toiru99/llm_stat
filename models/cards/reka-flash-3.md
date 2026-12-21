@@ -5,7 +5,7 @@ creator: Reka AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.11
-output_speed_tps: 146.685130556054
+output_speed_tps: 145.861702314049
 context_window: 128000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Reka Flash 3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Reka Flash 3
@@ -37,7 +37,7 @@ Reka AI · Open · Small(21B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.2 · 혼합 $0.11/1M · 146.685130556054 t/s · TTFT 0.960994646239829s · 128k ctx`
+`입력 $0.1 · 출력 $0.2 · 혼합 $0.11/1M · 145.861702314049 t/s · TTFT 0.848990678077821s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

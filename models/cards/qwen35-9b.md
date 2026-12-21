@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1415
-output_speed_tps: 76.41869300146645
+output_speed_tps: 82.42826050812886
 context_window: 262144
 status: current
 size_class: Small
@@ -17,15 +17,15 @@ radar:
   coding: { s: 37.0, z: -0.14, r: 48.0, estimated: false }  # 코딩
   agentic: { s: 43.6, z: -0.13, r: 48.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 73.0, z: 0.05, r: 50.7, estimated: false }  # 멀티모달
+  multimodal: { s: 73.0, z: 0.04, r: 50.7, estimated: false }  # 멀티모달
   long_context: { s: 78.9, z: 0.65, r: 59.8, estimated: false }  # 긴문맥
   instruction: { s: 76.7, z: 1.09, r: 66.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.5 9B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Qwen3.5 9B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(9.7B) · 컨텍스트 262k · 종합지능 **None**
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.135 · 출력 $0.2 · 혼합 $0.1415/1M · 76.41869300146645 t/s · TTFT 2.47507013997673s · 262k ctx`
+`입력 $0.135 · 출력 $0.2 · 혼합 $0.1415/1M · 82.42826050812886 t/s · TTFT 2.42638123070325s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Small(9.7B) · 컨텍스트 262k · 종합지능 **None**
 | 코딩 | 48.0 | -0.14 | 실측 | [[scicode]] 29.5139%×1.0, [[terminal-bench]] 24.2424%×0.5 |
 | 에이전트 | 48.0 | -0.13 | 실측 | [[gdpval]] 429.06 Elo×1.0, [[tau2-bench]] 86.8421%×1.0, [[tau3-banking]] 7.01031%×1.0, [[terminal-bench]] 24.2424%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 50.7 | +0.05 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
+| 멀티모달 | 50.7 | +0.04 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
 | 긴문맥 | 59.8 | +0.65 | 실측 | [[aa-lcr]] 70%×1.0 |
 | 지시 따르기 | 66.4 | +1.09 | 실측 | [[ifbench]] 66.7347%×1.0 |
 

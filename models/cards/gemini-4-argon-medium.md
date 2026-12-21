@@ -3,9 +3,9 @@ type: Model
 title: Gemini 4 Argon (medium)
 creator: Google
 license: Proprietary
-intelligence_index: 47.7050699299147
+intelligence_index: None
 price_blended_usd_1m: 2.94
-output_speed_tps: 86.2938806730605
+output_speed_tps: 90.3610185332797
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: 85.5, z: 1.5, r: 72.5, estimated: false }  # 코딩
   agentic: { s: 87.4, z: 1.41, r: 71.1, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 98.5, z: 1.35, r: 70.3, estimated: false }  # 멀티모달
+  multimodal: { s: 98.5, z: 1.35, r: 70.2, estimated: false }  # 멀티모달
   long_context: { s: 88.3, z: 0.94, r: 64.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Argon (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Gemini 4 Argon (medium)
 
-Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **47.7050699299147**
+Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 86.2938806730605 t/s · TTFT 19.7065927041121s · 1M ctx` · 가성비 16.2
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 90.3610185332797 t/s · TTFT 25.2723228587007s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **47.7050699
 | 코딩 | 72.5 | +1.5 | 실측 | [[scicode]] 58.912%×1.0 |
 | 에이전트 | 71.1 | +1.41 | 실측 | [[gdpval]] 1580.14 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 70.3 | +1.35 | 실측 | [[mmmu-pro]] 88.3237%×1.0 |
+| 멀티모달 | 70.2 | +1.35 | 실측 | [[mmmu-pro]] 88.3237%×1.0 |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

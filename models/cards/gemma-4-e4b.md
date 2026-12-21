@@ -3,7 +3,7 @@ type: Model
 title: Gemma 4 E4B
 creator: Google
 license: Open
-intelligence_index: 4.78077714822335
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 128000
@@ -17,20 +17,20 @@ radar:
   coding: { s: 23.4, z: -0.6, r: 41.1, estimated: false }  # 코딩
   agentic: { s: 16.7, z: -1.08, r: 33.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 49.2, z: -1.17, r: 32.4, estimated: false }  # 멀티모달
+  multimodal: { s: 49.2, z: -1.18, r: 32.3, estimated: false }  # 멀티모달
   long_context: { s: 36.1, z: -0.66, r: 40.1, estimated: false }  # 긴문맥
   instruction: { s: 45.1, z: -0.22, r: 46.6, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 E4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Gemma 4 E4B
 
-Google · Open · Small(8B) · 컨텍스트 128k · 종합지능 **4.78077714822335**
+Google · Open · Small(8B) · 컨텍스트 128k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 코딩
@@ -48,7 +48,7 @@ Google · Open · Small(8B) · 컨텍스트 128k · 종합지능 **4.78077714822
 | 코딩 | 41.1 | -0.6 | 실측 | [[scicode]] 24.4213%×1.0, [[terminal-bench]] 8.33333%×0.5 |
 | 에이전트 | 33.8 | -1.08 | 실측 | [[gdpval]] -26.89 Elo×1.0, [[tau2-bench]] 20.7602%×1.0, [[terminal-bench]] 8.33333%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 32.4 | -1.17 | 실측 | [[mmmu-pro]] 51.3873%×1.0 |
+| 멀티모달 | 32.3 | -1.18 | 실측 | [[mmmu-pro]] 51.3873%×1.0 |
 | 긴문맥 | 40.1 | -0.66 | 실측 | [[aa-lcr]] 32%×1.0 |
 | 지시 따르기 | 46.6 | -0.22 | 실측 | [[ifbench]] 44.2177%×1.0 |
 

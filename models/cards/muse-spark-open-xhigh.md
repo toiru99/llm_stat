@@ -3,9 +3,9 @@ type: Model
 title: Muse Spark Open (xhigh)
 creator: Meta
 license: Open
-intelligence_index: 24.8815868992913
+intelligence_index: None
 price_blended_usd_1m: 0.78
-output_speed_tps: 166.021913129484
+output_speed_tps: 191.599547306401
 context_window: 1048576
 status: current
 size_class: Large
@@ -17,27 +17,27 @@ radar:
   coding: { s: 84.8, z: 1.47, r: 72.1, estimated: false }  # 코딩
   agentic: { s: 79.5, z: 1.13, r: 67.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 88.6, z: 0.84, r: 62.7, estimated: false }  # 멀티모달
+  multimodal: { s: 88.6, z: 0.84, r: 62.6, estimated: false }  # 멀티모달
   long_context: { s: 88.3, z: 0.94, r: 64.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Spark Open (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Muse Spark Open (xhigh)
 
-Meta · Open · Large(816B) · 컨텍스트 1M · 종합지능 **24.8815868992913**
+Meta · Open · Large(816B) · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 코딩
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 166.021913129484 t/s · TTFT 0.97963233889085s · 1M ctx` · 가성비 31.9
+`입력 $1.25 · 출력 $4.25 · 혼합 $0.78/1M · 191.599547306401 t/s · TTFT 0.970035478307747s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Meta · Open · Large(816B) · 컨텍스트 1M · 종합지능 **24.881586899291
 | 코딩 | 72.1 | +1.47 | 실측 | [[scicode]] 58.4491%×1.0 |
 | 에이전트 | 67.0 | +1.13 | 실측 | [[gdpval]] 1401.12 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 62.7 | +0.84 | 실측 | [[mmmu-pro]] 80.9249%×1.0 |
+| 멀티모달 | 62.6 | +0.84 | 실측 | [[mmmu-pro]] 80.9249%×1.0 |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

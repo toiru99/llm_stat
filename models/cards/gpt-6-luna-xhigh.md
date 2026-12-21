@@ -3,9 +3,9 @@ type: Model
 title: GPT-6 Luna (xhigh)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 23.4508728089378
+intelligence_index: 20.5705904258077
 price_blended_usd_1m: 0.077
-output_speed_tps: 127.980012918298
+output_speed_tps: 129.605544843343
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Luna (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6 Luna (xhigh)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **23.4508728089378**
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **20.5705904258077**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 127.980012918298 t/s · TTFT 17.5666686435729s · 1M ctx` · 가성비 304.6
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 129.605544843343 t/s · TTFT 15.8038913184242s · 1M ctx` · 가성비 267.2
 
 ## 레이더 8축 (평균=50 기준선)
 

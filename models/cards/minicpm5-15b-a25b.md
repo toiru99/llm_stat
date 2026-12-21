@@ -3,9 +3,9 @@ type: Model
 title: MiniCPM5-15B-A2.5B
 creator: OpenBMB
 license: Open
-intelligence_index: 10.8546812447609
+intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 100.023736296189
+output_speed_tps: 72.9706204679607
 context_window: 524288
 status: current
 size_class: Small
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniCPM5-15B-A2.5B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # MiniCPM5-15B-A2.5B
 
-OpenBMB · Open · Small(15B) · 컨텍스트 524k · 종합지능 **10.8546812447609**
+OpenBMB · Open · Small(15B) · 컨텍스트 524k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 100.023736296189 t/s · TTFT 4.48338244959023s · 524k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 72.9706204679607 t/s · TTFT 13.4678269073465s · 524k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

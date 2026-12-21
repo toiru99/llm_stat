@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.2298
-output_speed_tps: 210.798145937447
+output_speed_tps: 219.026181998278
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: 70.3, z: 0.99, r: 64.8, estimated: false }  # 코딩
   agentic: { s: 83.1, z: 1.26, r: 68.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 80.4, z: 0.43, r: 56.4, estimated: false }  # 멀티모달
+  multimodal: { s: 80.4, z: 0.42, r: 56.4, estimated: false }  # 멀티모달
   long_context: { s: 91.7, z: 1.04, r: 65.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Flash Vision (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # DeepSeek V4 Flash Vision (max)
@@ -37,7 +37,7 @@ DeepSeek · Proprietary · Large · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.44 · 출력 $1.32 · 혼합 $0.2298/1M · 210.798145937447 t/s · TTFT 2.00464140749859s · 1M ctx`
+`입력 $0.44 · 출력 $1.32 · 혼합 $0.2298/1M · 219.026181998278 t/s · TTFT 1.93709209085602s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ DeepSeek · Proprietary · Large · 컨텍스트 1M · 종합지능 **None**
 | 코딩 | 64.8 | +0.99 | 실측 | [[scicode]] 49.6528%×1.0 |
 | 에이전트 | 68.9 | +1.26 | 실측 | [[gdpval]] 1558.76 Elo×1.0, [[tau3-banking]] 41.0309%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 56.4 | +0.43 | 실측 | [[mmmu-pro]] 74.7977%×1.0 |
+| 멀티모달 | 56.4 | +0.42 | 실측 | [[mmmu-pro]] 74.7977%×1.0 |
 | 긴문맥 | 65.6 | +1.04 | 실측 | [[aa-lcr]] 81.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

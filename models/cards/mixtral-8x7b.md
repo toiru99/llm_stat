@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.475
-output_speed_tps: 55.637328046824
+output_speed_tps: 68.6078938315276
 context_window: 32768
 status: past
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mixtral 8x7B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Mixtral 8x7B
@@ -37,7 +37,7 @@ Mistral · Open · Medium(46.7B) · 컨텍스트 32k · 종합지능 **None** ·
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.45 · 출력 $0.7 · 혼합 $0.475/1M · 55.637328046824 t/s · TTFT 0.746374230100021s · 32k ctx`
+`입력 $0.45 · 출력 $0.7 · 혼합 $0.475/1M · 68.6078938315276 t/s · TTFT 0.62310282513328s · 32k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

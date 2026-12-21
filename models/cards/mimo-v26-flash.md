@@ -3,9 +3,9 @@ type: Model
 title: MiMo-V2.6-Flash
 creator: Xiaomi
 license: Open
-intelligence_index: 26.8287082454669
+intelligence_index: None
 price_blended_usd_1m: 0.058
-output_speed_tps: 39.5564381427504
+output_speed_tps: 40.3010165081233
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2.6-Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # MiMo-V2.6-Flash
 
-Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **26.8287082454669**
+Xiaomi · Open · Large(309B) · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 코딩
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 39.5564381427504 t/s · TTFT 3.60600307778369s · 1M ctx` · 가성비 462.6
+`입력 $0.14 · 출력 $0.28 · 혼합 $0.058/1M · 40.3010165081233 t/s · TTFT 3.54042849194799s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

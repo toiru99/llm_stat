@@ -3,9 +3,9 @@ type: Model
 title: GPT-6.1 Terra (xhigh)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 45.250051789066
+intelligence_index: 41.0686596540158
 price_blended_usd_1m: 0.735
-output_speed_tps: 50.4647770438715
+output_speed_tps: 58.2747277431811
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.1 Terra (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6.1 Terra (xhigh)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **45.250051789066**
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **41.0686596540158**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $1.0 · 출력 $5.0 · 혼합 $0.735/1M · 50.4647770438715 t/s · TTFT 51.3621827976159s · 1M ctx` · 가성비 61.6
+`입력 $1.0 · 출력 $5.0 · 혼합 $0.735/1M · 58.2747277431811 t/s · TTFT 37.8087551098474s · 1M ctx` · 가성비 55.9
 
 ## 레이더 8축 (평균=50 기준선)
 

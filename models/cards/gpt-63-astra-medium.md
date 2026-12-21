@@ -3,9 +3,9 @@ type: Model
 title: GPT-6.3 Astra (medium)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 57.2415063948594
+intelligence_index: 53.6787721354343
 price_blended_usd_1m: 5.88
-output_speed_tps: 57.607611994302
+output_speed_tps: 57.5880237385518
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.3 Astra (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6.3 Astra (medium)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **57.2415063948594**
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **53.6787721354343**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 57.607611994302 t/s · TTFT 3.17156833449898s · 1M ctx` · 가성비 9.7
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 57.5880237385518 t/s · TTFT 3.15147760334015s · 1M ctx` · 가성비 9.1
 
 ## 레이더 8축 (평균=50 기준선)
 

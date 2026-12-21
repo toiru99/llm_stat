@@ -3,9 +3,9 @@ type: Model
 title: Mistral Large 4 Preview
 creator: Mistral
 license: Proprietary
-intelligence_index: 25.2354413871549
+intelligence_index: None
 price_blended_usd_1m: 0.399
-output_speed_tps: 109.262053367997
+output_speed_tps: 117.165474172268
 context_window: 524288
 status: past
 size_class: Large
@@ -17,27 +17,27 @@ radar:
   coding: { s: 77.7, z: 1.24, r: 68.5, estimated: false }  # 코딩
   agentic: { s: 80.9, z: 1.18, r: 67.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 82.6, z: 0.54, r: 58.1, estimated: false }  # 멀티모달
+  multimodal: { s: 82.6, z: 0.53, r: 58.0, estimated: false }  # 멀티모달
   long_context: { s: 91.7, z: 1.04, r: 65.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 4 Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Mistral Large 4 Preview
 
-Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **25.2354413871549** · ⚠️ past(구세대)
+Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 109.262053367997 t/s · TTFT 2.89775840639999s · 524k ctx` · 가성비 63.2
+`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 117.165474172268 t/s · TTFT 1.84998889719254s · 524k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **25.235441
 | 코딩 | 68.5 | +1.24 | 실측 | [[scicode]] 54.1667%×1.0 |
 | 에이전트 | 67.7 | +1.18 | 실측 | [[gdpval]] 1434.02 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 58.1 | +0.54 | 실측 | [[mmmu-pro]] 76.4162%×1.0 |
+| 멀티모달 | 58.0 | +0.53 | 실측 | [[mmmu-pro]] 76.4162%×1.0 |
 | 긴문맥 | 65.6 | +1.04 | 실측 | [[aa-lcr]] 81.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

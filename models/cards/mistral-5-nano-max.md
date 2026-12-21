@@ -3,9 +3,9 @@ type: Model
 title: Mistral 5 Nano (max)
 creator: Mistral
 license: Open
-intelligence_index: 35.6428770910356
+intelligence_index: 33.2797757887012
 price_blended_usd_1m: 0.0597
-output_speed_tps: 363.35380156636
+output_speed_tps: 318.018702442983
 context_window: 1000000
 status: current
 size_class: Medium
@@ -17,27 +17,27 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 85.3, z: 0.68, r: 60.1, estimated: false }  # 멀티모달
+  multimodal: { s: 85.3, z: 0.67, r: 60.1, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral 5 Nano (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Mistral 5 Nano (max)
 
-Mistral · Open · Medium(95B) · 컨텍스트 1M · 종합지능 **35.6428770910356**
+Mistral · Open · Medium(95B) · 컨텍스트 1M · 종합지능 **33.2797757887012**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.105 · 출력 $0.3 · 혼합 $0.0597/1M · 363.35380156636 t/s · TTFT 1.06545886207846s · 1M ctx` · 가성비 597.0
+`입력 $0.105 · 출력 $0.3 · 혼합 $0.0597/1M · 318.018702442983 t/s · TTFT 1.03564821718174s · 1M ctx` · 가성비 557.5
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Mistral · Open · Medium(95B) · 컨텍스트 1M · 종합지능 **35.642877091
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 60.1 | +0.68 | 실측 | [[mmmu-pro]] 78.4393%×1.0 |
+| 멀티모달 | 60.1 | +0.67 | 실측 | [[mmmu-pro]] 78.4393%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

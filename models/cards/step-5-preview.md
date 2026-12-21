@@ -3,9 +3,9 @@ type: Model
 title: Step 5 Preview
 creator: StepFun
 license: Open
-intelligence_index: 28.5161663448339
+intelligence_index: None
 price_blended_usd_1m: 0.54
-output_speed_tps: 110.471480257842
+output_speed_tps: 151.550689760674
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Step 5 Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Step 5 Preview
 
-StepFun · Open · Large(600B) · 컨텍스트 1M · 종합지능 **28.5161663448339** · ⚠️ past(구세대)
+StepFun · Open · Large(600B) · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 코딩, 에이전트
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 110.471480257842 t/s · TTFT 5.3911496041168s · 1M ctx` · 가성비 52.8
+`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 151.550689760674 t/s · TTFT 0.762147413983393s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

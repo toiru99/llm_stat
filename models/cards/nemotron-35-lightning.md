@@ -3,9 +3,9 @@ type: Model
 title: Nemotron 3.5 Lightning
 creator: NVIDIA
 license: Open
-intelligence_index: 5.5346663903388
+intelligence_index: None
 price_blended_usd_1m: 0.0565
-output_speed_tps: 319.4226956193775
+output_speed_tps: 314.5699020694525
 context_window: 1000000
 status: current
 size_class: Small
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3.5 Lightning
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Nemotron 3.5 Lightning
 
-NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **5.5346663903388**
+NVIDIA · Open · Small(31.6B) · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 긴문맥, 전문 지식
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.2 · 혼합 $0.0565/1M · 319.4226956193775 t/s · TTFT 0.7933768265581885s · 1M ctx` · 가성비 98.0
+`입력 $0.06 · 출력 $0.2 · 혼합 $0.0565/1M · 314.5699020694525 t/s · TTFT 0.791996687040569s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

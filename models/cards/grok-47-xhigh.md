@@ -3,9 +3,9 @@ type: Model
 title: Grok 4.7 (xhigh)
 creator: SpaceXAI
 license: Proprietary
-intelligence_index: 35.3663261006589
+intelligence_index: 34.0058304066585
 price_blended_usd_1m: 1.35
-output_speed_tps: 97.3348894490281
+output_speed_tps: 79.9626269952028
 context_window: 500000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Grok 4.7 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Grok 4.7 (xhigh)
 
-SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **35.3663261006589**
+SpaceXAI · Proprietary · Unknown · 컨텍스트 500k · 종합지능 **34.0058304066585**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 코딩
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 97.3348894490281 t/s · TTFT 57.7472720716832s · 500k ctx` · 가성비 26.2
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.35/1M · 79.9626269952028 t/s · TTFT 53.8145087337342s · 500k ctx` · 가성비 25.2
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -3,9 +3,9 @@ type: Model
 title: Command A+
 creator: Cohere
 license: Open
-intelligence_index: 6.24120025576958
+intelligence_index: 5.90826133642644
 price_blended_usd_1m: 0
-output_speed_tps: 162.017644565929
+output_speed_tps: 182.905222390781
 context_window: 192000
 status: current
 size_class: Large
@@ -17,27 +17,27 @@ radar:
   coding: { s: 47.3, z: 0.21, r: 53.2, estimated: false }  # 코딩
   agentic: { s: 42.9, z: -0.16, r: 47.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 65.0, z: -0.36, r: 44.5, estimated: false }  # 멀티모달
+  multimodal: { s: 65.0, z: -0.37, r: 44.5, estimated: false }  # 멀티모달
   long_context: { s: 59.4, z: 0.05, r: 50.8, estimated: false }  # 긴문맥
   instruction: { s: 86.8, z: 1.51, r: 72.7, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Command A+
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Command A+
 
-Cohere · Open · Large(218B) · 컨텍스트 192k · 종합지능 **6.24120025576958**
+Cohere · Open · Large(218B) · 컨텍스트 192k · 종합지능 **5.90826133642644**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 코딩
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 162.017644565929 t/s · TTFT 0.936373924201909s · 192k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 182.905222390781 t/s · TTFT 0.95834960530852s · 192k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Cohere · Open · Large(218B) · 컨텍스트 192k · 종합지능 **6.241200255
 | 코딩 | 53.2 | +0.21 | 실측 | [[scicode]] 38.5417%×1.0, [[terminal-bench]] 25%×0.5 |
 | 에이전트 | 47.6 | -0.16 | 실측 | [[gdpval]] 524.34 Elo×1.0, [[tau2-bench]] 80.7018%×1.0, [[tau3-banking]] 5.97938%×1.0, [[terminal-bench]] 25%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 44.5 | -0.36 | 실측 | [[mmmu-pro]] 63.237%×1.0 |
+| 멀티모달 | 44.5 | -0.37 | 실측 | [[mmmu-pro]] 63.237%×1.0 |
 | 긴문맥 | 50.8 | +0.05 | 실측 | [[aa-lcr]] 52.6667%×1.0 |
 | 지시 따르기 | 72.7 | +1.51 | 실측 | [[ifbench]] 73.9456%×1.0 |
 

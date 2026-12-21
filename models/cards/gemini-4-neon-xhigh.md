@@ -3,9 +3,9 @@ type: Model
 title: Gemini 4 Neon (xhigh)
 creator: Google
 license: Proprietary
-intelligence_index: 61.5497642907825
+intelligence_index: 59.1047350754494
 price_blended_usd_1m: 2.205
-output_speed_tps: 121.9278739628
+output_speed_tps: 131.445329402388
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Neon (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Gemini 4 Neon (xhigh)
 
-Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.5497642907825**
+Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **59.1047350754494**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $3.0 · 출력 $15.0 · 혼합 $2.205/1M · 121.9278739628 t/s · TTFT 51.7498719807967s · 1M ctx` · 가성비 27.9
+`입력 $3.0 · 출력 $15.0 · 혼합 $2.205/1M · 131.445329402388 t/s · TTFT 55.0032935718327s · 1M ctx` · 가성비 26.8
 
 ## 레이더 8축 (평균=50 기준선)
 

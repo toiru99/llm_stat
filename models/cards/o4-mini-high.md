@@ -17,15 +17,15 @@ radar:
   coding: { s: 23.0, z: -0.61, r: 40.9, estimated: false }  # 코딩
   agentic: { s: 39.5, z: -0.27, r: 45.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 73.0, z: 0.05, r: 50.7, estimated: false }  # 멀티모달
+  multimodal: { s: 73.0, z: 0.04, r: 50.7, estimated: false }  # 멀티모달
   long_context: { s: 68.8, z: 0.34, r: 55.1, estimated: false }  # 긴문맥
   instruction: { s: 79.5, z: 1.21, r: 68.1, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — o4-mini (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # o4-mini (high)
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None** �
 | 코딩 | 40.9 | -0.61 | 실측 | [[terminal-bench]] 15.1515%×0.5 |
 | 에이전트 | 45.9 | -0.27 | 실측 | [[tau2-bench]] 55.5556%×1.0, [[terminal-bench]] 15.1515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 50.7 | +0.05 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
+| 멀티모달 | 50.7 | +0.04 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
 | 긴문맥 | 55.1 | +0.34 | 실측 | [[aa-lcr]] 61%×1.0 |
 | 지시 따르기 | 68.1 | +1.21 | 실측 | [[ifbench]] 68.7075%×1.0 |
 

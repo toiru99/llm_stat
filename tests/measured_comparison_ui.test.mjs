@@ -24,11 +24,18 @@ test('기본 레이더의 실제 좌표와 Elo 별도 표기가 원본 평가 �
   assert.ok(Math.abs(y-(195-154*value))<0.00001);
   assert.ok((await page.locator('.elo-band').innerText()).includes(new Intl.NumberFormat('ko-KR',{maximumFractionDigits:2}).format(elo)+' Elo'));
   assert.equal(await page.locator('.score-detail').first().locator('tbody tr').count(),10);
-  assert.ok(await page.locator('.score-detail').last().locator('tbody tr').count()>10);
+  const index = await page.locator('.score-detail').first().textContent();
+  assert.match(index, /AutomationBench-AA v1\.5/);
+  assert.match(index, /GDP\.pdf v1\.1/);
+  assert.match(index, /FrontierPhysics/);
+  assert.doesNotMatch(index, /CritPt/);
+  const extra = page.locator('.score-detail').last();
+  assert.ok(await extra.locator('tbody tr').count()>10);
+  assert.match(await extra.textContent(), /CritPt v2 Hard/);
 });
 test('실측 0을 그리되 결측·추정 축을 평균으로 연결하지 않는다',async()=>{
   const result=await page.evaluate(()=>{
-    const fixture={name:'부분 측정',slug:'fixture',aa:{scores:{'gdp-pdf':0,'critpt-v2-hard':0.25}},
+    const fixture={name:'부분 측정',slug:'fixture',aa:{scores:{'gdp-pdf':0,'frontierphysics':0.25,'critpt-v2-hard':0.65}},
       radar:{coding:{measured:true,r:75,estimated:true},reasoning:{measured:true,r:78,estimated:false}}};
     const inspect=mode=>{
       state.radarMode=mode;
@@ -38,7 +45,7 @@ test('실측 0을 그리되 결측·추정 축을 평균으로 연결하지 않�
     };
     const result=[inspect('current'),inspect('legacy')];state.radarMode='current';return result;
   });
-  assert.deepEqual(result,[{axes:['gdp-pdf','critpt-v2-hard'],lines:0},{axes:['reasoning'],lines:0}]);
+  assert.deepEqual(result,[{axes:['gdp-pdf','frontierphysics'],lines:0},{axes:['reasoning'],lines:0}]);
 });
 test('크기별 차트·순위표는 필터, 선택, 파라미터 기준, 빈 결과에 함께 반응',async()=>{
   await page.getByRole('button',{name:'모델 크기별 성능'}).click();

@@ -30,7 +30,7 @@ function explorerHTML(){
 const extraNames = {
   'aa-3d':'AA-3D','aa-analyst-agent':'AA-AnalystAgent','aime-2025':'AIME 2025',
   'apex-agents-aa':'APEX-Agents-AA','artificial-analysis-long-context-reasoning':'AA-LCR',
-  'code2video-aa':'Code2Video-AA','critpt':'CritPt','enterprise-ops-gym-aa':'EnterpriseOps-Gym-AA',
+  'code2video-aa':'Code2Video-AA','critpt':'CritPt','critpt-v2-hard':'CritPt v2 Hard','enterprise-ops-gym-aa':'EnterpriseOps-Gym-AA',
   'frontiercode':'FrontierCode','gdpval-aa-normalized':'GDPval-AA','gpqa-diamond':'GPQA Diamond',
   'harvey-lab-aa':'Harvey LAB-AA','healthbench':'HealthBench','healthbench-professional':'HealthBench Professional',
   'humanitys-last-exam':"Humanity’s Last Exam",'ifbench':'IFBench','itbench-aa':'ITBench-AA',

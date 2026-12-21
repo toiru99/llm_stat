@@ -3,9 +3,9 @@ type: Model
 title: Kimi K3.1 Pro
 creator: Kimi
 license: Open
-intelligence_index: 46.553633775429
+intelligence_index: 43.0565261944611
 price_blended_usd_1m: 1.54
-output_speed_tps: 35.7305118735525
+output_speed_tps: 36.729628315846
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,27 +17,27 @@ radar:
   coding: { s: 88.6, z: 1.6, r: 74.0, estimated: false }  # 코딩
   agentic: { s: 99.7, z: 1.84, r: 77.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 92.5, z: 1.05, r: 65.7, estimated: false }  # 멀티모달
+  multimodal: { s: 92.5, z: 1.04, r: 65.7, estimated: false }  # 멀티모달
   long_context: { s: 97.4, z: 1.21, r: 68.2, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K3.1 Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Kimi K3.1 Pro
 
-Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **46.553633775429**
+Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **43.0565261944611**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 추론
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 35.7305118735525 t/s · TTFT 4.0272021906182s · 1M ctx` · 가성비 30.2
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 36.729628315846 t/s · TTFT 3.57844090777979s · 1M ctx` · 가성비 28.0
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **46.55363377542
 | 코딩 | 74.0 | +1.6 | 실측 | [[scicode]] 60.7639%×1.0 |
 | 에이전트 | 77.6 | +1.84 | 실측 | [[gdpval]] 1859.96 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 65.7 | +1.05 | 실측 | [[mmmu-pro]] 83.8728%×1.0 |
+| 멀티모달 | 65.7 | +1.04 | 실측 | [[mmmu-pro]] 83.8728%×1.0 |
 | 긴문맥 | 68.2 | +1.21 | 실측 | [[aa-lcr]] 86.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -3,9 +3,9 @@ type: Model
 title: gpt-oss-120b (high)
 creator: OpenAI
 license: Open
-intelligence_index: 3.81981165137417
+intelligence_index: None
 price_blended_usd_1m: 0.195
-output_speed_tps: 255.173734179814
+output_speed_tps: 243.888955847873
 context_window: 131072
 status: current
 size_class: Medium
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — gpt-oss-120b (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # gpt-oss-120b (high)
 
-OpenAI · Open · Medium(117B) · 컨텍스트 131k · 종합지능 **3.81981165137417**
+OpenAI · Open · Medium(117B) · 컨텍스트 131k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 전문 지식
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.6 · 혼합 $0.195/1M · 255.173734179814 t/s · TTFT 1.08636639011453s · 131k ctx` · 가성비 19.6
+`입력 $0.15 · 출력 $0.6 · 혼합 $0.195/1M · 243.888955847873 t/s · TTFT 1.06947786183154s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

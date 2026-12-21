@@ -3,9 +3,9 @@ type: Model
 title: GPT-6.3 Astra (high)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 61.0519718589323
+intelligence_index: 57.6399601431962
 price_blended_usd_1m: 5.88
-output_speed_tps: 59.6157804041969
+output_speed_tps: 57.7256425778727
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 96.9, z: 1.27, r: 69.1, estimated: false }  # 멀티모달
+  multimodal: { s: 96.9, z: 1.27, r: 69.0, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.3 Astra (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6.3 Astra (high)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.0519718589323**
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **57.6399601431962**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 59.6157804041969 t/s · TTFT 12.2619110173352s · 1M ctx` · 가성비 10.4
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 57.7256425778727 t/s · TTFT 13.2642269525304s · 1M ctx` · 가성비 9.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.0519718
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 69.1 | +1.27 | 실측 | [[mmmu-pro]] 87.1676%×1.0 |
+| 멀티모달 | 69.0 | +1.27 | 실측 | [[mmmu-pro]] 87.1676%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

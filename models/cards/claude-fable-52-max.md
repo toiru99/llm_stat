@@ -3,9 +3,9 @@ type: Model
 title: Claude Fable 5.2 (max)
 creator: Anthropic
 license: Proprietary
-intelligence_index: 64.7656159586463
+intelligence_index: 61.6210085199667
 price_blended_usd_1m: 5.74
-output_speed_tps: 108.636401731107
+output_speed_tps: 109.950497682261
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5.2 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Claude Fable 5.2 (max)
 
-Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **64.7656159586463**
+Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **61.6210085199667**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 전문 지식
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 108.636401731107 t/s · TTFT 262.412215495855s · 1M ctx` · 가성비 11.3
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.74/1M · 109.950497682261 t/s · TTFT 236.943417540765s · 1M ctx` · 가성비 10.7
 
 ## 레이더 8축 (평균=50 기준선)
 

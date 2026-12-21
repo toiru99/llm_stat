@@ -3,9 +3,9 @@ type: Model
 title: Inkling 2 Small
 creator: Thinking Machines
 license: Open
-intelligence_index: 30.6791832004009
+intelligence_index: 27.7608015824852
 price_blended_usd_1m: 0.181
-output_speed_tps: 137.533973278987
+output_speed_tps: 145.697934863391
 context_window: 1024000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling 2 Small
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Inkling 2 Small
 
-Thinking Machines · Open · Large(594B) · 컨텍스트 1M · 종합지능 **30.6791832004009**
+Thinking Machines · Open · Large(594B) · 컨텍스트 1M · 종합지능 **27.7608015824852**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 추론
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.0 · 혼합 $0.181/1M · 137.533973278987 t/s · TTFT 0.862091948790938s · 1M ctx` · 가성비 169.5
+`입력 $0.3 · 출력 $1.0 · 혼합 $0.181/1M · 145.697934863391 t/s · TTFT 0.795748887473684s · 1M ctx` · 가성비 153.4
 
 ## 레이더 8축 (평균=50 기준선)
 

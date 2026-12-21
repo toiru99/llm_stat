@@ -3,9 +3,9 @@ type: Model
 title: MiniMax-M4 (xhigh)
 creator: MiniMax
 license: Proprietary
-intelligence_index: 41.6475681310416
+intelligence_index: None
 price_blended_usd_1m: 0.505
-output_speed_tps: 76.7716797012025
+output_speed_tps: 82.5427522757647
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M4 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # MiniMax-M4 (xhigh)
 
-MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **41.6475681310416**
+MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 76.7716797012025 t/s · TTFT 1.41036270647992s · 1M ctx` · 가성비 82.5
+`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 82.5427522757647 t/s · TTFT 1.37380778231336s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

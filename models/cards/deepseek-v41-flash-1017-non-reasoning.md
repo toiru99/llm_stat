@@ -3,9 +3,9 @@ type: Model
 title: DeepSeek V4.1 Flash 1017 (non-reasoning)
 creator: DeepSeek
 license: Open
-intelligence_index: 18.5131594039446
+intelligence_index: None
 price_blended_usd_1m: 0.1842
-output_speed_tps: 219.287760248224
+output_speed_tps: 171.577310928288
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4.1 Flash 1017 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # DeepSeek V4.1 Flash 1017 (non-reasoning)
 
-DeepSeek · Open · Large(552B) · 컨텍스트 1M · 종합지능 **18.5131594039446** · ⚠️ past(구세대)
+DeepSeek · Open · Large(552B) · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 코딩
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.1842/1M · 219.287760248224 t/s · TTFT 0.794052200297587s · 1M ctx` · 가성비 100.5
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.1842/1M · 171.577310928288 t/s · TTFT 0.865846615666669s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

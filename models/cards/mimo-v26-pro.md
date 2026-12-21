@@ -3,9 +3,9 @@ type: Model
 title: MiMo-V2.6-Pro
 creator: Xiaomi
 license: Open
-intelligence_index: 29.9402883598371
+intelligence_index: 27.4263502861891
 price_blended_usd_1m: 0.1765
-output_speed_tps: 47.6913349141838
+output_speed_tps: 51.162712193831
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — MiMo-V2.6-Pro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # MiMo-V2.6-Pro
 
-Xiaomi · Open · Large(1000B) · 컨텍스트 1M · 종합지능 **29.9402883598371**
+Xiaomi · Open · Large(1000B) · 컨텍스트 1M · 종합지능 **27.4263502861891**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $0.435 · 출력 $0.87 · 혼합 $0.1765/1M · 47.6913349141838 t/s · TTFT 4.18861476109578s · 1M ctx` · 가성비 169.6
+`입력 $0.435 · 출력 $0.87 · 혼합 $0.1765/1M · 51.162712193831 t/s · TTFT 4.91671157031074s · 1M ctx` · 가성비 155.4
 
 ## 레이더 8축 (평균=50 기준선)
 

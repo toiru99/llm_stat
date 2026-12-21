@@ -3,7 +3,7 @@ type: Model
 title: Nemotron 3 Nano 4B
 creator: NVIDIA
 license: Open
-intelligence_index: 1.81584603785463
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262000
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Nano 4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Nemotron 3 Nano 4B
 
-NVIDIA · Open · Tiny(4B) · 컨텍스트 262k · 종합지능 **1.81584603785463**
+NVIDIA · Open · Tiny(4B) · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 전문 지식

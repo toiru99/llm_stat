@@ -3,9 +3,9 @@ type: Model
 title: Qwen4 35B A3B (xhigh)
 creator: Alibaba
 license: Open
-intelligence_index: 24.714610711491
+intelligence_index: 23.9178322499536
 price_blended_usd_1m: 0.0501
-output_speed_tps: 101.533354497857
+output_speed_tps: 101.406726368276
 context_window: 983616
 status: current
 size_class: Small
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen4 35B A3B (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Qwen4 35B A3B (xhigh)
 
-Alibaba · Open · Small(35B) · 컨텍스트 983k · 종합지능 **24.714610711491**
+Alibaba · Open · Small(35B) · 컨텍스트 983k · 종합지능 **23.9178322499536**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.36 · 혼합 $0.0501/1M · 101.533354497857 t/s · TTFT 2.73205369676217s · 983k ctx` · 가성비 493.3
+`입력 $0.06 · 출력 $0.36 · 혼합 $0.0501/1M · 101.406726368276 t/s · TTFT 2.64609600554737s · 983k ctx` · 가성비 477.4
 
 ## 레이더 8축 (평균=50 기준선)
 

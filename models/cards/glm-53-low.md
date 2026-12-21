@@ -3,9 +3,9 @@ type: Model
 title: GLM-5.3 (low)
 creator: Z.ai
 license: Open
-intelligence_index: 23.1079373025379
+intelligence_index: None
 price_blended_usd_1m: 0.902
-output_speed_tps: 87.7481246128011
+output_speed_tps: 86.3591540328586
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.3 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GLM-5.3 (low)
 
-Z.ai · Open · Large(753B) · 컨텍스트 1M · 종합지능 **23.1079373025379** · ⚠️ past(구세대)
+Z.ai · Open · Large(753B) · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 긴문맥
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 87.7481246128011 t/s · TTFT 1.66803066190006s · 1M ctx` · 가성비 25.6
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 86.3591540328586 t/s · TTFT 1.49918979012775s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

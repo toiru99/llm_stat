@@ -3,9 +3,9 @@ type: Model
 title: Claude Sonnet 5.5 (xhigh)
 creator: Anthropic
 license: Proprietary
-intelligence_index: 49.8735277282191
+intelligence_index: 46.3952173084171
 price_blended_usd_1m: 1.47
-output_speed_tps: 144.376273355482
+output_speed_tps: 141.62668140617
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Claude Sonnet 5.5 (xhigh)
 
-Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **49.8735277282191**
+Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **46.3952173084171**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 에이전트
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 144.376273355482 t/s · TTFT 34.357060829269s · 1M ctx` · 가성비 33.9
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 141.62668140617 t/s · TTFT 27.2652466205979s · 1M ctx` · 가성비 31.6
 
 ## 레이더 8축 (평균=50 기준선)
 

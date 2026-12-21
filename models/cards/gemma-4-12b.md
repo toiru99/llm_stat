@@ -3,7 +3,7 @@ type: Model
 title: Gemma 4 12B
 creator: Google
 license: Open
-intelligence_index: 3.43327730055662
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262144
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 12B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Gemma 4 12B
 
-Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **3.43327730055662**
+Google · Open · Small(12B) · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 긴문맥

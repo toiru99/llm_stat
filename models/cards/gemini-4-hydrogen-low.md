@@ -3,9 +3,9 @@ type: Model
 title: Gemini 4 Hydrogen (low)
 creator: Google
 license: Proprietary
-intelligence_index: 26.8936694361562
+intelligence_index: 22.0302924315659
 price_blended_usd_1m: 1.1025
-output_speed_tps: 179.089566620227
+output_speed_tps: 186.480372876352
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Hydrogen (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Gemini 4 Hydrogen (low)
 
-Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **26.8936694361562**
+Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **22.0302924315659**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.5 · 출력 $7.5 · 혼합 $1.1025/1M · 179.089566620227 t/s · TTFT 6.39926303659301s · 1M ctx` · 가성비 24.4
+`입력 $1.5 · 출력 $7.5 · 혼합 $1.1025/1M · 186.480372876352 t/s · TTFT 5.66025083085031s · 1M ctx` · 가성비 20.0
 
 ## 레이더 8축 (평균=50 기준선)
 

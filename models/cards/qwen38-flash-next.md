@@ -3,9 +3,9 @@ type: Model
 title: Qwen3.8-Flash-Next
 creator: Alibaba
 license: Open
-intelligence_index: 28.4739925645252
+intelligence_index: None
 price_blended_usd_1m: 0.0882
-output_speed_tps: 91.7001441458087
+output_speed_tps: 94.0823303403313
 context_window: 256000
 status: current
 size_class: Large
@@ -17,27 +17,27 @@ radar:
   coding: { s: 71.8, z: 1.04, r: 65.6, estimated: false }  # 코딩
   agentic: { s: 89.1, z: 1.47, r: 72.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 85.5, z: 0.69, r: 60.3, estimated: false }  # 멀티모달
+  multimodal: { s: 85.5, z: 0.68, r: 60.3, estimated: false }  # 멀티모달
   long_context: { s: 89.8, z: 0.98, r: 64.8, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8-Flash-Next
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Qwen3.8-Flash-Next
 
-Alibaba · Open · Large(176B) · 컨텍스트 256k · 종합지능 **28.4739925645252**
+Alibaba · Open · Large(176B) · 컨텍스트 256k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 에이전트, 전문 지식
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 91.7001441458087 t/s · TTFT 2.63656862876279s · 256k ctx` · 가성비 322.8
+`입력 $0.15 · 출력 $0.47 · 혼합 $0.0882/1M · 94.0823303403313 t/s · TTFT 2.78069580882461s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Alibaba · Open · Large(176B) · 컨텍스트 256k · 종합지능 **28.4739925
 | 코딩 | 65.6 | +1.04 | 실측 | [[scicode]] 50.5787%×1.0 |
 | 에이전트 | 72.0 | +1.47 | 실측 | [[gdpval]] 1639.16 Elo×1.0, [[tau3-banking]] 45.3608%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 60.3 | +0.69 | 실측 | [[mmmu-pro]] 78.6127%×1.0 |
+| 멀티모달 | 60.3 | +0.68 | 실측 | [[mmmu-pro]] 78.6127%×1.0 |
 | 긴문맥 | 64.8 | +0.98 | 실측 | [[aa-lcr]] 79.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -3,9 +3,9 @@ type: Model
 title: GPT-6 Astra (xhigh)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 55.3562519074731
+intelligence_index: None
 price_blended_usd_1m: 7.7
-output_speed_tps: 58.9376066158506
+output_speed_tps: 60.8605759626735
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Astra (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6 Astra (xhigh)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **55.3562519074731** · ⚠️ past(구세대)
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 전문 지식
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 58.9376066158506 t/s · TTFT 72.7883031988001s · 1M ctx` · 가성비 7.2
+`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 60.8605759626735 t/s · TTFT 47.8730782221167s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

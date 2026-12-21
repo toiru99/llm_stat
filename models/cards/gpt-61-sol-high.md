@@ -3,9 +3,9 @@ type: Model
 title: GPT-6.1 Sol (high)
 creator: OpenAI
 license: Proprietary
-intelligence_index: 50.2786181431485
+intelligence_index: None
 price_blended_usd_1m: 1.47
-output_speed_tps: 44.5566438572929
+output_speed_tps: 48.0913219040304
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: 80.4, z: 1.33, r: 69.9, estimated: false }  # 코딩
   agentic: { s: 84.9, z: 1.32, r: 69.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 93.9, z: 1.12, r: 66.8, estimated: false }  # 멀티모달
+  multimodal: { s: 93.9, z: 1.12, r: 66.7, estimated: false }  # 멀티모달
   long_context: { s: 92.9, z: 1.08, r: 66.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.1 Sol (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-6.1 Sol (high)
 
-OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **50.2786181431485** · ⚠️ past(구세대)
+OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 44.5566438572929 t/s · TTFT 43.30334602425s · 1M ctx` · 가성비 34.2
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 48.0913219040304 t/s · TTFT 21.1944741396833s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **50.2786181
 | 코딩 | 69.9 | +1.33 | 실측 | [[scicode]] 55.787%×1.0 |
 | 에이전트 | 69.8 | +1.32 | 실측 | [[gdpval]] 1524.29 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 66.8 | +1.12 | 실측 | [[mmmu-pro]] 84.9133%×1.0 |
+| 멀티모달 | 66.7 | +1.12 | 실측 | [[mmmu-pro]] 84.9133%×1.0 |
 | 긴문맥 | 66.1 | +1.08 | 실측 | [[aa-lcr]] 82.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

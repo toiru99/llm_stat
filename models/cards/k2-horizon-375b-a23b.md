@@ -3,9 +3,9 @@ type: Model
 title: K2 Horizon 375B A23B
 creator: Institute of Foundation Models
 license: Open
-intelligence_index: 17.7898262037058
+intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 139.265793612252
+output_speed_tps: 138.50914455154
 context_window: 524288
 status: current
 size_class: Large
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K2 Horizon 375B A23B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # K2 Horizon 375B A23B
 
-Institute of Foundation Models · Open · Large(375B) · 컨텍스트 524k · 종합지능 **17.7898262037058**
+Institute of Foundation Models · Open · Large(375B) · 컨텍스트 524k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 긴문맥
 - **약점**: 추론, 코딩
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 139.265793612252 t/s · TTFT 2.12431105244869s · 524k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 138.50914455154 t/s · TTFT 2.66805345060286s · 524k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

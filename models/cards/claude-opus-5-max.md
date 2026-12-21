@@ -3,9 +3,9 @@ type: Model
 title: Claude Opus 5 (max)
 creator: Anthropic
 license: Proprietary
-intelligence_index: 44.1646231569372
+intelligence_index: None
 price_blended_usd_1m: 3.85
-output_speed_tps: 83.4782475401654
+output_speed_tps: 82.9202113166188
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -17,27 +17,27 @@ radar:
   coding: { s: 81.3, z: 1.36, r: 70.4, estimated: false }  # 코딩
   agentic: { s: 88.0, z: 1.43, r: 71.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 93.7, z: 1.11, r: 66.6, estimated: false }  # 멀티모달
+  multimodal: { s: 93.7, z: 1.1, r: 66.6, estimated: false }  # 멀티모달
   long_context: { s: 89.5, z: 0.97, r: 64.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Opus 5 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Claude Opus 5 (max)
 
-Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **44.1646231569372** · ⚠️ past(구세대)
+Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 전문 지식
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 83.4782475401654 t/s · TTFT 50.3998192063667s · 1M ctx` · 가성비 11.5
+`입력 $5.0 · 출력 $25.0 · 혼합 $3.85/1M · 82.9202113166188 t/s · TTFT 20.8213394057204s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **44.1646
 | 코딩 | 70.4 | +1.36 | 실측 | [[scicode]] 56.3657%×1.0 |
 | 에이전트 | 71.4 | +1.43 | 실측 | [[gdpval]] 1733.61 Elo×1.0, [[tau3-banking]] 42.0619%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 66.6 | +1.11 | 실측 | [[mmmu-pro]] 84.7399%×1.0 |
+| 멀티모달 | 66.6 | +1.1 | 실측 | [[mmmu-pro]] 84.7399%×1.0 |
 | 긴문맥 | 64.6 | +0.97 | 실측 | [[aa-lcr]] 79.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

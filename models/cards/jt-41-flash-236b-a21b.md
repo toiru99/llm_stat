@@ -3,7 +3,7 @@ type: Model
 title: JT-4.1 Flash 236B A21B
 creator: China Mobile
 license: Proprietary
-intelligence_index: 18.952876906667
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262144
@@ -17,20 +17,20 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 73.2, z: 0.06, r: 50.9, estimated: false }  # 멀티모달
+  multimodal: { s: 73.2, z: 0.06, r: 50.8, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — JT-4.1 Flash 236B A21B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # JT-4.1 Flash 236B A21B
 
-China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **18.952876906667**
+China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 멀티모달
@@ -48,7 +48,7 @@ China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **18.9
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 50.9 | +0.06 | 실측 | [[mmmu-pro]] 69.422%×1.0 |
+| 멀티모달 | 50.8 | +0.06 | 실측 | [[mmmu-pro]] 69.422%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

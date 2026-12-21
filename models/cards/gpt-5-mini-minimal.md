@@ -17,15 +17,15 @@ radar:
   coding: { s: 21.8, z: -0.65, r: 40.3, estimated: false }  # 코딩
   agentic: { s: 27.0, z: -0.71, r: 39.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 58.5, z: -0.7, r: 39.6, estimated: false }  # 멀티모달
+  multimodal: { s: 58.5, z: -0.7, r: 39.5, estimated: false }  # 멀티모달
   long_context: { s: 44.4, z: -0.41, r: 43.9, estimated: false }  # 긴문맥
   instruction: { s: 47.0, z: -0.14, r: 47.8, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5 mini (minimal)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-5 mini (minimal)
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 | 코딩 | 40.3 | -0.65 | 실측 | [[terminal-bench]] 14.3939%×0.5 |
 | 에이전트 | 39.3 | -0.71 | 실측 | [[tau2-bench]] 31.8713%×1.0, [[terminal-bench]] 14.3939%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 39.6 | -0.7 | 실측 | [[mmmu-pro]] 58.3815%×1.0 |
+| 멀티모달 | 39.5 | -0.7 | 실측 | [[mmmu-pro]] 58.3815%×1.0 |
 | 긴문맥 | 43.9 | -0.41 | 실측 | [[aa-lcr]] 39.3333%×1.0 |
 | 지시 따르기 | 47.8 | -0.14 | 실측 | [[ifbench]] 45.5782%×1.0 |
 

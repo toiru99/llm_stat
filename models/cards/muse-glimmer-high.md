@@ -3,11 +3,11 @@ type: Model
 title: Muse Glimmer (high)
 creator: Meta
 license: Open
-intelligence_index: 6.31022664307401
+intelligence_index: 6.06190459558912
 price_blended_usd_1m: 0.208
-output_speed_tps: 92.4416663603327
+output_speed_tps: 93.0551737692159
 context_window: 131072
-status: current
+status: past
 size_class: Small
 params_b: 30
 is_reasoning: true
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Glimmer (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Muse Glimmer (high)
 
-Meta · Open · Small(30B) · 컨텍스트 131k · 종합지능 **6.31022664307401**
+Meta · Open · Small(30B) · 컨텍스트 131k · 종합지능 **6.06190459558912** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 긴문맥, 코딩
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 92.4416663603327 t/s · TTFT 1.74229253550182s · 131k ctx` · 가성비 30.3
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 93.0551737692159 t/s · TTFT 1.68202711216976s · 131k ctx` · 가성비 29.1
 
 ## 레이더 8축 (평균=50 기준선)
 

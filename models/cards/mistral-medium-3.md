@@ -17,15 +17,15 @@ radar:
   coding: { s: 5.7, z: -1.19, r: 32.1, estimated: false }  # 코딩
   agentic: { s: 15.1, z: -1.13, r: 33.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 51.3, z: -1.06, r: 34.0, estimated: false }  # 멀티모달
+  multimodal: { s: 51.3, z: -1.07, r: 34.0, estimated: false }  # 멀티모달
   long_context: { s: 35.3, z: -0.68, r: 39.7, estimated: false }  # 긴문맥
   instruction: { s: 38.1, z: -0.51, r: 42.3, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Medium 3
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Mistral Medium 3
@@ -48,7 +48,7 @@ Mistral · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** 
 | 코딩 | 32.1 | -1.19 | 실측 | [[terminal-bench]] 3.78788%×0.5 |
 | 에이전트 | 33.0 | -1.13 | 실측 | [[tau2-bench]] 24.269%×1.0, [[terminal-bench]] 3.78788%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 34.0 | -1.06 | 실측 | [[mmmu-pro]] 53.0058%×1.0 |
+| 멀티모달 | 34.0 | -1.07 | 실측 | [[mmmu-pro]] 53.0058%×1.0 |
 | 긴문맥 | 39.7 | -0.68 | 실측 | [[aa-lcr]] 31.3333%×1.0 |
 | 지시 따르기 | 42.3 | -0.51 | 실측 | [[ifbench]] 39.2517%×1.0 |
 

@@ -3,7 +3,7 @@ type: Model
 title: Nanbeige4.3-3B
 creator: Nanbeige
 license: Open
-intelligence_index: 14.8909325648274
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 524288
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nanbeige4.3-3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # Nanbeige4.3-3B
 
-Nanbeige · Open · Tiny(4.2B) · 컨텍스트 524k · 종합지능 **14.8909325648274**
+Nanbeige · Open · Tiny(4.2B) · 컨텍스트 524k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: —

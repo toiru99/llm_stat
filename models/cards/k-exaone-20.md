@@ -3,7 +3,7 @@ type: Model
 title: K-EXAONE 2.0
 creator: LG AI Research
 license: Open
-intelligence_index: 7.56357436827474
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262144
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K-EXAONE 2.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # K-EXAONE 2.0
 
-LG AI Research · Open · Large(750B) · 컨텍스트 262k · 종합지능 **7.56357436827474**
+LG AI Research · Open · Large(750B) · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 코딩

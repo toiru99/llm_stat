@@ -17,15 +17,15 @@ radar:
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
   agentic: { s: 18.2, z: -1.03, r: 34.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 23.1, z: -2.51, r: 12.3, estimated: false }  # 멀티모달
+  multimodal: { s: 23.1, z: -2.52, r: 12.2, estimated: false }  # 멀티모달
   long_context: { s: 22.6, z: -1.08, r: 33.9, estimated: false }  # 긴문맥
   instruction: { s: 28.7, z: -0.91, r: 36.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5 nano (minimal)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # GPT-5 nano (minimal)
@@ -48,7 +48,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
 | 에이전트 | 34.6 | -1.03 | 실측 | [[tau2-bench]] 25.731%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 12.3 | -2.51 | 실측 | [[mmmu-pro]] 31.7919%×1.0 |
+| 멀티모달 | 12.2 | -2.52 | 실측 | [[mmmu-pro]] 31.7919%×1.0 |
 | 긴문맥 | 33.9 | -1.08 | 실측 | [[aa-lcr]] 20%×1.0 |
 | 지시 따르기 | 36.4 | -0.91 | 실측 | [[ifbench]] 32.517%×1.0 |
 

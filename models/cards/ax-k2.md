@@ -3,7 +3,7 @@ type: Model
 title: A.X-K2
 creator: SK Telecom
 license: Open
-intelligence_index: 9.04405716512642
+intelligence_index: None
 price_blended_usd_1m: None
 output_speed_tps: None
 context_window: 262144
@@ -24,13 +24,13 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — A.X-K2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-18
-timestamp: 2026-12-18T00:00:00Z
+updated: 2026-12-21
+timestamp: 2026-12-21T00:00:00Z
 ---
 
 # A.X-K2
 
-SK Telecom · Open · Large(692B) · 컨텍스트 262k · 종합지능 **9.04405716512642**
+SK Telecom · Open · Large(692B) · 컨텍스트 262k · 종합지능 **None**
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 전문 지식, 추론
