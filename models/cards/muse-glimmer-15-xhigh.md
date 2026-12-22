@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 87.7, z: 0.8, r: 62.0, estimated: false }  # 멀티모달
+  multimodal: { s: 87.7, z: 0.8, r: 61.9, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Glimmer 1.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Muse Glimmer 1.5 (xhigh)
@@ -48,7 +48,7 @@ Meta · Open · Small(30B) · 컨텍스트 1M · 종합지능 **30.9563487396769
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 62.0 | +0.8 | 실측 | [[mmmu-pro]] 80.289%×1.0 |
+| 멀티모달 | 61.9 | +0.8 | 실측 | [[mmmu-pro]] 80.289%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

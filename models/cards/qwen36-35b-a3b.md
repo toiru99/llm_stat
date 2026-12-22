@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.5625
-output_speed_tps: 114.103155666609
+output_speed_tps: 111.882856567139
 context_window: 262144
 status: past
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 61.5, z: 0.72, r: 60.8, estimated: false }  # 전문 지식
   reasoning: { s: 38.6, z: 0.17, r: 52.5, estimated: false }  # 추론
   coding: { s: 50.1, z: 0.31, r: 54.6, estimated: false }  # 코딩
-  agentic: { s: 56.1, z: 0.31, r: 54.6, estimated: false }  # 에이전트
+  agentic: { s: 56.1, z: 0.28, r: 54.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 80.7, z: 0.44, r: 56.6, estimated: false }  # 멀티모달
   long_context: { s: 80.8, z: 0.71, r: 60.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.6 35B A3B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3.6 35B A3B
@@ -37,7 +37,7 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 - **약점**: 에이전트, 추론
 
 ## 실용 지표
-`입력 $0.375 · 출력 $2.25 · 혼합 $0.5625/1M · 114.103155666609 t/s · TTFT 3.18227111124997s · 262k ctx`
+`입력 $0.375 · 출력 $2.25 · 혼합 $0.5625/1M · 111.882856567139 t/s · TTFT 3.17844085117363s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Alibaba · Open · Small(36B) · 컨텍스트 262k · 종합지능 **None** · �
 | 전문 지식 | 60.8 | +0.72 | 실측 | [[gpqa-diamond]] 84.1414%×0.4, [[humanitys-last-exam]] 22.2428%×0.3 |
 | 추론 | 52.5 | +0.17 | 실측 | [[critpt]] 0.285714%×1.0, [[gpqa-diamond]] 84.1414%×1.0, [[humanitys-last-exam]] 22.2428%×1.0 |
 | 코딩 | 54.6 | +0.31 | 실측 | [[scicode]] 36.5741%×1.0, [[terminal-bench]] 34.8485%×0.5 |
-| 에이전트 | 54.6 | +0.31 | 실측 | [[gdpval]] 901.67 Elo×1.0, [[tau2-bench]] 95.3216%×1.0, [[tau3-banking]] 9.27835%×1.0, [[terminal-bench]] 34.8485%×1.0 |
+| 에이전트 | 54.2 | +0.28 | 실측 | [[gdpval]] 904.17 Elo×1.0, [[tau2-bench]] 95.3216%×1.0, [[tau3-banking]] 9.27835%×1.0, [[terminal-bench]] 34.8485%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 56.6 | +0.44 | 실측 | [[mmmu-pro]] 75.0289%×1.0 |
 | 긴문맥 | 60.6 | +0.71 | 실측 | [[aa-lcr]] 71.6667%×1.0 |

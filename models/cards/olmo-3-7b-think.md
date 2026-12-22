@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 30.5, z: -0.79, r: 38.1, estimated: false }  # 전문 지식
   reasoning: { s: 18.4, z: -0.84, r: 37.5, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 0.6, z: -1.64, r: 25.4, estimated: false }  # 에이전트
+  agentic: { s: 0.6, z: -1.65, r: 25.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Olmo 3 7B Think
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Olmo 3 7B Think
@@ -46,7 +46,7 @@ Allen Institute for AI · Open · Small(7B) · 컨텍스트 65k · 종합지능 
 | 전문 지식 | 38.1 | -0.79 | 실측 | [[gpqa-diamond]] 51.6162%×0.4, [[humanitys-last-exam]] 5.97776%×0.3 |
 | 추론 | 37.5 | -0.84 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 51.6162%×1.0, [[humanitys-last-exam]] 5.97776%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 25.4 | -1.64 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 25.3 | -1.65 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

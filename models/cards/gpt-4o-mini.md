@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.1425
-output_speed_tps: 57.7693838299256
+output_speed_tps: 61.9828970810727
 context_window: 128000
 status: past
 size_class: Unknown
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 23.5, z: -1.13, r: 33.0, estimated: false }  # 전문 지식
   reasoning: { s: 21.1, z: -0.7, r: 39.5, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
-  agentic: { s: 11.2, z: -1.27, r: 30.9, estimated: false }  # 에이전트
+  agentic: { s: 11.2, z: -1.28, r: 30.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 36.0, z: -1.85, r: 22.2, estimated: false }  # 멀티모달
+  multimodal: { s: 36.0, z: -1.86, r: 22.1, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: 26.5, z: -1.0, r: 35.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4o mini
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-4o mini
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.6 · 혼합 $0.1425/1M · 57.7693838299256 t/s · TTFT 2.11021562145003s · 128k ctx`
+`입력 $0.15 · 출력 $0.6 · 혼합 $0.1425/1M · 61.9828970810727 t/s · TTFT 2.07998142450275s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 | 전문 지식 | 33.0 | -1.13 | 실측 | [[gpqa-diamond]] 42.6263%×0.4, [[humanitys-last-exam]] 4.2%×0.3 |
 | 추론 | 39.5 | -0.7 | 실측 | [[gpqa-diamond]] 42.6263%×1.0, [[humanitys-last-exam]] 4.2%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 30.9 | -1.27 | 실측 | [[gdpval]] -12.75 Elo×1.0, [[tau3-banking]] 2.8866%×1.0 |
+| 에이전트 | 30.8 | -1.28 | 실측 | [[gdpval]] -10.23 Elo×1.0, [[tau3-banking]] 2.8866%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 22.2 | -1.85 | 실측 | [[mmmu-pro]] 41.5029%×1.0 |
+| 멀티모달 | 22.1 | -1.86 | 실측 | [[mmmu-pro]] 41.5029%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | 35.0 | -1.0 | 실측 | [[ifbench]] 30.9524%×1.0 |
 

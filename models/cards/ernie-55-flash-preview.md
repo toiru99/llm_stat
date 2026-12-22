@@ -5,7 +5,7 @@ creator: Baidu
 license: Open
 intelligence_index: 28.9112183936716
 price_blended_usd_1m: 0.1886
-output_speed_tps: 177.726742331066
+output_speed_tps: 209.266290504231
 context_window: 1024000
 status: current
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
   reasoning: { s: null, z: null, r: null, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
-  agentic: { s: 92.3, z: 1.58, r: 73.7, estimated: false }  # 에이전트
+  agentic: { s: 92.6, z: 1.55, r: 73.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — ERNIE 5.5 Flash Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # ERNIE 5.5 Flash Preview
@@ -37,7 +37,7 @@ Baidu · Open · Large(280B) · 컨텍스트 1M · 종합지능 **28.91121839367
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.28 · 출력 $1.13 · 혼합 $0.1886/1M · 177.726742331066 t/s · TTFT 5.85347464090044s · 1M ctx` · 가성비 153.3
+`입력 $0.28 · 출력 $1.13 · 혼합 $0.1886/1M · 209.266290504231 t/s · TTFT 6.06860595199271s · 1M ctx` · 가성비 153.3
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Baidu · Open · Large(280B) · 컨텍스트 1M · 종합지능 **28.91121839367
 | 전문 지식 | — | — | 측정 안 됨 | — |
 | 추론 | — | — | 측정 안 됨 | — |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 73.7 | +1.58 | 실측 | [[gdpval]] 1691.78 Elo×1.0 |
+| 에이전트 | 73.2 | +1.55 | 실측 | [[gdpval]] 1699.8 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |

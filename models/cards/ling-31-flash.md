@@ -5,7 +5,7 @@ creator: InclusionAI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.192
-output_speed_tps: 67.0666776864046
+output_speed_tps: 73.694850580689
 context_window: 1000000
 status: past
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 52.4, z: 0.27, r: 54.1, estimated: false }  # 전문 지식
   reasoning: { s: 51.4, z: 0.81, r: 62.1, estimated: false }  # 추론
   coding: { s: 77.5, z: 1.23, r: 68.4, estimated: false }  # 코딩
-  agentic: { s: 89.5, z: 1.48, r: 72.2, estimated: false }  # 에이전트
+  agentic: { s: 89.5, z: 1.44, r: 71.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 93.6, z: 1.1, r: 66.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 3.1 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Ling 3.1 Flash
@@ -37,7 +37,7 @@ InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **None** �
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $0.9 · 혼합 $0.192/1M · 67.0666776864046 t/s · TTFT 4.64046712082918s · 1M ctx`
+`입력 $0.3 · 출력 $0.9 · 혼합 $0.192/1M · 73.694850580689 t/s · TTFT 4.80812712810906s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ InclusionAI · Open · Large(560B) · 컨텍스트 1M · 종합지능 **None** �
 | 전문 지식 | 54.1 | +0.27 | 실측 | [[humanitys-last-exam]] 39.4347%×0.3 |
 | 추론 | 62.1 | +0.81 | 실측 | [[critpt]] 18%×1.0, [[humanitys-last-exam]] 39.4347%×1.0 |
 | 코딩 | 68.4 | +1.23 | 실측 | [[scicode]] 54.0509%×1.0 |
-| 에이전트 | 72.2 | +1.48 | 실측 | [[gdpval]] 1628.39 Elo×1.0 |
+| 에이전트 | 71.6 | +1.44 | 실측 | [[gdpval]] 1627.87 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 66.5 | +1.1 | 실측 | [[aa-lcr]] 83%×1.0 |

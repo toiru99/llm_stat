@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: 33.2797757887012
 price_blended_usd_1m: 0.0597
-output_speed_tps: 318.018702442983
+output_speed_tps: 306.868901177141
 context_window: 1000000
 status: current
 size_class: Medium
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral 5 Nano (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Mistral 5 Nano (max)
@@ -37,7 +37,7 @@ Mistral · Open · Medium(95B) · 컨텍스트 1M · 종합지능 **33.279775788
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.105 · 출력 $0.3 · 혼합 $0.0597/1M · 318.018702442983 t/s · TTFT 1.03564821718174s · 1M ctx` · 가성비 557.5
+`입력 $0.105 · 출력 $0.3 · 혼합 $0.0597/1M · 306.868901177141 t/s · TTFT 1.00528462412799s · 1M ctx` · 가성비 557.5
 
 ## 레이더 8축 (평균=50 기준선)
 

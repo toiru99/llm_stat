@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 7.175
-output_speed_tps: 83.9510969658024
+output_speed_tps: 85.8833419862947
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 85.5, z: 1.88, r: 78.3, estimated: false }  # 전문 지식
   reasoning: { s: 84.4, z: 2.45, r: 86.7, estimated: false }  # 추론
   coding: { s: 85.1, z: 1.49, r: 72.3, estimated: false }  # 코딩
-  agentic: { s: 87.1, z: 1.4, r: 71.0, estimated: false }  # 에이전트
+  agentic: { s: 87.2, z: 1.36, r: 70.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 94.4, z: 1.12, r: 66.8, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5.1 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Claude Fable 5.1 (high)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $10.0 · 출력 $50.0 · 혼합 $7.175/1M · 83.9510969658024 t/s · TTFT 8.63365011197037s · 1M ctx`
+`입력 $10.0 · 출력 $50.0 · 혼합 $7.175/1M · 85.8833419862947 t/s · TTFT 10.419925009456s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 78.3 | +1.88 | 실측 | [[gpqa-diamond]] 90.6061%×0.4, [[humanitys-last-exam]] 55.9314%×0.3 |
 | 추론 | 86.7 | +2.45 | 실측 | [[critpt]] 30.2857%×1.0, [[gpqa-diamond]] 90.6061%×1.0, [[humanitys-last-exam]] 55.9314%×1.0 |
 | 코딩 | 72.3 | +1.49 | 실측 | [[scicode]] 58.6806%×1.0 |
-| 에이전트 | 71.0 | +1.4 | 실측 | [[gdpval]] 1646.11 Elo×1.0, [[tau3-banking]] 43.0928%×1.0 |
+| 에이전트 | 70.4 | +1.36 | 실측 | [[gdpval]] 1649.76 Elo×1.0, [[tau3-banking]] 43.0928%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 66.8 | +1.12 | 실측 | [[aa-lcr]] 83.6667%×1.0 |

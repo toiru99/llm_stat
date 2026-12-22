@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: 18.7714935364878
 price_blended_usd_1m: 0.077
-output_speed_tps: 130.729349734611
+output_speed_tps: 130.508109284734
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 43.5, z: -0.16, r: 47.6, estimated: false }  # 전문 지식
   reasoning: { s: 43.4, z: 0.41, r: 56.1, estimated: false }  # 추론
   coding: { s: 71.4, z: 1.02, r: 65.4, estimated: false }  # 코딩
-  agentic: { s: 77.3, z: 1.05, r: 65.8, estimated: false }  # 에이전트
+  agentic: { s: 77.6, z: 1.02, r: 65.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 84.0, z: 0.61, r: 59.1, estimated: false }  # 멀티모달
   long_context: { s: 89.5, z: 0.97, r: 64.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6 Luna (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-6 Luna (high)
@@ -33,11 +33,11 @@ timestamp: 2026-12-21T00:00:00Z
 OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **18.7714935364878**
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 에이전트, 코딩
+- **강점**: 코딩, 에이전트
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 130.729349734611 t/s · TTFT 9.61683504159584s · 1M ctx` · 가성비 243.8
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 130.508109284734 t/s · TTFT 8.97836685384842s · 1M ctx` · 가성비 243.8
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **18.7714935
 | 전문 지식 | 47.6 | -0.16 | 실측 | [[humanitys-last-exam]] 32.9472%×0.3 |
 | 추론 | 56.1 | +0.41 | 실측 | [[critpt]] 15.4286%×1.0, [[humanitys-last-exam]] 32.9472%×1.0 |
 | 코딩 | 65.4 | +1.02 | 실측 | [[scicode]] 50.3472%×1.0 |
-| 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1352.04 Elo×1.0 |
+| 에이전트 | 65.4 | +1.02 | 실측 | [[gdpval]] 1358.25 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 59.1 | +0.61 | 실측 | [[mmmu-pro]] 77.5145%×1.0 |
 | 긴문맥 | 64.6 | +0.97 | 실측 | [[aa-lcr]] 79.3333%×1.0 |

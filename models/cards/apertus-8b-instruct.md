@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 12.7, z: -1.66, r: 25.1, estimated: false }  # 전문 지식
   reasoning: { s: 7.8, z: -1.36, r: 29.6, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 5.8, z: -1.46, r: 28.1, estimated: false }  # 에이전트
+  agentic: { s: 5.8, z: -1.47, r: 28.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Apertus 8B Instruct
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Apertus 8B Instruct
@@ -46,7 +46,7 @@ Swiss AI Initiative · Open · Small(8B) · 컨텍스트 65k · 종합지능 **N
 | 전문 지식 | 25.1 | -1.66 | 실측 | [[gpqa-diamond]] 25.5556%×0.4, [[humanitys-last-exam]] 4.95829%×0.3 |
 | 추론 | 29.6 | -1.36 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 25.5556%×1.0, [[humanitys-last-exam]] 4.95829%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 28.1 | -1.46 | 실측 | [[tau2-bench]] 11.4035%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 28.0 | -1.47 | 실측 | [[tau2-bench]] 11.4035%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

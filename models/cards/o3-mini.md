@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 47.0, z: 0.01, r: 50.2, estimated: false }  # 전문 지식
   reasoning: { s: 42.3, z: 0.35, r: 55.3, estimated: false }  # 추론
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
-  agentic: { s: 19.6, z: -0.97, r: 35.4, estimated: false }  # 에이전트
+  agentic: { s: 19.6, z: -0.99, r: 35.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — o3-mini
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # o3-mini
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None** �
 | 전문 지식 | 50.2 | +0.01 | 실측 | [[gpqa-diamond]] 74.8485%×0.4, [[humanitys-last-exam]] 7.91%×0.3 |
 | 추론 | 55.3 | +0.35 | 실측 | [[gpqa-diamond]] 74.8485%×1.0, [[humanitys-last-exam]] 7.91%×1.0 |
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 35.4 | -0.97 | 실측 | [[tau2-bench]] 28.655%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 35.2 | -0.99 | 실측 | [[tau2-bench]] 28.655%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |

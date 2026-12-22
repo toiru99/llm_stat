@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: 39.2375112348723
 price_blended_usd_1m: 0.8025
-output_speed_tps: 88.7798004832705
+output_speed_tps: 86.559830262396
 context_window: 983616
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: null, z: null, r: null, estimated: false }  # 전문 지식
   reasoning: { s: null, z: null, r: null, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
-  agentic: { s: 97.5, z: 1.76, r: 76.4, estimated: false }  # 에이전트
+  agentic: { s: 97.7, z: 1.72, r: 75.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen4 Max
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen4 Max
@@ -37,7 +37,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **39.2375
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.5 · 출력 $4.5 · 혼합 $0.8025/1M · 88.7798004832705 t/s · TTFT 3.71811590434304s · 983k ctx` · 가성비 48.9
+`입력 $1.5 · 출력 $4.5 · 혼합 $0.8025/1M · 86.559830262396 t/s · TTFT 3.73129871990417s · 983k ctx` · 가성비 48.9
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 983k · 종합지능 **39.2375
 | 전문 지식 | — | — | 측정 안 됨 | — |
 | 추론 | — | — | 측정 안 됨 | — |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 76.4 | +1.76 | 실측 | [[gdpval]] 1808.9 Elo×1.0 |
+| 에이전트 | 75.9 | +1.72 | 실측 | [[gdpval]] 1815.13 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | — | — | 측정 안 됨 | — |

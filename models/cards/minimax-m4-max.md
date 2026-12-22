@@ -5,7 +5,7 @@ creator: MiniMax
 license: Proprietary
 intelligence_index: 42.7126721186827
 price_blended_usd_1m: 0.505
-output_speed_tps: 83.8194326082519
+output_speed_tps: 84.9131199841148
 context_window: 1000000
 status: current
 size_class: Large
@@ -17,15 +17,15 @@ radar:
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
   agentic: { s: null, z: null, r: null, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 89.3, z: 0.88, r: 63.2, estimated: false }  # 멀티모달
+  multimodal: { s: 89.3, z: 0.88, r: 63.1, estimated: false }  # 멀티모달
   long_context: { s: null, z: null, r: null, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — MiniMax-M4 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # MiniMax-M4 (max)
@@ -37,7 +37,7 @@ MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **42.71267211
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 83.8194326082519 t/s · TTFT 1.38845090675121s · 1M ctx` · 가성비 84.6
+`입력 $0.8 · 출력 $3.1 · 혼합 $0.505/1M · 84.9131199841148 t/s · TTFT 1.1940650053107s · 1M ctx` · 가성비 84.6
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -48,7 +48,7 @@ MiniMax · Proprietary · Large · 컨텍스트 1M · 종합지능 **42.71267211
 | 코딩 | — | — | 측정 안 됨 | — |
 | 에이전트 | — | — | 측정 안 됨 | — |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 63.2 | +0.88 | 실측 | [[mmmu-pro]] 81.4451%×1.0 |
+| 멀티모달 | 63.1 | +0.88 | 실측 | [[mmmu-pro]] 81.4451%×1.0 |
 | 긴문맥 | — | — | 측정 안 됨 | — |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

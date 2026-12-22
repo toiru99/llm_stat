@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 73.3, z: 1.29, r: 69.4, estimated: false }  # 전문 지식
   reasoning: { s: 56.0, z: 1.03, r: 65.5, estimated: false }  # 추론
   coding: { s: 63.2, z: 0.75, r: 61.2, estimated: false }  # 코딩
-  agentic: { s: 69.5, z: 0.78, r: 61.7, estimated: false }  # 에이전트
+  agentic: { s: 69.5, z: 0.74, r: 61.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 79.3, z: 0.66, r: 59.9, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4 Pro (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # DeepSeek V4 Pro (high)
@@ -34,7 +34,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **None** · 
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 지시 따르기, 전문 지식
-- **약점**: 코딩, 긴문맥
+- **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
 `입력 $1.6 · 출력 $3.2 · 혼합 $0.7345/1M · None t/s · TTFT Nones · 1M ctx`
@@ -46,7 +46,7 @@ DeepSeek · Open · Large(1600B) · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 69.4 | +1.29 | 실측 | [[gpqa-diamond]] 90.5051%×0.4, [[humanitys-last-exam]] 35.2178%×0.3 |
 | 추론 | 65.5 | +1.03 | 실측 | [[critpt]] 10%×1.0, [[gpqa-diamond]] 90.5051%×1.0, [[humanitys-last-exam]] 35.2178%×1.0 |
 | 코딩 | 61.2 | +0.75 | 실측 | [[terminal-bench]] 41.6667%×0.5 |
-| 에이전트 | 61.7 | +0.78 | 실측 | [[gdpval]] 1162.1 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 26.1856%×1.0, [[terminal-bench]] 41.6667%×1.0 |
+| 에이전트 | 61.2 | +0.74 | 실측 | [[gdpval]] 1164.57 Elo×1.0, [[tau2-bench]] 94.152%×1.0, [[tau3-banking]] 26.1856%×1.0, [[terminal-bench]] 41.6667%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 59.9 | +0.66 | 실측 | [[aa-lcr]] 70.3333%×1.0 |

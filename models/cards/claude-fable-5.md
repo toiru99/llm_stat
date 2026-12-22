@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 7.7
-output_speed_tps: 90.2171573965134
+output_speed_tps: 91.2452922807947
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 86.6, z: 1.94, r: 79.0, estimated: false }  # 전문 지식
   reasoning: { s: 83.4, z: 2.39, r: 85.9, estimated: false }  # 추론
   coding: { s: 91.1, z: 1.69, r: 75.3, estimated: false }  # 코딩
-  agentic: { s: 89.6, z: 1.48, r: 72.3, estimated: false }  # 에이전트
+  agentic: { s: 89.6, z: 1.44, r: 71.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 92.9, z: 1.08, r: 66.1, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Fable 5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Claude Fable 5
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 긴문맥, 지시 따르기
 
 ## 실용 지표
-`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 90.2171573965134 t/s · TTFT 44.8938971675111s · 1M ctx`
+`입력 $10.0 · 출력 $50.0 · 혼합 $7.7/1M · 91.2452922807947 t/s · TTFT 58.8041876312491s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 79.0 | +1.94 | 실측 | [[gpqa-diamond]] 92.6263%×0.4, [[humanitys-last-exam]] 55.468%×0.3 |
 | 추론 | 85.9 | +2.39 | 실측 | [[critpt]] 28.5714%×1.0, [[gpqa-diamond]] 92.6263%×1.0, [[humanitys-last-exam]] 55.468%×1.0 |
 | 코딩 | 75.3 | +1.69 | 실측 | [[scicode]] 60.9954%×1.0, [[terminal-bench]] 62.8788%×0.5 |
-| 에이전트 | 72.3 | +1.48 | 실측 | [[gdpval]] 1622.53 Elo×1.0, [[tau2-bench]] 98.538%×1.0, [[tau3-banking]] 38.1443%×1.0, [[terminal-bench]] 62.8788%×1.0 |
+| 에이전트 | 71.6 | +1.44 | 실측 | [[gdpval]] 1626.2 Elo×1.0, [[tau2-bench]] 98.538%×1.0, [[tau3-banking]] 38.1443%×1.0, [[terminal-bench]] 62.8788%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 66.1 | +1.08 | 실측 | [[aa-lcr]] 82.3333%×1.0 |

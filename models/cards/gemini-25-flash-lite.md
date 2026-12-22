@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.067
-output_speed_tps: 340.222435767418
+output_speed_tps: 357.167178074056
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 38.2, z: -0.42, r: 43.7, estimated: false }  # 전문 지식
   reasoning: { s: 22.9, z: -0.61, r: 40.9, estimated: false }  # 추론
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
-  agentic: { s: 12.7, z: -1.22, r: 31.8, estimated: false }  # 에이전트
+  agentic: { s: 12.7, z: -1.23, r: 31.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 58.3, z: -0.71, r: 39.3, estimated: false }  # 멀티모달
   long_context: { s: 62.8, z: 0.16, r: 52.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 2.5 Flash-Lite
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Gemini 2.5 Flash-Lite
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 340.222435767418 t/s · TTFT 9.82405808665001s · 1M ctx`
+`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 357.167178074056 t/s · TTFT 9.5464484066778s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 43.7 | -0.42 | 실측 | [[gpqa-diamond]] 62.5253%×0.4, [[humanitys-last-exam]] 6.81186%×0.3 |
 | 추론 | 40.9 | -0.61 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 62.5253%×1.0, [[humanitys-last-exam]] 6.81186%×1.0 |
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
-| 에이전트 | 31.8 | -1.22 | 실측 | [[tau2-bench]] 18.4211%×1.0, [[terminal-bench]] 4.54545%×1.0 |
+| 에이전트 | 31.6 | -1.23 | 실측 | [[tau2-bench]] 18.4211%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 39.3 | -0.71 | 실측 | [[mmmu-pro]] 58.2081%×1.0 |
 | 긴문맥 | 52.3 | +0.16 | 실측 | [[aa-lcr]] 55.6667%×1.0 |

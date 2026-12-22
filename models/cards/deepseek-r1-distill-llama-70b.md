@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 22.5, z: -1.18, r: 32.3, estimated: false }  # 전문 지식
   reasoning: { s: 13.6, z: -1.07, r: 33.9, estimated: false }  # 추론
   coding: { s: 2.3, z: -1.31, r: 30.4, estimated: false }  # 코딩
-  agentic: { s: 12.2, z: -1.23, r: 31.5, estimated: false }  # 에이전트
+  agentic: { s: 12.2, z: -1.24, r: 31.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 11.3, z: -1.42, r: 28.7, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek R1 Distill Llama 70B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # DeepSeek R1 Distill Llama 70B
@@ -46,7 +46,7 @@ DeepSeek · Open · Medium(70B) · 컨텍스트 128k · 종합지능 **None** ·
 | 전문 지식 | 32.3 | -1.18 | 실측 | [[gpqa-diamond]] 40.202%×0.4, [[humanitys-last-exam]] 5.13%×0.3 |
 | 추론 | 33.9 | -1.07 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 40.202%×1.0, [[humanitys-last-exam]] 5.13%×1.0 |
 | 코딩 | 30.4 | -1.31 | 실측 | [[terminal-bench]] 1.51515%×0.5 |
-| 에이전트 | 31.5 | -1.23 | 실측 | [[tau2-bench]] 21.9298%×1.0, [[terminal-bench]] 1.51515%×1.0 |
+| 에이전트 | 31.3 | -1.24 | 실측 | [[tau2-bench]] 21.9298%×1.0, [[terminal-bench]] 1.51515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 28.7 | -1.42 | 실측 | [[aa-lcr]] 10%×1.0 |

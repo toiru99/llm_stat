@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 42.3, z: -0.22, r: 46.7, estimated: false }  # 전문 지식
   reasoning: { s: 25.5, z: -0.48, r: 42.8, estimated: false }  # 추론
   coding: { s: 26.4, z: -0.49, r: 42.6, estimated: false }  # 코딩
-  agentic: { s: 28.6, z: -0.66, r: 40.1, estimated: false }  # 에이전트
+  agentic: { s: 28.6, z: -0.68, r: 39.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 58.3, z: -0.71, r: 39.3, estimated: false }  # 멀티모달
   long_context: { s: 49.2, z: -0.26, r: 46.1, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5 nano (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-5 nano (medium)
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 400k · 종합지능 **None** �
 | 전문 지식 | 46.7 | -0.22 | 실측 | [[gpqa-diamond]] 66.9697%×0.4, [[humanitys-last-exam]] 8.71177%×0.3 |
 | 추론 | 42.8 | -0.48 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 66.9697%×1.0, [[humanitys-last-exam]] 8.71177%×1.0 |
 | 코딩 | 42.6 | -0.49 | 실측 | [[terminal-bench]] 17.4242%×0.5 |
-| 에이전트 | 40.1 | -0.66 | 실측 | [[tau2-bench]] 30.4094%×1.0, [[terminal-bench]] 17.4242%×1.0 |
+| 에이전트 | 39.8 | -0.68 | 실측 | [[tau2-bench]] 30.4094%×1.0, [[terminal-bench]] 17.4242%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 39.3 | -0.71 | 실측 | [[mmmu-pro]] 58.2081%×1.0 |
 | 긴문맥 | 46.1 | -0.26 | 실측 | [[aa-lcr]] 43.6667%×1.0 |

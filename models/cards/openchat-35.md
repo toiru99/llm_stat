@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — OpenChat 3.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # OpenChat 3.5

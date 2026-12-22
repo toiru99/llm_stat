@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 59.2, z: 0.6, r: 59.1, estimated: false }  # 전문 지식
   reasoning: { s: 36.4, z: 0.06, r: 50.9, estimated: false }  # 추론
   coding: { s: null, z: null, r: null, estimated: false }  # 코딩
-  agentic: { s: 67.5, z: 0.71, r: 60.6, estimated: false }  # 에이전트
+  agentic: { s: 67.6, z: 0.68, r: 60.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 66.2, z: -0.31, r: 45.4, estimated: false }  # 멀티모달
+  multimodal: { s: 66.2, z: -0.31, r: 45.3, estimated: false }  # 멀티모달
   long_context: { s: 80.5, z: 0.7, r: 60.4, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — JT-4.1 Flash 236B A21B 0709 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # JT-4.1 Flash 236B A21B 0709 (non-reasoning)
@@ -33,7 +33,7 @@ timestamp: 2026-12-21T00:00:00Z
 China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 에이전트, 긴문맥
+- **강점**: 긴문맥, 에이전트
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
@@ -46,9 +46,9 @@ China Mobile · Proprietary · Large · 컨텍스트 262k · 종합지능 **None
 | 전문 지식 | 59.1 | +0.6 | 실측 | [[gpqa-diamond]] 84.5455%×0.4, [[humanitys-last-exam]] 17.7943%×0.3 |
 | 추론 | 50.9 | +0.06 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 84.5455%×1.0, [[humanitys-last-exam]] 17.7943%×1.0 |
 | 코딩 | — | — | 측정 안 됨 | — |
-| 에이전트 | 60.6 | +0.71 | 실측 | [[gdpval]] 1129.91 Elo×1.0 |
+| 에이전트 | 60.2 | +0.68 | 실측 | [[gdpval]] 1132.85 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 45.4 | -0.31 | 실측 | [[mmmu-pro]] 64.104%×1.0 |
+| 멀티모달 | 45.3 | -0.31 | 실측 | [[mmmu-pro]] 64.104%×1.0 |
 | 긴문맥 | 60.4 | +0.7 | 실측 | [[aa-lcr]] 71.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -5,7 +5,7 @@ creator: Liquid AI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.084
-output_speed_tps: 315.670916791762
+output_speed_tps: 318.401881909829
 context_window: 128000
 status: current
 size_class: Tiny
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — LFM3-VL-2B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # LFM3-VL-2B
@@ -37,7 +37,7 @@ Liquid AI · Open · Tiny(1.9B) · 컨텍스트 128k · 종합지능 **None**
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.084/1M · 315.670916791762 t/s · TTFT 0.438314370459899s · 128k ctx`
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.084/1M · 318.401881909829 t/s · TTFT 0.428090521872436s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

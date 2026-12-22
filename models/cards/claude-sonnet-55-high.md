@@ -5,9 +5,9 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 37.6668881691849
 price_blended_usd_1m: 1.47
-output_speed_tps: 142.41623528919
+output_speed_tps: 139.161657049836
 context_window: 1000000
-status: current
+status: past
 size_class: Unknown
 params_b: null
 is_reasoning: true
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 61.1, z: 0.7, r: 60.5, estimated: false }  # 전문 지식
   reasoning: { s: 65.0, z: 1.48, r: 72.2, estimated: false }  # 추론
   coding: { s: 77.0, z: 1.21, r: 68.2, estimated: false }  # 코딩
-  agentic: { s: 86.1, z: 1.36, r: 70.4, estimated: false }  # 에이전트
+  agentic: { s: 86.2, z: 1.32, r: 69.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 88.0, z: 0.93, r: 63.9, estimated: false }  # 긴문맥
@@ -24,20 +24,20 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5.5 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Claude Sonnet 5.5 (high)
 
-Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **37.6668881691849**
+Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **37.6668881691849** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 에이전트
 - **약점**: 긴문맥, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 142.41623528919 t/s · TTFT 10.2854541475009s · 1M ctx` · 가성비 25.6
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 139.161657049836 t/s · TTFT 10.6897874074814s · 1M ctx` · 가성비 25.6
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **37.6668
 | 전문 지식 | 60.5 | +0.7 | 실측 | [[humanitys-last-exam]] 45.8295%×0.3 |
 | 추론 | 72.2 | +1.48 | 실측 | [[critpt]] 24.5714%×1.0, [[humanitys-last-exam]] 45.8295%×1.0 |
 | 코딩 | 68.2 | +1.21 | 실측 | [[scicode]] 53.7037%×1.0 |
-| 에이전트 | 70.4 | +1.36 | 실측 | [[gdpval]] 1550.89 Elo×1.0 |
+| 에이전트 | 69.9 | +1.32 | 실측 | [[gdpval]] 1553.74 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 63.9 | +0.93 | 실측 | [[aa-lcr]] 78%×1.0 |

@@ -5,7 +5,7 @@ creator: OpenAI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.093
-output_speed_tps: 178.112665221205
+output_speed_tps: 166.820006664729
 context_window: 131072
 status: current
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 36.4, z: -0.51, r: 42.4, estimated: false }  # 전문 지식
   reasoning: { s: 21.7, z: -0.67, r: 40.0, estimated: false }  # 추론
   coding: { s: 6.9, z: -1.15, r: 32.7, estimated: false }  # 코딩
-  agentic: { s: 28.8, z: -0.65, r: 40.2, estimated: false }  # 에이전트
+  agentic: { s: 28.8, z: -0.67, r: 40.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 35.0, z: -0.7, r: 39.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — gpt-oss-20b (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # gpt-oss-20b (low)
@@ -37,7 +37,7 @@ OpenAI · Open · Small(21B) · 컨텍스트 131k · 종합지능 **None**
 - **약점**: 긴문맥, 코딩
 
 ## 실용 지표
-`입력 $0.07 · 출력 $0.3 · 혼합 $0.093/1M · 178.112665221205 t/s · TTFT 1.23813473017454s · 131k ctx`
+`입력 $0.07 · 출력 $0.3 · 혼합 $0.093/1M · 166.820006664729 t/s · TTFT 1.22733511630074s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Open · Small(21B) · 컨텍스트 131k · 종합지능 **None**
 | 전문 지식 | 42.4 | -0.51 | 실측 | [[gpqa-diamond]] 61.1111%×0.4, [[humanitys-last-exam]] 5.28267%×0.3 |
 | 추론 | 40.0 | -0.67 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 61.1111%×1.0, [[humanitys-last-exam]] 5.28267%×1.0 |
 | 코딩 | 32.7 | -1.15 | 실측 | [[terminal-bench]] 4.54545%×0.5 |
-| 에이전트 | 40.2 | -0.65 | 실측 | [[tau2-bench]] 50.2924%×1.0, [[terminal-bench]] 4.54545%×1.0 |
+| 에이전트 | 40.0 | -0.67 | 실측 | [[tau2-bench]] 50.2924%×1.0, [[terminal-bench]] 4.54545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 39.6 | -0.7 | 실측 | [[aa-lcr]] 31%×1.0 |

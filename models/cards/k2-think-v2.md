@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 45.9, z: -0.04, r: 49.4, estimated: false }  # 전문 지식
   reasoning: { s: 27.8, z: -0.37, r: 44.5, estimated: false }  # 추론
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
-  agentic: { s: 19.9, z: -0.96, r: 35.6, estimated: false }  # 에이전트
+  agentic: { s: 19.9, z: -0.98, r: 35.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 64.3, z: 0.2, r: 53.0, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — K2 Think V2
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # K2 Think V2
@@ -46,7 +46,7 @@ Institute of Foundation Models · Open · Medium(70B) · 컨텍스트 262k · �
 | 전문 지식 | 49.4 | -0.04 | 실측 | [[gpqa-diamond]] 71.3131%×0.4, [[humanitys-last-exam]] 10.1019%×0.3 |
 | 추론 | 44.5 | -0.37 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 71.3131%×1.0, [[humanitys-last-exam]] 10.1019%×1.0 |
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 35.6 | -0.96 | 실측 | [[gdpval]] 139.66 Elo×1.0, [[tau2-bench]] 25.4386%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 35.4 | -0.98 | 실측 | [[gdpval]] 142.18 Elo×1.0, [[tau2-bench]] 25.4386%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 53.0 | +0.2 | 실측 | [[aa-lcr]] 57%×1.0 |

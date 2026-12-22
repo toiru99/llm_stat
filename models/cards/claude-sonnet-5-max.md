@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.54
-output_speed_tps: 107.293092396014
+output_speed_tps: 105.60325430339
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 77.3, z: 1.48, r: 72.3, estimated: false }  # 전문 지식
   reasoning: { s: 65.4, z: 1.5, r: 72.5, estimated: false }  # 추론
   coding: { s: 77.9, z: 1.24, r: 68.6, estimated: false }  # 코딩
-  agentic: { s: 77.6, z: 1.06, r: 66.0, estimated: false }  # 에이전트
+  agentic: { s: 77.7, z: 1.03, r: 65.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 83.7, z: 0.59, r: 58.9, estimated: false }  # 멀티모달
   long_context: { s: 92.5, z: 1.07, r: 66.0, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Sonnet 5 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Claude Sonnet 5 (max)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 107.293092396014 t/s · TTFT 102.731021073567s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 105.60325430339 t/s · TTFT 89.6105181819132s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** 
 | 전문 지식 | 72.3 | +1.48 | 실측 | [[gpqa-diamond]] 91.1111%×0.4, [[humanitys-last-exam]] 41.2882%×0.3 |
 | 추론 | 72.5 | +1.5 | 실측 | [[critpt]] 16.8571%×1.0, [[gpqa-diamond]] 91.1111%×1.0, [[humanitys-last-exam]] 41.2882%×1.0 |
 | 코딩 | 68.6 | +1.24 | 실측 | [[scicode]] 54.2824%×1.0 |
-| 에이전트 | 66.0 | +1.06 | 실측 | [[gdpval]] 1473.03 Elo×1.0, [[tau3-banking]] 37.3196%×1.0 |
+| 에이전트 | 65.4 | +1.03 | 실측 | [[gdpval]] 1477.25 Elo×1.0, [[tau3-banking]] 37.3196%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 58.9 | +0.59 | 실측 | [[mmmu-pro]] 77.2832%×1.0 |
 | 긴문맥 | 66.0 | +1.07 | 실측 | [[aa-lcr]] 82%×1.0 |

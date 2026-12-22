@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.0465
-output_speed_tps: 148.450214069297
+output_speed_tps: 147.91226511052
 context_window: 300000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 24.1, z: -1.11, r: 33.4, estimated: false }  # 전문 지식
   reasoning: { s: 14.4, z: -1.03, r: 34.5, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 9.4, z: -1.33, r: 30.0, estimated: false }  # 에이전트
+  agentic: { s: 9.4, z: -1.34, r: 29.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 31.1, z: -2.11, r: 18.4, estimated: false }  # 멀티모달
   long_context: { s: 21.4, z: -1.11, r: 33.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova Lite
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Nova Lite
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 300k · 종합지능 **None** �
 - **약점**: 코딩, 멀티모달
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.24 · 혼합 $0.0465/1M · 148.450214069297 t/s · TTFT 1.59845826686667s · 300k ctx`
+`입력 $0.06 · 출력 $0.24 · 혼합 $0.0465/1M · 147.91226511052 t/s · TTFT 1.61635456841383s · 300k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 300k · 종합지능 **None** �
 | 전문 지식 | 33.4 | -1.11 | 실측 | [[gpqa-diamond]] 43.3333%×0.4, [[humanitys-last-exam]] 4.29%×0.3 |
 | 추론 | 34.5 | -1.03 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 43.3333%×1.0, [[humanitys-last-exam]] 4.29%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 30.0 | -1.33 | 실측 | [[tau2-bench]] 17.5439%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 29.9 | -1.34 | 실측 | [[tau2-bench]] 17.5439%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 18.4 | -2.11 | 실측 | [[mmmu-pro]] 37.8035%×1.0 |
 | 긴문맥 | 33.3 | -1.11 | 실측 | [[aa-lcr]] 19%×1.0 |

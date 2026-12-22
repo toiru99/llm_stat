@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.1845
-output_speed_tps: 298.7880028398475
+output_speed_tps: 304.2580464502605
 context_window: 1000000
 status: past
 size_class: Large
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 13.3, z: -1.63, r: 25.6, estimated: false }  # 전문 지식
   reasoning: { s: 7.0, z: -1.4, r: 29.0, estimated: false }  # 추론
   coding: { s: 47.0, z: 0.2, r: 53.0, estimated: false }  # 코딩
-  agentic: { s: 77.3, z: 1.05, r: 65.8, estimated: false }  # 에이전트
+  agentic: { s: 77.5, z: 1.02, r: 65.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 68.2, z: -0.2, r: 46.9, estimated: false }  # 멀티모달
+  multimodal: { s: 68.2, z: -0.21, r: 46.9, estimated: false }  # 멀티모달
   long_context: { s: 62.4, z: 0.14, r: 52.2, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4.1 Flash (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # DeepSeek V4.1 Flash (non-reasoning)
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(552B) · 컨텍스트 1M · 종합지능 **None** · �
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.1845/1M · 298.7880028398475 t/s · TTFT 0.8155156059847579s · 1M ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.1845/1M · 304.2580464502605 t/s · TTFT 0.7881037855958115s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ DeepSeek · Open · Large(552B) · 컨텍스트 1M · 종합지능 **None** · �
 | 전문 지식 | 25.6 | -1.63 | 실측 | [[humanitys-last-exam]] 10.797%×0.3 |
 | 추론 | 29.0 | -1.4 | 실측 | [[critpt]] 0.285714%×1.0, [[humanitys-last-exam]] 10.797%×1.0 |
 | 코딩 | 53.0 | +0.2 | 실측 | [[scicode]] 35.5324%×1.0 |
-| 에이전트 | 65.8 | +1.05 | 실측 | [[gdpval]] 1351.94 Elo×1.0 |
+| 에이전트 | 65.3 | +1.02 | 실측 | [[gdpval]] 1357.22 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 46.9 | -0.2 | 실측 | [[mmmu-pro]] 65.6069%×1.0 |
+| 멀티모달 | 46.9 | -0.21 | 실측 | [[mmmu-pro]] 65.6069%×1.0 |
 | 긴문맥 | 52.2 | +0.14 | 실측 | [[aa-lcr]] 55.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 36.8, z: -0.48, r: 42.7, estimated: false }  # 전문 지식
   reasoning: { s: 22.0, z: -0.65, r: 40.2, estimated: false }  # 추론
   coding: { s: 2.3, z: -1.31, r: 30.4, estimated: false }  # 코딩
-  agentic: { s: 1.1, z: -1.62, r: 25.7, estimated: false }  # 에이전트
+  agentic: { s: 1.1, z: -1.63, r: 25.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 16.9, z: -1.25, r: 31.3, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek R1 0528 Qwen3 8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # DeepSeek R1 0528 Qwen3 8B
@@ -46,7 +46,7 @@ DeepSeek · Open · Small(8.2B) · 컨텍스트 32k · 종합지능 **None** · 
 | 전문 지식 | 42.7 | -0.48 | 실측 | [[gpqa-diamond]] 61.2121%×0.4, [[humanitys-last-exam]] 5.93142%×0.3 |
 | 추론 | 40.2 | -0.65 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 61.2121%×1.0, [[humanitys-last-exam]] 5.93142%×1.0 |
 | 코딩 | 30.4 | -1.31 | 실측 | [[terminal-bench]] 1.51515%×0.5 |
-| 에이전트 | 25.7 | -1.62 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 1.51515%×1.0 |
+| 에이전트 | 25.6 | -1.63 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 1.51515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 31.3 | -1.25 | 실측 | [[aa-lcr]] 15%×1.0 |

@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 46.5, z: -0.02, r: 49.8, estimated: false }  # 전문 지식
   reasoning: { s: 28.3, z: -0.34, r: 44.9, estimated: false }  # 추론
   coding: { s: 11.5, z: -1.0, r: 35.0, estimated: false }  # 코딩
-  agentic: { s: 5.7, z: -1.46, r: 28.1, estimated: false }  # 에이전트
+  agentic: { s: 5.7, z: -1.47, r: 28.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 23.7, z: -1.04, r: 34.4, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ring-flash-2.0
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Ring-flash-2.0
@@ -46,7 +46,7 @@ InclusionAI · Open · Medium(103B) · 컨텍스트 128k · 종합지능 **None*
 | 전문 지식 | 49.8 | -0.02 | 실측 | [[gpqa-diamond]] 72.5253%×0.4, [[humanitys-last-exam]] 9.63855%×0.3 |
 | 추론 | 44.9 | -0.34 | 실측 | [[critpt]] 0.277551%×1.0, [[gpqa-diamond]] 72.5253%×1.0, [[humanitys-last-exam]] 9.63855%×1.0 |
 | 코딩 | 35.0 | -1.0 | 실측 | [[terminal-bench]] 7.57576%×0.5 |
-| 에이전트 | 28.1 | -1.46 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 7.57576%×1.0 |
+| 에이전트 | 28.0 | -1.47 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 7.57576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 34.4 | -1.04 | 실측 | [[aa-lcr]] 21%×1.0 |

@@ -5,7 +5,7 @@ creator: Upstage
 license: Proprietary
 intelligence_index: 22.7055688308911
 price_blended_usd_1m: 0.067
-output_speed_tps: 248.886276408662
+output_speed_tps: 252.949914227384
 context_window: 524288
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Mini 4.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Solar Mini 4.5
@@ -37,7 +37,7 @@ Upstage · Proprietary · Small · 컨텍스트 524k · 종합지능 **22.705568
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 248.886276408662 t/s · TTFT 1.9153735682753s · 524k ctx` · 가성비 338.9
+`입력 $0.1 · 출력 $0.4 · 혼합 $0.067/1M · 252.949914227384 t/s · TTFT 1.77984616323443s · 524k ctx` · 가성비 338.9
 
 ## 레이더 8축 (평균=50 기준선)
 

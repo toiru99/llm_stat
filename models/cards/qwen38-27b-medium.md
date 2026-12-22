@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.47
-output_speed_tps: 63.8291141206992
+output_speed_tps: 70.6874172146589
 context_window: 256000
 status: past
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 57.0, z: 0.5, r: 57.5, estimated: false }  # 전문 지식
   reasoning: { s: 34.7, z: -0.02, r: 49.7, estimated: false }  # 추론
   coding: { s: 52.8, z: 0.39, r: 55.9, estimated: false }  # 코딩
-  agentic: { s: 85.7, z: 1.35, r: 70.3, estimated: false }  # 에이전트
+  agentic: { s: 85.8, z: 1.31, r: 69.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 79.6, z: 0.38, r: 55.7, estimated: false }  # 멀티모달
   long_context: { s: 89.8, z: 0.98, r: 64.8, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 27B (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3.8 27B (medium)
@@ -37,7 +37,7 @@ Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **None** · �
 - **약점**: 멀티모달, 추론
 
 ## 실용 지표
-`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 63.8291141206992 t/s · TTFT 4.74714248768339s · 256k ctx`
+`입력 $0.5 · 출력 $3.0 · 혼합 $0.47/1M · 70.6874172146589 t/s · TTFT 4.49618661605975s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Alibaba · Open · Small(27B) · 컨텍스트 256k · 종합지능 **None** · �
 | 전문 지식 | 57.5 | +0.5 | 실측 | [[gpqa-diamond]] 84.5455%×0.4, [[humanitys-last-exam]] 14.0871%×0.3 |
 | 추론 | 49.7 | -0.02 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 84.5455%×1.0, [[humanitys-last-exam]] 14.0871%×1.0 |
 | 코딩 | 55.9 | +0.39 | 실측 | [[scicode]] 39.0046%×1.0 |
-| 에이전트 | 70.3 | +1.35 | 실측 | [[gdpval]] 1393.61 Elo×1.0, [[tau3-banking]] 47.4227%×1.0 |
+| 에이전트 | 69.6 | +1.31 | 실측 | [[gdpval]] 1396.19 Elo×1.0, [[tau3-banking]] 47.4227%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 55.7 | +0.38 | 실측 | [[mmmu-pro]] 74.1618%×1.0 |
 | 긴문맥 | 64.8 | +0.98 | 실측 | [[aa-lcr]] 79.6667%×1.0 |

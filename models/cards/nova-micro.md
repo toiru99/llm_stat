@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.0271
-output_speed_tps: 231.78119173588
+output_speed_tps: 234.136606035116
 context_window: 130000
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 19.2, z: -1.34, r: 29.9, estimated: false }  # 전문 지식
   reasoning: { s: 11.6, z: -1.17, r: 32.4, estimated: false }  # 추론
   coding: { s: 2.3, z: -1.31, r: 30.4, estimated: false }  # 코딩
-  agentic: { s: 8.2, z: -1.37, r: 29.4, estimated: false }  # 에이전트
+  agentic: { s: 8.2, z: -1.38, r: 29.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 14.7, z: -1.32, r: 30.2, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova Micro
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Nova Micro
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 130k · 종합지능 **None**
 - **약점**: 전문 지식, 에이전트
 
 ## 실용 지표
-`입력 $0.035 · 출력 $0.14 · 혼합 $0.0271/1M · 231.78119173588 t/s · TTFT 1.33105839001708s · 130k ctx`
+`입력 $0.035 · 출력 $0.14 · 혼합 $0.0271/1M · 234.136606035116 t/s · TTFT 1.31626590625233s · 130k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 130k · 종합지능 **None**
 | 전문 지식 | 29.9 | -1.34 | 실측 | [[gpqa-diamond]] 35.7576%×0.4, [[humanitys-last-exam]] 4.63392%×0.3 |
 | 추론 | 32.4 | -1.17 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 35.7576%×1.0, [[humanitys-last-exam]] 4.63392%×1.0 |
 | 코딩 | 30.4 | -1.31 | 실측 | [[terminal-bench]] 1.51515%×0.5 |
-| 에이전트 | 29.4 | -1.37 | 실측 | [[tau2-bench]] 14.0351%×1.0, [[terminal-bench]] 1.51515%×1.0 |
+| 에이전트 | 29.3 | -1.38 | 실측 | [[tau2-bench]] 14.0351%×1.0, [[terminal-bench]] 1.51515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 30.2 | -1.32 | 실측 | [[aa-lcr]] 13%×1.0 |

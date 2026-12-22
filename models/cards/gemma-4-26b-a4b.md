@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.081
-output_speed_tps: 119.469930377377
+output_speed_tps: 118.308328590869
 context_window: 256000
 status: current
 size_class: Small
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 56.5, z: 0.47, r: 57.1, estimated: false }  # 전문 지식
   reasoning: { s: 35.1, z: -0.01, r: 49.9, estimated: false }  # 추론
   coding: { s: 43.2, z: 0.07, r: 51.1, estimated: false }  # 코딩
-  agentic: { s: 32.7, z: -0.51, r: 42.3, estimated: false }  # 에이전트
+  agentic: { s: 32.7, z: -0.53, r: 42.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 73.0, z: 0.04, r: 50.7, estimated: false }  # 멀티모달
+  multimodal: { s: 73.0, z: 0.04, r: 50.6, estimated: false }  # 멀티모달
   long_context: { s: 74.1, z: 0.5, r: 57.5, estimated: false }  # 긴문맥
   instruction: { s: 84.7, z: 1.42, r: 71.4, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 26B A4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Gemma 4 26B A4B
@@ -37,7 +37,7 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.08 · 출력 $0.3 · 혼합 $0.081/1M · 119.469930377377 t/s · TTFT 0.877731165147062s · 256k ctx`
+`입력 $0.08 · 출력 $0.3 · 혼합 $0.081/1M · 118.308328590869 t/s · TTFT 0.840192255812986s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Google · Open · Small(25.2B) · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 57.1 | +0.47 | 실측 | [[gpqa-diamond]] 79.1919%×0.4, [[humanitys-last-exam]] 19.3234%×0.3 |
 | 추론 | 49.9 | -0.01 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 79.1919%×1.0, [[humanitys-last-exam]] 19.3234%×1.0 |
 | 코딩 | 51.1 | +0.07 | 실측 | [[scicode]] 40.0463%×1.0, [[terminal-bench]] 13.64%×0.5 |
-| 에이전트 | 42.3 | -0.51 | 실측 | [[gdpval]] 575.35 Elo×1.0, [[tau2-bench]] 43.5673%×1.0, [[tau3-banking]] 11.9588%×1.0, [[terminal-bench]] 13.64%×1.0 |
+| 에이전트 | 42.0 | -0.53 | 실측 | [[gdpval]] 577.86 Elo×1.0, [[tau2-bench]] 43.5673%×1.0, [[tau3-banking]] 11.9588%×1.0, [[terminal-bench]] 13.64%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 50.7 | +0.04 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
+| 멀티모달 | 50.6 | +0.04 | 실측 | [[mmmu-pro]] 69.2486%×1.0 |
 | 긴문맥 | 57.5 | +0.5 | 실측 | [[aa-lcr]] 65.6667%×1.0 |
 | 지시 따르기 | 71.4 | +1.42 | 실측 | [[ifbench]] 72.449%×1.0 |
 

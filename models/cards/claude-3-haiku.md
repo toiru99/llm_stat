@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 20.0, z: -1.3, r: 30.4, estimated: false }  # 전문 지식
   reasoning: { s: 12.0, z: -1.15, r: 32.7, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 11.2, z: -1.27, r: 31.0, estimated: false }  # 에이전트
+  agentic: { s: 11.2, z: -1.28, r: 30.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 21.7, z: -2.59, r: 11.2, estimated: false }  # 멀티모달
   long_context: { s: 31.2, z: -0.81, r: 37.8, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude 3 Haiku
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Claude 3 Haiku
@@ -46,7 +46,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 200k · 종합지능 **None*
 | 전문 지식 | 30.4 | -1.3 | 실측 | [[gpqa-diamond]] 37.3737%×0.4, [[humanitys-last-exam]] 4.07785%×0.3 |
 | 추론 | 32.7 | -1.15 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 37.3737%×1.0, [[humanitys-last-exam]] 4.07785%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 31.0 | -1.27 | 실측 | [[tau2-bench]] 21.0526%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 30.8 | -1.28 | 실측 | [[tau2-bench]] 21.0526%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 11.2 | -2.59 | 실측 | [[mmmu-pro]] 30.8092%×1.0 |
 | 긴문맥 | 37.8 | -0.81 | 실측 | [[aa-lcr]] 27.6667%×1.0 |

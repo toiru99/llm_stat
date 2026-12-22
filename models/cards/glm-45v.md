@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 41.8, z: -0.24, r: 46.3, estimated: false }  # 전문 지식
   reasoning: { s: 25.0, z: -0.51, r: 42.4, estimated: false }  # 추론
   coding: { s: 8.0, z: -1.11, r: 33.3, estimated: false }  # 코딩
-  agentic: { s: 15.4, z: -1.12, r: 33.2, estimated: false }  # 에이전트
+  agentic: { s: 15.4, z: -1.13, r: 33.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 48.0, z: -1.24, r: 31.4, estimated: false }  # 멀티모달
+  multimodal: { s: 48.0, z: -1.24, r: 31.3, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
   instruction: { s: 31.0, z: -0.81, r: 37.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.5V
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GLM-4.5V
@@ -46,9 +46,9 @@ Z.ai · Open · Medium(108B) · 컨텍스트 64k · 종합지능 **None** · ⚠
 | 전문 지식 | 46.3 | -0.24 | 실측 | [[gpqa-diamond]] 68.3838%×0.4, [[humanitys-last-exam]] 6.30213%×0.3 |
 | 추론 | 42.4 | -0.51 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 68.3838%×1.0, [[humanitys-last-exam]] 6.30213%×1.0 |
 | 코딩 | 33.3 | -1.11 | 실측 | [[terminal-bench]] 5.30303%×0.5 |
-| 에이전트 | 33.2 | -1.12 | 실측 | [[tau2-bench]] 22.5146%×1.0, [[terminal-bench]] 5.30303%×1.0 |
+| 에이전트 | 33.0 | -1.13 | 실측 | [[tau2-bench]] 22.5146%×1.0, [[terminal-bench]] 5.30303%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 31.4 | -1.24 | 실측 | [[mmmu-pro]] 50.4624%×1.0 |
+| 멀티모달 | 31.3 | -1.24 | 실측 | [[mmmu-pro]] 50.4624%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
 | 지시 따르기 | 37.9 | -0.81 | 실측 | [[ifbench]] 34.2177%×1.0 |
 

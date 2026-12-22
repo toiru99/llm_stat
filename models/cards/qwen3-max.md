@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 50.3, z: 0.17, r: 52.6, estimated: false }  # 전문 지식
   reasoning: { s: 30.6, z: -0.23, r: 46.6, estimated: false }  # 추론
   coding: { s: 31.0, z: -0.34, r: 44.9, estimated: false }  # 코딩
-  agentic: { s: 53.0, z: 0.2, r: 53.0, estimated: false }  # 에이전트
+  agentic: { s: 53.0, z: 0.17, r: 52.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 56.4, z: -0.04, r: 49.4, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 Max
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3 Max
@@ -33,7 +33,7 @@ timestamp: 2026-12-21T00:00:00Z
 Alibaba · Proprietary · Unknown · 컨텍스트 262k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 에이전트, 전문 지식
+- **강점**: 전문 지식, 에이전트
 - **약점**: 지시 따르기, 코딩
 
 ## 실용 지표
@@ -46,7 +46,7 @@ Alibaba · Proprietary · Unknown · 컨텍스트 262k · 종합지능 **None** 
 | 전문 지식 | 52.6 | +0.17 | 실측 | [[gpqa-diamond]] 76.3636%×0.4, [[humanitys-last-exam]] 11.9092%×0.3 |
 | 추론 | 46.6 | -0.23 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 76.3636%×1.0, [[humanitys-last-exam]] 11.9092%×1.0 |
 | 코딩 | 44.9 | -0.34 | 실측 | [[terminal-bench]] 20.4545%×0.5 |
-| 에이전트 | 53.0 | +0.2 | 실측 | [[tau2-bench]] 74.269%×1.0, [[terminal-bench]] 20.4545%×1.0 |
+| 에이전트 | 52.6 | +0.17 | 실측 | [[tau2-bench]] 74.269%×1.0, [[terminal-bench]] 20.4545%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 49.4 | -0.04 | 실측 | [[aa-lcr]] 50%×1.0 |

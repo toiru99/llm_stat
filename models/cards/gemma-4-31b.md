@@ -5,7 +5,7 @@ creator: Google
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 34.9473672475941
+output_speed_tps: 35.2723662742661
 context_window: 256000
 status: current
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 63.3, z: 0.81, r: 62.1, estimated: false }  # 전문 지식
   reasoning: { s: 40.9, z: 0.28, r: 54.2, estimated: false }  # 추론
   coding: { s: 60.7, z: 0.66, r: 59.9, estimated: false }  # 코딩
-  agentic: { s: 47.4, z: 0.0, r: 50.1, estimated: false }  # 에이전트
+  agentic: { s: 47.4, z: -0.02, r: 49.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 78.6, z: 0.33, r: 54.9, estimated: false }  # 멀티모달
   long_context: { s: 78.6, z: 0.64, r: 59.6, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemma 4 31B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Gemma 4 31B
@@ -37,7 +37,7 @@ Google · Open · Small(30.7B) · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 에이전트
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 34.9473672475941 t/s · TTFT 1.32212982622059s · 256k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 35.2723662742661 t/s · TTFT 1.19603726754575s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Google · Open · Small(30.7B) · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 62.1 | +0.81 | 실측 | [[gpqa-diamond]] 85.6566%×0.4, [[humanitys-last-exam]] 23.633%×0.3 |
 | 추론 | 54.2 | +0.28 | 실측 | [[critpt]] 1.42857%×1.0, [[gpqa-diamond]] 85.6566%×1.0, [[humanitys-last-exam]] 23.633%×1.0 |
 | 코딩 | 59.9 | +0.66 | 실측 | [[scicode]] 45.4861%×1.0, [[terminal-bench]] 36.3636%×0.5 |
-| 에이전트 | 50.1 | +0.0 | 실측 | [[gdpval]] 629.41 Elo×1.0, [[tau2-bench]] 59.9415%×1.0, [[tau3-banking]] 14.8454%×1.0, [[terminal-bench]] 36.3636%×1.0 |
+| 에이전트 | 49.7 | -0.02 | 실측 | [[gdpval]] 631.91 Elo×1.0, [[tau2-bench]] 59.9415%×1.0, [[tau3-banking]] 14.8454%×1.0, [[terminal-bench]] 36.3636%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 54.9 | +0.33 | 실측 | [[mmmu-pro]] 73.4104%×1.0 |
 | 긴문맥 | 59.6 | +0.64 | 실측 | [[aa-lcr]] 69.6667%×1.0 |

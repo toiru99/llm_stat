@@ -5,7 +5,7 @@ creator: Z.ai
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.902
-output_speed_tps: 94.6114163777465
+output_speed_tps: 91.8096370431623
 context_window: 1000000
 status: past
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 76.1, z: 1.43, r: 71.4, estimated: false }  # 전문 지식
   reasoning: { s: 68.4, z: 1.65, r: 74.8, estimated: false }  # 추론
   coding: { s: 74.2, z: 1.12, r: 66.8, estimated: false }  # 코딩
-  agentic: { s: 80.7, z: 1.17, r: 67.6, estimated: false }  # 에이전트
+  agentic: { s: 80.8, z: 1.14, r: 67.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 88.3, z: 0.94, r: 64.1, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-5.2 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GLM-5.2 (max)
@@ -37,7 +37,7 @@ Z.ai · Open · Large(753B) · 컨텍스트 1M · 종합지능 **None** · ⚠�
 - **약점**: 코딩, 긴문맥
 
 ## 실용 지표
-`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 94.6114163777465 t/s · TTFT 1.77384172852222s · 1M ctx`
+`입력 $1.4 · 출력 $4.4 · 혼합 $0.902/1M · 91.8096370431623 t/s · TTFT 1.69666947289442s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Z.ai · Open · Large(753B) · 컨텍스트 1M · 종합지능 **None** · ⚠�
 | 전문 지식 | 71.4 | +1.43 | 실측 | [[gpqa-diamond]] 89.4949%×0.4, [[humanitys-last-exam]] 41.1492%×0.3 |
 | 추론 | 74.8 | +1.65 | 실측 | [[critpt]] 20.8571%×1.0, [[gpqa-diamond]] 89.4949%×1.0, [[humanitys-last-exam]] 41.1492%×1.0 |
 | 코딩 | 66.8 | +1.12 | 실측 | [[scicode]] 51.1574%×1.0, [[terminal-bench]] 50.7576%×0.5 |
-| 에이전트 | 67.6 | +1.17 | 실측 | [[gdpval]] 1382.35 Elo×1.0, [[tau2-bench]] 99.1228%×1.0, [[tau3-banking]] 34.6392%×1.0, [[terminal-bench]] 50.7576%×1.0 |
+| 에이전트 | 67.0 | +1.14 | 실측 | [[gdpval]] 1384.69 Elo×1.0, [[tau2-bench]] 99.1228%×1.0, [[tau3-banking]] 34.6392%×1.0, [[terminal-bench]] 50.7576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |

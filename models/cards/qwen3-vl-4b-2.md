@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 28.2, z: -0.9, r: 36.5, estimated: false }  # 전문 지식
   reasoning: { s: 16.9, z: -0.91, r: 36.3, estimated: false }  # 추론
   coding: { s: 2.3, z: -1.31, r: 30.4, estimated: false }  # 코딩
-  agentic: { s: 9.0, z: -1.35, r: 29.8, estimated: false }  # 에이전트
+  agentic: { s: 9.0, z: -1.36, r: 29.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 50.0, z: -1.13, r: 33.0, estimated: false }  # 멀티모달
+  multimodal: { s: 50.0, z: -1.14, r: 32.9, estimated: false }  # 멀티모달
   long_context: { s: 24.1, z: -1.03, r: 34.5, estimated: false }  # 긴문맥
   instruction: { s: 34.4, z: -0.67, r: 40.0, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 4B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3 VL 4B
@@ -46,9 +46,9 @@ Alibaba · Open · Tiny(4.4B) · 컨텍스트 256k · 종합지능 **None** · �
 | 전문 지식 | 36.5 | -0.9 | 실측 | [[gpqa-diamond]] 49.3939%×0.4, [[humanitys-last-exam]] 4.58758%×0.3 |
 | 추론 | 36.3 | -0.91 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 49.3939%×1.0, [[humanitys-last-exam]] 4.58758%×1.0 |
 | 코딩 | 30.4 | -1.31 | 실측 | [[terminal-bench]] 1.51515%×0.5 |
-| 에이전트 | 29.8 | -1.35 | 실측 | [[tau2-bench]] 15.4971%×1.0, [[terminal-bench]] 1.51515%×1.0 |
+| 에이전트 | 29.6 | -1.36 | 실측 | [[tau2-bench]] 15.4971%×1.0, [[terminal-bench]] 1.51515%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 33.0 | -1.13 | 실측 | [[mmmu-pro]] 52.0231%×1.0 |
+| 멀티모달 | 32.9 | -1.14 | 실측 | [[mmmu-pro]] 52.0231%×1.0 |
 | 긴문맥 | 34.5 | -1.03 | 실측 | [[aa-lcr]] 21.3333%×1.0 |
 | 지시 따르기 | 40.0 | -0.67 | 실측 | [[ifbench]] 36.5986%×1.0 |
 

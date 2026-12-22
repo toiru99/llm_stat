@@ -5,7 +5,7 @@ creator: Thinking Machines
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.929
-output_speed_tps: 130.605852505061
+output_speed_tps: 123.263213786279
 context_window: 1000000
 status: current
 size_class: Large
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 69.2, z: 1.09, r: 66.3, estimated: false }  # 전문 지식
   reasoning: { s: 48.9, z: 0.68, r: 60.2, estimated: false }  # 추론
   coding: { s: 65.9, z: 0.84, r: 62.6, estimated: false }  # 코딩
-  agentic: { s: 60.9, z: 0.48, r: 57.2, estimated: false }  # 에이전트
+  agentic: { s: 61.0, z: 0.45, r: 56.7, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 78.6, z: 0.33, r: 55.0, estimated: false }  # 멀티모달
+  multimodal: { s: 78.6, z: 0.33, r: 54.9, estimated: false }  # 멀티모달
   long_context: { s: 87.2, z: 0.9, r: 63.6, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Inkling (xhigh)
@@ -37,7 +37,7 @@ Thinking Machines · Open · Large(975B) · 컨텍스트 1M · 종합지능 **No
 - **약점**: 에이전트, 멀티모달
 
 ## 실용 지표
-`입력 $1.2 · 출력 $5.0 · 혼합 $0.929/1M · 130.605852505061 t/s · TTFT 1.09329741766114s · 1M ctx`
+`입력 $1.2 · 출력 $5.0 · 혼합 $0.929/1M · 123.263213786279 t/s · TTFT 1.03169832896055s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Thinking Machines · Open · Large(975B) · 컨텍스트 1M · 종합지능 **No
 | 전문 지식 | 66.3 | +1.09 | 실측 | [[gpqa-diamond]] 87.1717%×0.4, [[humanitys-last-exam]] 31.8814%×0.3 |
 | 추론 | 60.2 | +0.68 | 실측 | [[critpt]] 5.42857%×1.0, [[gpqa-diamond]] 87.1717%×1.0, [[humanitys-last-exam]] 31.8814%×1.0 |
 | 코딩 | 62.6 | +0.84 | 실측 | [[scicode]] 46.9907%×1.0 |
-| 에이전트 | 57.2 | +0.48 | 실측 | [[gdpval]] 1083.32 Elo×1.0, [[tau3-banking]] 29.0722%×1.0 |
+| 에이전트 | 56.7 | +0.45 | 실측 | [[gdpval]] 1086.31 Elo×1.0, [[tau3-banking]] 29.0722%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 55.0 | +0.33 | 실측 | [[mmmu-pro]] 73.4682%×1.0 |
+| 멀티모달 | 54.9 | +0.33 | 실측 | [[mmmu-pro]] 73.4682%×1.0 |
 | 긴문맥 | 63.6 | +0.9 | 실측 | [[aa-lcr]] 77.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

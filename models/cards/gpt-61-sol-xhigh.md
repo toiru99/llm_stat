@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.47
-output_speed_tps: 46.8130619839918
+output_speed_tps: 48.9199443202357
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 70.4, z: 1.15, r: 67.3, estimated: false }  # 전문 지식
   reasoning: { s: 79.6, z: 2.21, r: 83.1, estimated: false }  # 추론
   coding: { s: 80.2, z: 1.32, r: 69.8, estimated: false }  # 코딩
-  agentic: { s: 86.8, z: 1.39, r: 70.8, estimated: false }  # 에이전트
+  agentic: { s: 87.2, z: 1.36, r: 70.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 94.1, z: 1.13, r: 66.9, estimated: false }  # 멀티모달
+  multimodal: { s: 94.1, z: 1.12, r: 66.9, estimated: false }  # 멀티모달
   long_context: { s: 89.8, z: 0.98, r: 64.8, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.1 Sol (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-6.1 Sol (xhigh)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 멀티모달, 긴문맥
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 46.8130619839918 t/s · TTFT 60.4922796479315s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 48.9199443202357 t/s · TTFT 47.2684156301727s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 67.3 | +1.15 | 실측 | [[humanitys-last-exam]] 52.6413%×0.3 |
 | 추론 | 83.1 | +2.21 | 실측 | [[critpt]] 31.7143%×1.0, [[humanitys-last-exam]] 52.6413%×1.0 |
 | 코딩 | 69.8 | +1.32 | 실측 | [[scicode]] 55.6713%×1.0 |
-| 에이전트 | 70.8 | +1.39 | 실측 | [[gdpval]] 1567.94 Elo×1.0 |
+| 에이전트 | 70.4 | +1.36 | 실측 | [[gdpval]] 1575.84 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 66.9 | +1.13 | 실측 | [[mmmu-pro]] 85.0867%×1.0 |
+| 멀티모달 | 66.9 | +1.12 | 실측 | [[mmmu-pro]] 85.0867%×1.0 |
 | 긴문맥 | 64.8 | +0.98 | 실측 | [[aa-lcr]] 79.6667%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

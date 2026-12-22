@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.47
-output_speed_tps: 44.1918160626603
+output_speed_tps: 46.6618510981111
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 63.2, z: 0.8, r: 62.0, estimated: false }  # 전문 지식
   reasoning: { s: 66.4, z: 1.55, r: 73.3, estimated: false }  # 추론
   coding: { s: 76.2, z: 1.18, r: 67.8, estimated: false }  # 코딩
-  agentic: { s: 76.2, z: 1.01, r: 65.2, estimated: false }  # 에이전트
+  agentic: { s: 76.2, z: 0.98, r: 64.6, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 91.5, z: 0.99, r: 64.9, estimated: false }  # 멀티모달
   long_context: { s: 94.7, z: 1.13, r: 67.0, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.1 Sol (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-6.1 Sol (low)
@@ -34,10 +34,10 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 코딩
-- **약점**: 멀티모달, 전문 지식
+- **약점**: 에이전트, 전문 지식
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 44.1918160626603 t/s · TTFT 2.59288465484764s · 1M ctx`
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.47/1M · 46.6618510981111 t/s · TTFT 2.4158148495669s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 62.0 | +0.8 | 실측 | [[humanitys-last-exam]] 47.3587%×0.3 |
 | 추론 | 73.3 | +1.55 | 실측 | [[critpt]] 24.8571%×1.0, [[humanitys-last-exam]] 47.3587%×1.0 |
 | 코딩 | 67.8 | +1.18 | 실측 | [[scicode]] 53.2407%×1.0 |
-| 에이전트 | 65.2 | +1.01 | 실측 | [[gdpval]] 1325.93 Elo×1.0 |
+| 에이전트 | 64.6 | +0.98 | 실측 | [[gdpval]] 1327.21 Elo×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 64.9 | +0.99 | 실측 | [[mmmu-pro]] 83.1214%×1.0 |
 | 긴문맥 | 67.0 | +1.13 | 실측 | [[aa-lcr]] 84%×1.0 |

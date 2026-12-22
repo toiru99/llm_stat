@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 35.7, z: -0.54, r: 41.9, estimated: false }  # 전문 지식
   reasoning: { s: 21.4, z: -0.68, r: 39.8, estimated: false }  # 추론
   coding: { s: 32.2, z: -0.3, r: 45.5, estimated: false }  # 코딩
-  agentic: { s: 39.1, z: -0.29, r: 45.7, estimated: false }  # 에이전트
+  agentic: { s: 39.1, z: -0.31, r: 45.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 35.3, z: -0.68, r: 39.7, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Ling 2.6 Flash
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Ling 2.6 Flash
@@ -33,7 +33,7 @@ timestamp: 2026-12-21T00:00:00Z
 InclusionAI · Open · Medium(107B) · 컨텍스트 262k · 종합지능 **None** · ⚠️ past(구세대)
 
 ## 강점 / 약점 (평균 대비)
-- **강점**: 지시 따르기, 에이전트
+- **강점**: 지시 따르기, 코딩
 - **약점**: 추론, 긴문맥
 
 ## 실용 지표
@@ -46,7 +46,7 @@ InclusionAI · Open · Medium(107B) · 컨텍스트 262k · 종합지능 **None*
 | 전문 지식 | 41.9 | -0.54 | 실측 | [[gpqa-diamond]] 59.2929%×0.4, [[humanitys-last-exam]] 6.25579%×0.3 |
 | 추론 | 39.8 | -0.68 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 59.2929%×1.0, [[humanitys-last-exam]] 6.25579%×1.0 |
 | 코딩 | 45.5 | -0.3 | 실측 | [[terminal-bench]] 21.2121%×0.5 |
-| 에이전트 | 45.7 | -0.29 | 실측 | [[gdpval]] 328.51 Elo×1.0, [[tau2-bench]] 85.9649%×1.0, [[tau3-banking]] 2.8866%×1.0, [[terminal-bench]] 21.2121%×1.0 |
+| 에이전트 | 45.3 | -0.31 | 실측 | [[gdpval]] 331.04 Elo×1.0, [[tau2-bench]] 85.9649%×1.0, [[tau3-banking]] 2.8866%×1.0, [[terminal-bench]] 21.2121%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 39.7 | -0.68 | 실측 | [[aa-lcr]] 31.3333%×1.0 |

@@ -5,7 +5,7 @@ creator: Alibaba
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.294
-output_speed_tps: 49.4087357960389
+output_speed_tps: 50.98372994772
 context_window: 262144
 status: past
 size_class: Large
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 43.8, z: -0.14, r: 47.9, estimated: false }  # 전문 지식
   reasoning: { s: 26.2, z: -0.45, r: 43.3, estimated: false }  # 추론
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
-  agentic: { s: 22.9, z: -0.86, r: 37.1, estimated: false }  # 에이전트
+  agentic: { s: 22.9, z: -0.87, r: 36.9, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 70.8, z: -0.07, r: 48.9, estimated: false }  # 멀티모달
   long_context: { s: 36.8, z: -0.64, r: 40.4, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 VL 235B A22B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3 VL 235B A22B
@@ -37,7 +37,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 49.4087357960389 t/s · TTFT 2.49229812142046s · 262k ctx`
+`입력 $0.215 · 출력 $1.39 · 혼합 $0.294/1M · 50.98372994772 t/s · TTFT 2.51816568996869s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Alibaba · Open · Large(235B) · 컨텍스트 262k · 종합지능 **None** · 
 | 전문 지식 | 47.9 | -0.14 | 실측 | [[gpqa-diamond]] 71.2121%×0.4, [[humanitys-last-exam]] 6.62651%×0.3 |
 | 추론 | 43.3 | -0.45 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 71.2121%×1.0, [[humanitys-last-exam]] 6.62651%×1.0 |
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 37.1 | -0.86 | 실측 | [[tau2-bench]] 35.0877%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 36.9 | -0.87 | 실측 | [[tau2-bench]] 35.0877%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 48.9 | -0.07 | 실측 | [[mmmu-pro]] 67.5723%×1.0 |
 | 긴문맥 | 40.4 | -0.64 | 실측 | [[aa-lcr]] 32.6667%×1.0 |

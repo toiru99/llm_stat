@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 127.861598600654
+output_speed_tps: 128.11295637143
 context_window: 8192
 status: current
 size_class: Tiny
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 16.1, z: -1.49, r: 27.6, estimated: false }  # 전문 지식
   reasoning: { s: 9.9, z: -1.26, r: 31.1, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
+  agentic: { s: 0.0, z: -1.67, r: 25.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Tiny Aya Global
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Tiny Aya Global
@@ -37,7 +37,7 @@ Cohere · Open · Tiny(3.4B) · 컨텍스트 8k · 종합지능 **None**
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 127.861598600654 t/s · TTFT 0.197036402029424s · 8k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 128.11295637143 t/s · TTFT 0.192417323823552s · 8k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Cohere · Open · Tiny(3.4B) · 컨텍스트 8k · 종합지능 **None**
 | 전문 지식 | 27.6 | -1.49 | 실측 | [[gpqa-diamond]] 30.5051%×0.4, [[humanitys-last-exam]] 5.23633%×0.3 |
 | 추론 | 31.1 | -1.26 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 30.5051%×1.0, [[humanitys-last-exam]] 5.23633%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 25.1 | -1.66 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 25.0 | -1.67 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

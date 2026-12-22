@@ -5,7 +5,7 @@ creator: OpenAI
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.195
-output_speed_tps: 243.888955847873
+output_speed_tps: 237.946019941986
 context_window: 131072
 status: current
 size_class: Medium
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 56.0, z: 0.45, r: 56.8, estimated: false }  # 전문 지식
   reasoning: { s: 35.9, z: 0.03, r: 50.5, estimated: false }  # 추론
   coding: { s: 41.6, z: 0.02, r: 50.3, estimated: false }  # 코딩
-  agentic: { s: 42.9, z: -0.16, r: 47.7, estimated: false }  # 에이전트
+  agentic: { s: 42.9, z: -0.18, r: 47.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 58.6, z: 0.03, r: 50.4, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — gpt-oss-120b (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # gpt-oss-120b (high)
@@ -37,7 +37,7 @@ OpenAI · Open · Medium(117B) · 컨텍스트 131k · 종합지능 **None**
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.6 · 혼합 $0.195/1M · 243.888955847873 t/s · TTFT 1.06947786183154s · 131k ctx`
+`입력 $0.15 · 출력 $0.6 · 혼합 $0.195/1M · 237.946019941986 t/s · TTFT 1.33103151128002s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ OpenAI · Open · Medium(117B) · 컨텍스트 131k · 종합지능 **None**
 | 전문 지식 | 56.8 | +0.45 | 실측 | [[gpqa-diamond]] 78.1818%×0.4, [[humanitys-last-exam]] 19.6015%×0.3 |
 | 추론 | 50.5 | +0.03 | 실측 | [[critpt]] 1.14286%×1.0, [[gpqa-diamond]] 78.1818%×1.0, [[humanitys-last-exam]] 19.6015%×1.0 |
 | 코딩 | 50.3 | +0.02 | 실측 | [[scicode]] 34.0278%×1.0, [[terminal-bench]] 23.4848%×0.5 |
-| 에이전트 | 47.7 | -0.16 | 실측 | [[gdpval]] 618.09 Elo×1.0, [[tau2-bench]] 65.7895%×1.0, [[tau3-banking]] 12.7835%×1.0, [[terminal-bench]] 23.4848%×1.0 |
+| 에이전트 | 47.3 | -0.18 | 실측 | [[gdpval]] 620.59 Elo×1.0, [[tau2-bench]] 65.7895%×1.0, [[tau3-banking]] 12.7835%×1.0, [[terminal-bench]] 23.4848%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 50.4 | +0.03 | 실측 | [[aa-lcr]] 52%×1.0 |

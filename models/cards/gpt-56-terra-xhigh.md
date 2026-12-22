@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.74
-output_speed_tps: 72.7119902746199
+output_speed_tps: 73.7730320726855
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 77.4, z: 1.49, r: 72.4, estimated: false }  # 전문 지식
   reasoning: { s: 75.2, z: 1.99, r: 79.8, estimated: false }  # 추론
   coding: { s: 81.6, z: 1.37, r: 70.5, estimated: false }  # 코딩
-  agentic: { s: 79.1, z: 1.12, r: 66.7, estimated: false }  # 에이전트
+  agentic: { s: 79.1, z: 1.08, r: 66.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 86.7, z: 0.74, r: 61.2, estimated: false }  # 멀티모달
+  multimodal: { s: 86.7, z: 0.74, r: 61.1, estimated: false }  # 멀티모달
   long_context: { s: 89.1, z: 0.96, r: 64.4, estimated: false }  # 긴문맥
   instruction: { s: 76.0, z: 1.06, r: 65.9, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-5.6 Terra (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GPT-5.6 Terra (xhigh)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 72.7119902746199 t/s · TTFT 18.9186343992037s · 1M ctx`
+`입력 $2.0 · 출력 $12.0 · 혼합 $1.74/1M · 73.7730320726855 t/s · TTFT 17.7535559182769s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 | 전문 지식 | 72.4 | +1.49 | 실측 | [[gpqa-diamond]] 90.8081%×0.4, [[humanitys-last-exam]] 41.8906%×0.3 |
 | 추론 | 79.8 | +1.99 | 실측 | [[critpt]] 27.1429%×1.0, [[gpqa-diamond]] 90.8081%×1.0, [[humanitys-last-exam]] 41.8906%×1.0 |
 | 코딩 | 70.5 | +1.37 | 실측 | [[scicode]] 52.3148%×1.0, [[terminal-bench]] 62.8788%×0.5 |
-| 에이전트 | 66.7 | +1.12 | 실측 | [[gdpval]] 1459.52 Elo×1.0, [[tau2-bench]] 80.4094%×1.0, [[tau3-banking]] 29.6907%×1.0, [[terminal-bench]] 62.8788%×1.0 |
+| 에이전트 | 66.2 | +1.08 | 실측 | [[gdpval]] 1462.65 Elo×1.0, [[tau2-bench]] 80.4094%×1.0, [[tau3-banking]] 29.6907%×1.0, [[terminal-bench]] 62.8788%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 61.2 | +0.74 | 실측 | [[mmmu-pro]] 79.4798%×1.0 |
+| 멀티모달 | 61.1 | +0.74 | 실측 | [[mmmu-pro]] 79.4798%×1.0 |
 | 긴문맥 | 64.4 | +0.96 | 실측 | [[aa-lcr]] 79%×1.0 |
 | 지시 따르기 | 65.9 | +1.06 | 실측 | [[ifbench]] 66.2585%×1.0 |
 

@@ -5,7 +5,7 @@ creator: Amazon
 license: Open
 intelligence_index: 34.830384422829
 price_blended_usd_1m: 0.521
-output_speed_tps: 353.97641429001
+output_speed_tps: 342.015557049695
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Amazon Ergo
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Amazon Ergo
@@ -37,7 +37,7 @@ Amazon · Open · Large(1100B) · 컨텍스트 1M · 종합지능 **34.830384422
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.0 · 출력 $3.0 · 혼합 $0.521/1M · 353.97641429001 t/s · TTFT 17.6242382234482s · 1M ctx` · 가성비 66.9
+`입력 $1.0 · 출력 $3.0 · 혼합 $0.521/1M · 342.015557049695 t/s · TTFT 17.3878253896172s · 1M ctx` · 가성비 66.9
 
 ## 레이더 8축 (평균=50 기준선)
 

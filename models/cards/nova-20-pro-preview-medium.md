@@ -5,7 +5,7 @@ creator: Amazon
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.4684
-output_speed_tps: 95.7206448746685
+output_speed_tps: 92.7956855510313
 context_window: 256000
 status: current
 size_class: Unknown
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 50.3, z: 0.17, r: 52.5, estimated: false }  # 전문 지식
   reasoning: { s: 30.3, z: -0.24, r: 46.3, estimated: false }  # 추론
   coding: { s: 36.8, z: -0.14, r: 47.8, estimated: false }  # 코딩
-  agentic: { s: 56.4, z: 0.32, r: 54.8, estimated: false }  # 에이전트
+  agentic: { s: 56.4, z: 0.29, r: 54.3, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 66.7, z: -0.28, r: 45.8, estimated: false }  # 멀티모달
   long_context: { s: 72.2, z: 0.44, r: 56.7, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nova 2.0 Pro Preview (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Nova 2.0 Pro Preview (medium)
@@ -37,7 +37,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 - **약점**: 추론, 멀티모달
 
 ## 실용 지표
-`입력 $1.25 · 출력 $10.0 · 혼합 $1.4684/1M · 95.7206448746685 t/s · TTFT 12.5867585830264s · 256k ctx`
+`입력 $1.25 · 출력 $10.0 · 혼합 $1.4684/1M · 92.7956855510313 t/s · TTFT 12.8757237948186s · 256k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ Amazon · Proprietary · Unknown · 컨텍스트 256k · 종합지능 **None**
 | 전문 지식 | 52.5 | +0.17 | 실측 | [[gpqa-diamond]] 78.4848%×0.4, [[humanitys-last-exam]] 9.40686%×0.3 |
 | 추론 | 46.3 | -0.24 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 78.4848%×1.0, [[humanitys-last-exam]] 9.40686%×1.0 |
 | 코딩 | 47.8 | -0.14 | 실측 | [[terminal-bench]] 24.2424%×0.5 |
-| 에이전트 | 54.8 | +0.32 | 실측 | [[gdpval]] 479.25 Elo×1.0, [[tau2-bench]] 92.6901%×1.0, [[terminal-bench]] 24.2424%×1.0 |
+| 에이전트 | 54.3 | +0.29 | 실측 | [[gdpval]] 481.78 Elo×1.0, [[tau2-bench]] 92.6901%×1.0, [[terminal-bench]] 24.2424%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 45.8 | -0.28 | 실측 | [[mmmu-pro]] 64.5087%×1.0 |
 | 긴문맥 | 56.7 | +0.44 | 실측 | [[aa-lcr]] 64%×1.0 |

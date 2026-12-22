@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 32.8, z: -0.68, r: 39.8, estimated: false }  # 전문 지식
   reasoning: { s: 19.4, z: -0.78, r: 38.2, estimated: false }  # 추론
   coding: { s: 10.3, z: -1.04, r: 34.5, estimated: false }  # 코딩
-  agentic: { s: 15.1, z: -1.13, r: 33.0, estimated: false }  # 에이전트
+  agentic: { s: 15.1, z: -1.15, r: 32.8, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 37.7, z: -1.77, r: 23.5, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GLM-4.5V (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # GLM-4.5V (non-reasoning)
@@ -46,7 +46,7 @@ Z.ai · Open · Medium(108B) · 컨텍스트 64k · 종합지능 **None** · ⚠
 | 전문 지식 | 39.8 | -0.68 | 실측 | [[gpqa-diamond]] 57.2727%×0.4, [[humanitys-last-exam]] 3.47544%×0.3 |
 | 추론 | 38.2 | -0.78 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 57.2727%×1.0, [[humanitys-last-exam]] 3.47544%×1.0 |
 | 코딩 | 34.5 | -1.04 | 실측 | [[terminal-bench]] 6.81818%×0.5 |
-| 에이전트 | 33.0 | -1.13 | 실측 | [[tau2-bench]] 19.5906%×1.0, [[terminal-bench]] 6.81818%×1.0 |
+| 에이전트 | 32.8 | -1.15 | 실측 | [[tau2-bench]] 19.5906%×1.0, [[terminal-bench]] 6.81818%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 23.5 | -1.77 | 실측 | [[mmmu-pro]] 42.7746%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 23.9, z: -1.11, r: 33.3, estimated: false }  # 전문 지식
   reasoning: { s: 14.0, z: -1.05, r: 34.2, estimated: false }  # 추론
   coding: { s: 3.4, z: -1.27, r: 31.0, estimated: false }  # 코딩
-  agentic: { s: 14.3, z: -1.16, r: 32.6, estimated: false }  # 에이전트
+  agentic: { s: 14.3, z: -1.17, r: 32.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3 8B (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3 8B (non-reasoning)
@@ -46,7 +46,7 @@ Alibaba · Open · Small(8.2B) · 컨텍스트 131k · 종합지능 **None** · 
 | 전문 지식 | 33.3 | -1.11 | 실측 | [[gpqa-diamond]] 45.1515%×0.4, [[humanitys-last-exam]] 1.95%×0.3 |
 | 추론 | 34.2 | -1.05 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 45.1515%×1.0, [[humanitys-last-exam]] 1.95%×1.0 |
 | 코딩 | 31.0 | -1.27 | 실측 | [[terminal-bench]] 2.27273%×0.5 |
-| 에이전트 | 32.6 | -1.16 | 실측 | [[tau2-bench]] 24.8538%×1.0, [[terminal-bench]] 2.27273%×1.0 |
+| 에이전트 | 32.4 | -1.17 | 실측 | [[tau2-bench]] 24.8538%×1.0, [[terminal-bench]] 2.27273%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |

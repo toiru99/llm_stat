@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.077
-output_speed_tps: 151.897963042999
+output_speed_tps: 150.867092522494
 context_window: 131072
 status: current
 size_class: Small
@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 32.4, z: -0.7, r: 39.5, estimated: false }  # 전문 지식
   reasoning: { s: 19.3, z: -0.79, r: 38.1, estimated: false }  # 추론
   coding: { s: 1.1, z: -1.35, r: 29.8, estimated: false }  # 코딩
-  agentic: { s: 12.4, z: -1.23, r: 31.6, estimated: false }  # 에이전트
+  agentic: { s: 12.4, z: -1.24, r: 31.4, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: null, z: null, r: null, estimated: false }  # 멀티모달
   long_context: { s: 27.1, z: -0.94, r: 35.9, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — NVIDIA Nemotron Nano 9B V2 (non-reasoning)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # NVIDIA Nemotron Nano 9B V2 (non-reasoning)
@@ -37,7 +37,7 @@ NVIDIA · Open · Small(9B) · 컨텍스트 131k · 종합지능 **None**
 - **약점**: 에이전트, 코딩
 
 ## 실용 지표
-`입력 $0.06 · 출력 $0.23 · 혼합 $0.077/1M · 151.897963042999 t/s · TTFT 1.50406791219583s · 131k ctx`
+`입력 $0.06 · 출력 $0.23 · 혼합 $0.077/1M · 150.867092522494 t/s · TTFT 1.51153563897309s · 131k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,7 +46,7 @@ NVIDIA · Open · Small(9B) · 컨텍스트 131k · 종합지능 **None**
 | 전문 지식 | 39.5 | -0.7 | 실측 | [[gpqa-diamond]] 55.6566%×0.4, [[humanitys-last-exam]] 4.58758%×0.3 |
 | 추론 | 38.1 | -0.79 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 55.6566%×1.0, [[humanitys-last-exam]] 4.58758%×1.0 |
 | 코딩 | 29.8 | -1.35 | 실측 | [[terminal-bench]] 0.757576%×0.5 |
-| 에이전트 | 31.6 | -1.23 | 실측 | [[tau2-bench]] 23.3918%×1.0, [[terminal-bench]] 0.757576%×1.0 |
+| 에이전트 | 31.4 | -1.24 | 실측 | [[tau2-bench]] 23.3918%×1.0, [[terminal-bench]] 0.757576%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | — | — | 측정 안 됨 | — |
 | 긴문맥 | 35.9 | -0.94 | 실측 | [[aa-lcr]] 24%×1.0 |

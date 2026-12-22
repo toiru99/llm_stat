@@ -5,7 +5,7 @@ creator: Alibaba
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 1.175
-output_speed_tps: 64.108391590462
+output_speed_tps: 66.3278963036078
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -15,17 +15,17 @@ radar:
   knowledge: { s: 79.4, z: 1.59, r: 73.8, estimated: false }  # 전문 지식
   reasoning: { s: 69.8, z: 1.72, r: 75.8, estimated: false }  # 추론
   coding: { s: 76.2, z: 1.18, r: 67.8, estimated: false }  # 코딩
-  agentic: { s: 94.5, z: 1.66, r: 74.8, estimated: false }  # 에이전트
+  agentic: { s: 94.5, z: 1.61, r: 74.2, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
-  multimodal: { s: 90.4, z: 0.94, r: 64.1, estimated: false }  # 멀티모달
+  multimodal: { s: 90.4, z: 0.93, r: 64.0, estimated: false }  # 멀티모달
   long_context: { s: 88.3, z: 0.94, r: 64.1, estimated: false }  # 긴문맥
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
     title: Artificial Analysis — Qwen3.8 Max
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Qwen3.8 Max
@@ -34,10 +34,10 @@ Alibaba · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** ·
 
 ## 강점 / 약점 (평균 대비)
 - **강점**: 추론, 에이전트
-- **약점**: 멀티모달, 긴문맥
+- **약점**: 긴문맥, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 64.108391590462 t/s · TTFT 3.59408822177776s · 1M ctx`
+`입력 $2.0 · 출력 $6.0 · 혼합 $1.175/1M · 66.3278963036078 t/s · TTFT 3.64445262515319s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 
@@ -46,9 +46,9 @@ Alibaba · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** ·
 | 전문 지식 | 73.8 | +1.59 | 실측 | [[gpqa-diamond]] 92.7273%×0.4, [[humanitys-last-exam]] 43.0491%×0.3 |
 | 추론 | 75.8 | +1.72 | 실측 | [[critpt]] 20%×1.0, [[gpqa-diamond]] 92.7273%×1.0, [[humanitys-last-exam]] 43.0491%×1.0 |
 | 코딩 | 67.8 | +1.18 | 실측 | [[scicode]] 53.2407%×1.0 |
-| 에이전트 | 74.8 | +1.66 | 실측 | [[gdpval]] 1614.79 Elo×1.0, [[tau3-banking]] 51.3402%×1.0 |
+| 에이전트 | 74.2 | +1.61 | 실측 | [[gdpval]] 1618.76 Elo×1.0, [[tau3-banking]] 51.3402%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
-| 멀티모달 | 64.1 | +0.94 | 실측 | [[mmmu-pro]] 82.3121%×1.0 |
+| 멀티모달 | 64.0 | +0.93 | 실측 | [[mmmu-pro]] 82.3121%×1.0 |
 | 긴문맥 | 64.1 | +0.94 | 실측 | [[aa-lcr]] 78.3333%×1.0 |
 | 지시 따르기 | — | — | 측정 안 됨 | — |
 

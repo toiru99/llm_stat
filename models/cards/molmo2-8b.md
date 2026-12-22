@@ -15,7 +15,7 @@ radar:
   knowledge: { s: 23.5, z: -1.13, r: 33.0, estimated: false }  # 전문 지식
   reasoning: { s: 14.1, z: -1.05, r: 34.3, estimated: false }  # 추론
   coding: { s: 0.0, z: -1.38, r: 29.2, estimated: false }  # 코딩
-  agentic: { s: 0.0, z: -1.66, r: 25.1, estimated: false }  # 에이전트
+  agentic: { s: 0.0, z: -1.67, r: 25.0, estimated: false }  # 에이전트
   trust: { s: null, z: null, r: null, estimated: false }  # 신뢰성
   multimodal: { s: 30.6, z: -2.13, r: 18.0, estimated: false }  # 멀티모달
   long_context: { s: 0.0, z: -1.77, r: 23.5, estimated: false }  # 긴문맥
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Molmo2-8B
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-21
-timestamp: 2026-12-21T00:00:00Z
+updated: 2026-12-22
+timestamp: 2026-12-22T00:00:00Z
 ---
 
 # Molmo2-8B
@@ -46,7 +46,7 @@ Allen Institute for AI · Open · Small(8.7B) · 컨텍스트 36k · 종합지�
 | 전문 지식 | 33.0 | -1.13 | 실측 | [[gpqa-diamond]] 42.5253%×0.4, [[humanitys-last-exam]] 4.26321%×0.3 |
 | 추론 | 34.3 | -1.05 | 실측 | [[critpt]] 0%×1.0, [[gpqa-diamond]] 42.5253%×1.0, [[humanitys-last-exam]] 4.26321%×1.0 |
 | 코딩 | 29.2 | -1.38 | 실측 | [[terminal-bench]] 0%×0.5 |
-| 에이전트 | 25.1 | -1.66 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |
+| 에이전트 | 25.0 | -1.67 | 실측 | [[tau2-bench]] 0%×1.0, [[terminal-bench]] 0%×1.0 |
 | 신뢰성 | — | — | 측정 안 됨 | — |
 | 멀티모달 | 18.0 | -2.13 | 실측 | [[mmmu-pro]] 37.4566%×1.0 |
 | 긴문맥 | 23.5 | -1.77 | 실측 | [[aa-lcr]] 0%×1.0 |
