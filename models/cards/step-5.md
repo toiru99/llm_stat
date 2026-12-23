@@ -5,7 +5,7 @@ creator: StepFun
 license: Proprietary
 intelligence_index: 36.4501055933518
 price_blended_usd_1m: 0.54
-output_speed_tps: 160.688751736373
+output_speed_tps: 163.155160615796
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Step 5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Step 5
@@ -37,7 +37,7 @@ StepFun · Proprietary · Large · 컨텍스트 1M · 종합지능 **36.45010559
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 160.688751736373 t/s · TTFT 0.760197736437808s · 1M ctx` · 가성비 67.5
+`입력 $1.0 · 출력 $2.7 · 혼합 $0.54/1M · 163.155160615796 t/s · TTFT 0.768113506723561s · 1M ctx` · 가성비 67.5
 
 ## 레이더 8축 (평균=50 기준선)
 

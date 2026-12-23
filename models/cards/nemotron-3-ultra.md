@@ -5,7 +5,7 @@ creator: NVIDIA
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.417
-output_speed_tps: 137.1083068047085
+output_speed_tps: 149.3909021725055
 context_window: 262144
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Nemotron 3 Ultra
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Nemotron 3 Ultra
@@ -37,7 +37,7 @@ NVIDIA · Open · Large(550B) · 컨텍스트 262k · 종합지능 **None**
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $0.55 · 출력 $2.3 · 혼합 $0.417/1M · 137.1083068047085 t/s · TTFT 1.298443509668705s · 262k ctx`
+`입력 $0.55 · 출력 $2.3 · 혼합 $0.417/1M · 149.3909021725055 t/s · TTFT 1.301548569448415s · 262k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

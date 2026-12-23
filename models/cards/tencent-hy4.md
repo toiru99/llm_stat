@@ -5,7 +5,7 @@ creator: Tencent
 license: Open
 intelligence_index: 32.2165328078716
 price_blended_usd_1m: 0.4463
-output_speed_tps: 98.8476445861216
+output_speed_tps: 97.7074341182985
 context_window: 1048576
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Tencent Hy4
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Tencent Hy4
@@ -37,7 +37,7 @@ Tencent · Open · Large(774B) · 컨텍스트 1M · 종합지능 **32.216532807
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.834 · 출력 $2.501 · 혼합 $0.4463/1M · 98.8476445861216 t/s · TTFT 2.62817510160391s · 1M ctx` · 가성비 72.2
+`입력 $0.834 · 출력 $2.501 · 혼합 $0.4463/1M · 97.7074341182985 t/s · TTFT 2.6973611400846s · 1M ctx` · 가성비 72.2
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: Subquadratic
 license: Proprietary
 intelligence_index: 37.4212601659118
 price_blended_usd_1m: 0.077
-output_speed_tps: 267.222285826597
+output_speed_tps: 169.263569491251
 context_window: 4194304
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — SubQ Savant 1.5
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # SubQ Savant 1.5
@@ -37,7 +37,7 @@ Subquadratic · Proprietary · Unknown · 컨텍스트 4M · 종합지능 **37.4
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 267.222285826597 t/s · TTFT 32.0442625514833s · 4M ctx` · 가성비 486.0
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 169.263569491251 t/s · TTFT 74.302763904525s · 4M ctx` · 가성비 486.0
 
 ## 레이더 8축 (평균=50 기준선)
 

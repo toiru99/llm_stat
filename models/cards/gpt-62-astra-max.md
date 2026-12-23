@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 5.88
-output_speed_tps: 58.9425747411402
+output_speed_tps: 60.6331113039614
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-6.2 Astra (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # GPT-6.2 Astra (max)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None** · 
 - **약점**: —
 
 ## 실용 지표
-`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 58.9425747411402 t/s · TTFT 113.079609537656s · 1M ctx`
+`입력 $8.0 · 출력 $40.0 · 혼합 $5.88/1M · 60.6331113039614 t/s · TTFT 110.648501460043s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

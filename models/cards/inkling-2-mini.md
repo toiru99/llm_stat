@@ -5,7 +5,7 @@ creator: Thinking Machines
 license: Open
 intelligence_index: 19.0080106895478
 price_blended_usd_1m: 0.0905
-output_speed_tps: 102.331971171853
+output_speed_tps: 89.7648240655921
 context_window: 1024000
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Inkling 2 Mini
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Inkling 2 Mini
@@ -37,7 +37,7 @@ Thinking Machines · Open · Small(26B) · 컨텍스트 1M · 종합지능 **19.
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.15 · 출력 $0.5 · 혼합 $0.0905/1M · 102.331971171853 t/s · TTFT 4.61534271963645s · 1M ctx` · 가성비 210.0
+`입력 $0.15 · 출력 $0.5 · 혼합 $0.0905/1M · 89.7648240655921 t/s · TTFT 4.92239736078002s · 1M ctx` · 가성비 210.0
 
 ## 레이더 8축 (평균=50 기준선)
 

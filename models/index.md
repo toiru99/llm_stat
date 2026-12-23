@@ -1,10 +1,10 @@
 # 모델 (Models)
 
-`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-22 · 제작사 62곳 · current 314 + past 513 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
+`scripts/build_cards.py` 자동 생성 · 데이터 2026-12-23 · 제작사 62곳 · current 313 + past 513 · 출처: [artificialanalysis.ai](https://artificialanalysis.ai/leaderboards/models)
 
 - 레이더 축·방법론: [radar-spec.md](radar-spec.md) · 설정: [../config.toml](../config.toml)
 
-## 모델 목록 (종합지능 내림차순, 827개)
+## 모델 목록 (종합지능 내림차순, 826개)
 
 * [Claude Opus 5.6 (max)](cards/claude-opus-56-max.md) - 종합지능 64.8220829086377
 * [Claude Opus 5.6 (xhigh)](cards/claude-opus-56-xhigh.md) - 종합지능 61.9853089762242
@@ -48,7 +48,7 @@
 * [Claude Sonnet 5.6 (low)](cards/claude-sonnet-56-low.md) - 종합지능 45.9235210984581
 * [Claude Opus 5.5 (medium)](cards/claude-opus-55-medium.md) - 종합지능 44.7075793419515 · past
 * [Kimi K3.1 Pro (max)](cards/kimi-k31-pro-max.md) - 종합지능 43.0565261944611
-* [Kimi K3.2 Flash](cards/kimi-k32-flash.md) - 종합지능 42.8581305411021
+* [Kimi K3.2 Flash (Max)](cards/kimi-k32-flash-max.md) - 종합지능 42.8581305411021
 * [MiniMax-M4 (max)](cards/minimax-m4-max.md) - 종합지능 42.7126721186827
 * [GPT-6.1 Terra (xhigh)](cards/gpt-61-terra-xhigh.md) - 종합지능 41.0686596540158
 * [Gemini Helium (medium)](cards/gemini-helium-medium.md) - 종합지능 39.9245351842949
@@ -365,7 +365,6 @@
 * [DeepSeek V4.1 Flash 1017 (non-reasoning)](cards/deepseek-v41-flash-1017-non-reasoning.md) - 종합지능 None · past
 * [Grok 4 Fast](cards/grok-4-fast.md) - 종합지능 None · past
 * [GPT-4o (Mar)](cards/gpt-4o-mar.md) - 종합지능 None · past
-* [GPT-6.3 Astra (max, default system prompt)](cards/gpt-63-astra-max-default-system-prompt.md) - 종합지능 None
 * [Astra for Law 6.2 (max)](cards/astra-for-law-62-max.md) - 종합지능 None
 * [GPT-5.6 Luna (medium)](cards/gpt-56-luna-medium.md) - 종합지능 None · past
 * [GPT-6.2 Astra (xhigh)](cards/gpt-62-astra-xhigh.md) - 종합지능 None · past

@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.94
-output_speed_tps: 94.5292939086578
+output_speed_tps: 95.4464221672104
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini 4 Argon (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Gemini 4 Argon (high)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **None**
 - **약점**: 전문 지식, 긴문맥
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 94.5292939086578 t/s · TTFT 64.21522917689s · 1M ctx`
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 95.4464221672104 t/s · TTFT 63.4821484556945s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

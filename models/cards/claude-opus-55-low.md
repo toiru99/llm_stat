@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 31.7665146569328
 price_blended_usd_1m: 2.94
-output_speed_tps: 110.011872615299
+output_speed_tps: 112.108016918228
 context_window: 1000000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Opus 5.5 (low)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Claude Opus 5.5 (low)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **31.7665
 - **약점**: 전문 지식, 에이전트
 
 ## 실용 지표
-`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 110.011872615299 t/s · TTFT 4.96180769555223s · 1M ctx` · 가성비 10.8
+`입력 $4.0 · 출력 $20.0 · 혼합 $2.94/1M · 112.108016918228 t/s · TTFT 4.9899133707872s · 1M ctx` · 가성비 10.8
 
 ## 레이더 8축 (평균=50 기준선)
 

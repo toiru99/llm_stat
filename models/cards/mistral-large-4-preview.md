@@ -5,7 +5,7 @@ creator: Mistral
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.399
-output_speed_tps: 114.113281218406
+output_speed_tps: 113.691057796451
 context_window: 524288
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 4 Preview
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Mistral Large 4 Preview
@@ -37,7 +37,7 @@ Mistral · Proprietary · Large · 컨텍스트 524k · 종합지능 **None** ·
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 114.113281218406 t/s · TTFT 2.01130380609807s · 524k ctx`
+`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 113.691057796451 t/s · TTFT 2.12341303005917s · 524k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

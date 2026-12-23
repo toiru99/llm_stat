@@ -5,7 +5,7 @@ creator: Anthropic
 license: Proprietary
 intelligence_index: 26.2634377735964
 price_blended_usd_1m: 0.077
-output_speed_tps: 225.299581091606
+output_speed_tps: 229.72494961545
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Claude Haiku 5.5 (high)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Claude Haiku 5.5 (high)
@@ -37,7 +37,7 @@ Anthropic · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **26.2634
 - **약점**: 추론, 전문 지식
 
 ## 실용 지표
-`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 225.299581091606 t/s · TTFT 17.4287975942583s · 1M ctx` · 가성비 341.1
+`입력 $0.1 · 출력 $0.5 · 혼합 $0.077/1M · 229.72494961545 t/s · TTFT 18.4075108241896s · 1M ctx` · 가성비 341.1
 
 ## 레이더 8축 (평균=50 기준선)
 

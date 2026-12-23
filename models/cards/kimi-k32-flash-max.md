@@ -1,10 +1,10 @@
 ---
 type: Model
-title: Kimi K3.2 Flash
+title: Kimi K3.2 Flash (Max)
 creator: Kimi
 license: Proprietary
 intelligence_index: 42.8581305411021
-price_blended_usd_1m: None
+price_blended_usd_1m: 0.1842
 output_speed_tps: None
 context_window: 1048576
 status: current
@@ -22,13 +22,13 @@ radar:
   instruction: { s: null, z: null, r: null, estimated: false }  # 지시 따르기
 sources:
   - type: leaderboard
-    title: Artificial Analysis — Kimi K3.2 Flash
+    title: Artificial Analysis — Kimi K3.2 Flash (Max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
-# Kimi K3.2 Flash
+# Kimi K3.2 Flash (Max)
 
 Kimi · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **42.8581305411021**
 
@@ -37,7 +37,7 @@ Kimi · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **42.858130541
 - **약점**: —
 
 ## 실용 지표
-`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 1M ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.1842/1M · None t/s · TTFT Nones · 1M ctx` · 가성비 232.7
 
 ## 레이더 8축 (평균=50 기준선)
 

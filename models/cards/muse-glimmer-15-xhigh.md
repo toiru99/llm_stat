@@ -4,8 +4,8 @@ title: Muse Glimmer 1.5 (xhigh)
 creator: Meta
 license: Open
 intelligence_index: 30.9563487396769
-price_blended_usd_1m: None
-output_speed_tps: None
+price_blended_usd_1m: 0.208
+output_speed_tps: 4.03241273533532
 context_window: 1048576
 status: current
 size_class: Small
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Muse Glimmer 1.5 (xhigh)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Muse Glimmer 1.5 (xhigh)
@@ -37,7 +37,7 @@ Meta · Open · Small(30B) · 컨텍스트 1M · 종합지능 **30.9563487396769
 - **약점**: —
 
 ## 실용 지표
-`입력 $None · 출력 $None · 혼합 $None/1M · None t/s · TTFT Nones · 1M ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.208/1M · 4.03241273533532 t/s · TTFT 3.22942465008405s · 1M ctx` · 가성비 148.8
 
 ## 레이더 8축 (평균=50 기준선)
 

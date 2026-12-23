@@ -5,7 +5,7 @@ creator: OpenAI
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 2.55
-output_speed_tps: 93.9738019774877
+output_speed_tps: 84.1045878011098
 context_window: 128000
 status: past
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — GPT-4o (Nov)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # GPT-4o (Nov)
@@ -37,7 +37,7 @@ OpenAI · Proprietary · Unknown · 컨텍스트 128k · 종합지능 **None** �
 - **약점**: 코딩, 에이전트
 
 ## 실용 지표
-`입력 $2.5 · 출력 $10.0 · 혼합 $2.55/1M · 93.9738019774877 t/s · TTFT 2.53376871674446s · 128k ctx`
+`입력 $2.5 · 출력 $10.0 · 혼합 $2.55/1M · 84.1045878011098 t/s · TTFT 2.53342728480976s · 128k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

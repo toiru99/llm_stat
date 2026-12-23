@@ -5,7 +5,7 @@ creator: Kimi
 license: Open
 intelligence_index: 43.0565261944611
 price_blended_usd_1m: 1.54
-output_speed_tps: 35.1789963822874
+output_speed_tps: 33.4411900160147
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Kimi K3.1 Pro (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Kimi K3.1 Pro (max)
@@ -37,7 +37,7 @@ Kimi · Open · Large(2800B) · 컨텍스트 1M · 종합지능 **43.05652619446
 - **약점**: 전문 지식, 멀티모달
 
 ## 실용 지표
-`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 35.1789963822874 t/s · TTFT 3.75092356834473s · 1M ctx` · 가성비 28.0
+`입력 $2.0 · 출력 $10.0 · 혼합 $1.54/1M · 33.4411900160147 t/s · TTFT 3.77152911078047s · 1M ctx` · 가성비 28.0
 
 ## 레이더 8축 (평균=50 기준선)
 

@@ -5,7 +5,7 @@ creator: Google
 license: Proprietary
 intelligence_index: 39.9245351842949
 price_blended_usd_1m: 1.1025
-output_speed_tps: 239.913674733874
+output_speed_tps: 226.454649271256
 context_window: 1000000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Gemini Helium (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Gemini Helium (medium)
@@ -37,7 +37,7 @@ Google · Proprietary · Unknown · 컨텍스트 1M · 종합지능 **39.9245351
 - **약점**: —
 
 ## 실용 지표
-`입력 $1.5 · 출력 $7.5 · 혼합 $1.1025/1M · 239.913674733874 t/s · TTFT 6.87154419137065s · 1M ctx` · 가성비 36.2
+`입력 $1.5 · 출력 $7.5 · 혼합 $1.1025/1M · 226.454649271256 t/s · TTFT 7.46176628471055s · 1M ctx` · 가성비 36.2
 
 ## 레이더 8축 (평균=50 기준선)
 

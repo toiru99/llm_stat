@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: 36.6653457101621
 price_blended_usd_1m: 0.1195
-output_speed_tps: 156.331174114739
+output_speed_tps: 141.902988690442
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral 5 Flash (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Mistral 5 Flash (max)
@@ -37,7 +37,7 @@ Mistral · Open · Large(422B) · 컨텍스트 1M · 종합지능 **36.665345710
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.21 · 출력 $0.6 · 혼합 $0.1195/1M · 156.331174114739 t/s · TTFT 1.22539486671888s · 1M ctx` · 가성비 306.8
+`입력 $0.21 · 출력 $0.6 · 혼합 $0.1195/1M · 141.902988690442 t/s · TTFT 1.59145683755677s · 1M ctx` · 가성비 306.8
 
 ## 레이더 8축 (평균=50 기준선)
 

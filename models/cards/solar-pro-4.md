@@ -5,7 +5,7 @@ creator: Upstage
 license: Proprietary
 intelligence_index: None
 price_blended_usd_1m: 0.222
-output_speed_tps: 127.282794015641
+output_speed_tps: 111.381492170016
 context_window: 512000
 status: current
 size_class: Unknown
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Solar Pro 4
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Solar Pro 4
@@ -37,7 +37,7 @@ Upstage · Proprietary · Unknown · 컨텍스트 512k · 종합지능 **None**
 - **약점**: 긴문맥, 에이전트
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.222/1M · 127.282794015641 t/s · TTFT 2.64146719472477s · 512k ctx`
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.222/1M · 111.381492170016 t/s · TTFT 2.60145142116309s · 512k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

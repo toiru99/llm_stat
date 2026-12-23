@@ -5,7 +5,7 @@ creator: Cohere
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0
-output_speed_tps: 128.11295637143
+output_speed_tps: 128.592344649927
 context_window: 8192
 status: current
 size_class: Tiny
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Tiny Aya Global
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Tiny Aya Global
@@ -37,7 +37,7 @@ Cohere · Open · Tiny(3.4B) · 컨텍스트 8k · 종합지능 **None**
 - **약점**: 에이전트, 긴문맥
 
 ## 실용 지표
-`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 128.11295637143 t/s · TTFT 0.192417323823552s · 8k ctx`
+`입력 $0.0 · 출력 $0.0 · 혼합 $0/1M · 128.592344649927 t/s · TTFT 0.192631803794132s · 8k ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

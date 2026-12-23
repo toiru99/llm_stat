@@ -5,7 +5,7 @@ creator: Mistral
 license: Open
 intelligence_index: None
 price_blended_usd_1m: 0.399
-output_speed_tps: 109.885897133139
+output_speed_tps: 108.270281031374
 context_window: 1000000
 status: current
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — Mistral Large 4 (medium)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # Mistral Large 4 (medium)
@@ -37,7 +37,7 @@ Mistral · Open · Large(1100B) · 컨텍스트 1M · 종합지능 **None**
 - **약점**: —
 
 ## 실용 지표
-`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 109.885897133139 t/s · TTFT 1.94472730868298s · 1M ctx`
+`입력 $0.7 · 출력 $2.1 · 혼합 $0.399/1M · 108.270281031374 t/s · TTFT 1.94587591665994s · 1M ctx`
 
 ## 레이더 8축 (평균=50 기준선)
 

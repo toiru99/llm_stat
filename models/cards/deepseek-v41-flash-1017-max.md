@@ -5,7 +5,7 @@ creator: DeepSeek
 license: Open
 intelligence_index: 31.2285995998336
 price_blended_usd_1m: 0.1842
-output_speed_tps: 251.015328145409
+output_speed_tps: 257.72930284024403
 context_window: 1000000
 status: past
 size_class: Large
@@ -24,8 +24,8 @@ sources:
   - type: leaderboard
     title: Artificial Analysis — DeepSeek V4.1 Flash 1017 (max)
     url: https://artificialanalysis.ai/leaderboards/models
-updated: 2026-12-22
-timestamp: 2026-12-22T00:00:00Z
+updated: 2026-12-23
+timestamp: 2026-12-23T00:00:00Z
 ---
 
 # DeepSeek V4.1 Flash 1017 (max)
@@ -37,7 +37,7 @@ DeepSeek · Open · Large(552B) · 컨텍스트 1M · 종합지능 **31.22859959
 - **약점**: 멀티모달, 전문 지식
 
 ## 실용 지표
-`입력 $0.3 · 출력 $1.2 · 혼합 $0.1842/1M · 251.015328145409 t/s · TTFT 0.964703604025875s · 1M ctx` · 가성비 169.5
+`입력 $0.3 · 출력 $1.2 · 혼합 $0.1842/1M · 257.72930284024403 t/s · TTFT 0.942006435084739s · 1M ctx` · 가성비 169.5
 
 ## 레이더 8축 (평균=50 기준선)
 
